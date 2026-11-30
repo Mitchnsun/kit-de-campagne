@@ -50,7 +50,7 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 
 ## Décisions prises sur cette image
 
-La neige couvre la place et les toits, en plus des falaises : le matin d'hiver reste plausible dans la Drôme, et l'image est gardée telle quelle. Le foulard vert de l'élue écologiste, demandé par le prompt, est la seule touche qui la désigne : un accessoire, pas une couleur de parti ni un logo, à confirmer par le PO. Le grain marbré de la référence couvre l'image sans cacher les traits ni les lavis.
+La neige couvre la place et les toits, en plus des falaises : le matin d'hiver reste plausible dans la Drôme, et l'image est gardée telle quelle. Le foulard vert de l'élue écologiste, demandé par le prompt, est la seule touche qui la désigne : un accessoire, pas une couleur de parti ni un logo, gardé par le PO le 30/11/2026. Le grain marbré de la référence couvre l'image sans cacher les traits ni les lavis.
 
 ## Essais écartés
 
