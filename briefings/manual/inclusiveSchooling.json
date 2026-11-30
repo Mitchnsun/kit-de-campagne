@@ -1,0 +1,89 @@
+{
+  "id": "inclusiveSchooling",
+  "retrievedOn": "2026-11-30",
+  "sources": [
+    {
+      "producer": "DEPP",
+      "publication": "Repères et références statistiques 2026",
+      "publishedOn": "2026-07-28"
+    }
+  ],
+  "headline": {
+    "series": "total",
+    "period": "2025",
+    "value": 593298,
+    "trend": "up"
+  },
+  "series": [
+    {
+      "id": "total",
+      "frequency": "annual",
+      "unit": "count",
+      "points": [
+        [
+          "2014",
+          330247
+        ],
+        [
+          "2020",
+          451010
+        ],
+        [
+          "2021",
+          477840
+        ],
+        [
+          "2022",
+          501724
+        ],
+        [
+          "2023",
+          534890
+        ],
+        [
+          "2024",
+          563345
+        ],
+        [
+          "2025",
+          593298
+        ]
+      ]
+    },
+    {
+      "id": "ordinary",
+      "frequency": "annual",
+      "unit": "count",
+      "points": [
+        [
+          "2014",
+          259941
+        ],
+        [
+          "2020",
+          384040
+        ],
+        [
+          "2021",
+          409409
+        ],
+        [
+          "2022",
+          436085
+        ],
+        [
+          "2023",
+          468274
+        ],
+        [
+          "2024",
+          496839
+        ],
+        [
+          "2025",
+          526587
+        ]
+      ]
+    }
+  ]
+}

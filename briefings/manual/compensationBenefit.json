@@ -1,0 +1,134 @@
+{
+  "id": "compensationBenefit",
+  "retrievedOn": "2026-11-30",
+  "sources": [
+    {
+      "producer": "DREES",
+      "publication": "Les bénéficiaires de l'aide sociale départementale aux personnes âgées ou handicapées",
+      "publishedOn": "2026-09-03"
+    },
+    {
+      "producer": "CNSA",
+      "publication": "Les chiffres clés de l'aide à l'autonomie 2026",
+      "publishedOn": "2026-06-30"
+    }
+  ],
+  "headline": {
+    "series": "pch",
+    "period": "2024",
+    "value": 436740,
+    "trend": "up"
+  },
+  "series": [
+    {
+      "id": "pch",
+      "frequency": "annual",
+      "unit": "count",
+      "points": [
+        [
+          "2013",
+          231710
+        ],
+        [
+          "2014",
+          254534
+        ],
+        [
+          "2015",
+          273370
+        ],
+        [
+          "2016",
+          286422
+        ],
+        [
+          "2017",
+          299474
+        ],
+        [
+          "2018",
+          316217
+        ],
+        [
+          "2019",
+          332992
+        ],
+        [
+          "2020",
+          347121
+        ],
+        [
+          "2021",
+          367269
+        ],
+        [
+          "2022",
+          382358
+        ],
+        [
+          "2023",
+          409655
+        ],
+        [
+          "2024",
+          436740
+        ]
+      ]
+    },
+    {
+      "id": "apa",
+      "frequency": "annual",
+      "unit": "count",
+      "points": [
+        [
+          "2013",
+          1241434
+        ],
+        [
+          "2014",
+          1251261
+        ],
+        [
+          "2015",
+          1265036
+        ],
+        [
+          "2016",
+          1284192
+        ],
+        [
+          "2017",
+          1310296
+        ],
+        [
+          "2018",
+          1324304
+        ],
+        [
+          "2019",
+          1335925
+        ],
+        [
+          "2020",
+          1315575
+        ],
+        [
+          "2021",
+          1328010
+        ],
+        [
+          "2022",
+          1336612
+        ],
+        [
+          "2023",
+          1367256
+        ],
+        [
+          "2024",
+          1392676
+        ]
+      ]
+    }
+  ]
+}

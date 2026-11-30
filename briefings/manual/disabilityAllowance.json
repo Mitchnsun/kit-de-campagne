@@ -1,0 +1,130 @@
+{
+  "id": "disabilityAllowance",
+  "retrievedOn": "2026-11-30",
+  "sources": [
+    {
+      "producer": "DREES",
+      "publication": "Minima sociaux, RSA et prime d'activité",
+      "publishedOn": "2025-12-04"
+    },
+    {
+      "producer": "Service-public.gouv.fr",
+      "publication": "Allocation aux adultes handicapés (AAH)",
+      "publishedOn": "2026-09-14"
+    }
+  ],
+  "headline": {
+    "series": "recipients",
+    "period": "2024",
+    "value": 1397800,
+    "trend": "up"
+  },
+  "series": [
+    {
+      "id": "recipients",
+      "frequency": "annual",
+      "unit": "count",
+      "points": [
+        [
+          "2014",
+          1040500
+        ],
+        [
+          "2015",
+          1062300
+        ],
+        [
+          "2016",
+          1129100
+        ],
+        [
+          "2017",
+          1163100
+        ],
+        [
+          "2018",
+          1194500
+        ],
+        [
+          "2019",
+          1221500
+        ],
+        [
+          "2020",
+          1237800
+        ],
+        [
+          "2021",
+          1252300
+        ],
+        [
+          "2022",
+          1294700
+        ],
+        [
+          "2023",
+          1352800
+        ],
+        [
+          "2024",
+          1397800
+        ]
+      ]
+    },
+    {
+      "id": "maxAmount",
+      "frequency": "annual",
+      "unit": "euro",
+      "points": [
+        [
+          "2014",
+          790.18
+        ],
+        [
+          "2015",
+          800.45
+        ],
+        [
+          "2016",
+          807.65
+        ],
+        [
+          "2017",
+          808.46
+        ],
+        [
+          "2018",
+          810.89
+        ],
+        [
+          "2019",
+          860.0
+        ],
+        [
+          "2020",
+          900.0
+        ],
+        [
+          "2021",
+          902.7
+        ],
+        [
+          "2022",
+          903.6
+        ],
+        [
+          "2023",
+          956.65
+        ],
+        [
+          "2024",
+          971.37
+        ],
+        [
+          "2025",
+          1016.05
+        ]
+      ]
+    }
+  ]
+}
