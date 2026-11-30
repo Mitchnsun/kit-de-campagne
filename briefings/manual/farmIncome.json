@@ -1,0 +1,84 @@
+{
+  "id": "farmIncome",
+  "retrievedOn": "2026-11-30",
+  "sources": [
+    {
+      "producer": "Insee",
+      "publication": "Comptes de l'agriculture en 2024",
+      "publishedOn": "2025-06-19"
+    },
+    {
+      "producer": "Insee",
+      "publication": "L'agriculture en 2025. Les comptes nationaux provisoires de l'agriculture en 2025",
+      "publishedOn": "2026-07-07"
+    },
+    {
+      "producer": "Agreste",
+      "publication": "Résultats économiques des exploitations agricoles en 2023 (RICA)",
+      "publishedOn": "2024-12-10"
+    }
+  ],
+  "headline": {
+    "series": "netRealChange",
+    "period": "2025",
+    "value": 32.4,
+    "trend": "up"
+  },
+  "series": [
+    {
+      "id": "netRealChange",
+      "frequency": "annual",
+      "unit": "percent",
+      "status": {
+        "2024": "semiDefinitive",
+        "2025": "provisional"
+      },
+      "points": [
+        [
+          "2015",
+          5.6
+        ],
+        [
+          "2016",
+          -21.8
+        ],
+        [
+          "2017",
+          31.4
+        ],
+        [
+          "2018",
+          20.0
+        ],
+        [
+          "2019",
+          -14.6
+        ],
+        [
+          "2020",
+          2.1
+        ],
+        [
+          "2021",
+          28.4
+        ],
+        [
+          "2022",
+          32.4
+        ],
+        [
+          "2023",
+          -22.7
+        ],
+        [
+          "2024",
+          -28.2
+        ],
+        [
+          "2025",
+          32.4
+        ]
+      ]
+    }
+  ]
+}
