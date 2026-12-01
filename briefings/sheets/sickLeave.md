@@ -66,7 +66,7 @@ Faite le 09/11/2026 par un agent Claude (modèle Sonnet) qui cherche sur le web 
 ## Mises à jour
 
 - **16/11/2026** (Mitchnsun/moi-president#457) : notes « À savoir » relues (revue d'un joueur, réécriture, recherches et contre-vérification par des agents Claude, modèle Sonnet, validées par le PO) ; notes (← ancien numéro) : 1 ← 3 réécrite, 2 ← 4 réécrite, 3 ← 2 corrigée (les 11,3 et 11,1 Md€ donnés sans cause ni exclusion, l'écart n'étant plus imputé au champ), 4 ← 1 ; sigle développé.
-- **01/12/2026** : relu à la source (REPSS p. 210, CCSS octobre 2026, Cour des comptes, A18962, A19066 : conformes). Note 3 de la page (la note 1 du fichier) : F3053 (vérifiée le 01/12/2026) donne 43,67 € bruts par jour au plus (1,4 × Smic, plafond de 2 656,29 € par mois ; Smic 12,51 € au 01/12/2026, décret n° 2026-1082) au lieu de 42,97 € ; le texte écrit « 1,4 Smic » et ce montant, daté du 1er décembre 2026 (décision du PO). Étiquettes du graphique 1 non relues (image).
+- **01/12/2026** : relu à la source (REPSS p. 210, CCSS octobre 2026, Cour des comptes, A18962, A19066 : conformes). Note 3 de la page (la note 1 du fichier) : F3053 (vérifiée le 01/12/2026) donne 43,67 € bruts par jour au plus (1,4 × Smic, plafond de 2 656,29 € par mois ; Smic 12,51 € au 01/12/2026, décret n° 2026-1082) au lieu de 42,97 € ; le texte écrit « 1,4 Smic » et ce montant, daté du 1er décembre 2026 (décision du PO). Étiquettes du graphique 1 non relues (image). Réponse « Ce qu'on entend » n° 2 (fr et en) alignée sur la note 3 : 43,67 € au 1er décembre 2026 au lieu de 42,97 € (revue de la PR #82).
 
 ## Relecture
 
