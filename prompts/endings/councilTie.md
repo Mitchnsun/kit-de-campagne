@@ -12,7 +12,7 @@
 | Date | 2026-11-26 |
 | Outil | ChatGPT Images |
 | Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px depuis l'image partagée dans la conversation avec Claude, WebP de qualité 75, 254 Ko, sans recadrage |
-| Première édition | La prochaine Release qui suit le merge de la PR de l'app qui livre #147 |
+| Première édition | `kit-france-2612-0005` |
 
 ## Texte de l'écran
 
