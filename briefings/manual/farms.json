@@ -1,0 +1,55 @@
+{
+  "id": "farms",
+  "retrievedOn": "2026-11-30",
+  "sources": [
+    {
+      "producer": "Insee",
+      "publication": "Nombre d'exploitations",
+      "publishedOn": "2024-02-27"
+    },
+    {
+      "producer": "Insee",
+      "publication": "Exploitants agricoles",
+      "publishedOn": "2024-02-27"
+    }
+  ],
+  "headline": {
+    "series": "farms",
+    "period": "2020",
+    "value": 390000,
+    "trend": "down"
+  },
+  "series": [
+    {
+      "id": "farms",
+      "frequency": "annual",
+      "unit": "count",
+      "points": [
+        [
+          "1970",
+          1587600
+        ],
+        [
+          "1979",
+          1262700
+        ],
+        [
+          "1988",
+          1016800
+        ],
+        [
+          "2000",
+          663800
+        ],
+        [
+          "2010",
+          490000
+        ],
+        [
+          "2020",
+          390000
+        ]
+      ]
+    }
+  ]
+}

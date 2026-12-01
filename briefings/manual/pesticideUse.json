@@ -1,0 +1,100 @@
+{
+  "id": "pesticideUse",
+  "retrievedOn": "2026-11-30",
+  "sources": [
+    {
+      "producer": "SDES",
+      "publication": "Ventes de produits phytosanitaires en 2024 : un rebond du fait d’un recours accru aux fongicides",
+      "publishedOn": "2026-07-24"
+    },
+    {
+      "producer": "Ministère de l'Agriculture",
+      "publication": "Résultats des indicateurs de risque harmonisés pour l’année 2024 en France",
+      "publishedOn": "2026-09-08"
+    }
+  ],
+  "headline": {
+    "series": "sales",
+    "period": "2024",
+    "value": 70096,
+    "trend": "up"
+  },
+  "series": [
+    {
+      "id": "sales",
+      "frequency": "annual",
+      "unit": "tonne",
+      "status": {
+        "2022": "provisional",
+        "2023": "provisional",
+        "2024": "provisional"
+      },
+      "points": [
+        [
+          "2009",
+          64221
+        ],
+        [
+          "2010",
+          61895
+        ],
+        [
+          "2011",
+          62567
+        ],
+        [
+          "2012",
+          65003
+        ],
+        [
+          "2013",
+          67744
+        ],
+        [
+          "2014",
+          76147
+        ],
+        [
+          "2015",
+          67857
+        ],
+        [
+          "2016",
+          72640
+        ],
+        [
+          "2017",
+          70936
+        ],
+        [
+          "2018",
+          84830
+        ],
+        [
+          "2019",
+          54552
+        ],
+        [
+          "2020",
+          64926
+        ],
+        [
+          "2021",
+          70001
+        ],
+        [
+          "2022",
+          67909
+        ],
+        [
+          "2023",
+          64896
+        ],
+        [
+          "2024",
+          70096
+        ]
+      ]
+    }
+  ]
+}

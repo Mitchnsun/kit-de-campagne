@@ -1,0 +1,71 @@
+{
+  "id": "farmPoverty",
+  "retrievedOn": "2026-11-30",
+  "sources": [
+    {
+      "producer": "Insee",
+      "publication": "Les exploitants agricoles vivent plus souvent sous le seuil de pauvreté que l’ensemble de la population",
+      "publishedOn": "2025-05-21"
+    }
+  ],
+  "headline": {
+    "series": "poverty",
+    "period": "2020",
+    "value": 17.7,
+    "trend": null
+  },
+  "series": [
+    {
+      "id": "poverty",
+      "frequency": "annual",
+      "unit": "percent",
+      "points": [
+        [
+          "2020",
+          17.7
+        ]
+      ]
+    }
+  ],
+  "breakdowns": [
+    {
+      "id": "byFarmType",
+      "unit": "percent",
+      "period": "2020",
+      "values": [
+        [
+          "vegetables",
+          26.2
+        ],
+        [
+          "sheepGoats",
+          25.6
+        ],
+        [
+          "livestockBovine",
+          20.1
+        ],
+        [
+          "mixed",
+          19.1
+        ],
+        [
+          "fruit",
+          18.9
+        ],
+        [
+          "granivores",
+          14.0
+        ],
+        [
+          "cereals",
+          13.5
+        ],
+        [
+          "vines",
+          12.6
+        ]
+      ]
+    }
+  ]
+}
