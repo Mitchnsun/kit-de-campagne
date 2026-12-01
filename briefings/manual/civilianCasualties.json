@@ -1,17 +1,17 @@
 {
   "id": "civilianCasualties",
-  "retrievedOn": "2026-11-11",
+  "retrievedOn": "2026-12-01",
   "sources": [
     {
       "producer": "HRMMU (HCDH)",
-      "publication": "Protection of Civilians in Armed Conflict — September 2026",
-      "publishedOn": "2026-10-16"
+      "publication": "Protection of Civilians in Armed Conflict — October 2026",
+      "publishedOn": "2026-11-23"
     }
   ],
   "headline": {
     "series": "killed",
-    "period": "2026-09",
-    "value": 17605,
+    "period": "2026-10",
+    "value": 17994,
     "trend": null
   },
   "series": [
@@ -20,21 +20,21 @@
       "frequency": "monthly",
       "unit": "count",
       "sourceId": "HRMMU, since 24/02/2022",
-      "points": [["2026-09", 17605]]
+      "points": [["2026-10", 17994]]
     },
     {
       "id": "injured",
       "frequency": "monthly",
       "unit": "count",
       "sourceId": "HRMMU, since 24/02/2022",
-      "points": [["2026-09", 55846]]
+      "points": [["2026-10", 57854]]
     },
     {
       "id": "casualties",
       "frequency": "monthly",
       "unit": "count",
       "sourceId": "HRMMU, since 24/02/2022",
-      "points": [["2026-09", 73451]]
+      "points": [["2026-10", 75848]]
     },
     {
       "id": "killedByYear",
@@ -44,9 +44,9 @@
       "points": [
         ["2022", 8423],
         ["2023", 1975],
-        ["2024", 2088],
-        ["2025", 2549],
-        ["2026", 2570]
+        ["2024", 2089],
+        ["2025", 2550],
+        ["2026", 2957]
       ]
     },
     {
@@ -57,9 +57,9 @@
       "points": [
         ["2022", 12670],
         ["2023", 6651],
-        ["2024", 9138],
+        ["2024", 9139],
         ["2025", 12176],
-        ["2026", 15211]
+        ["2026", 17218]
       ]
     }
   ]
