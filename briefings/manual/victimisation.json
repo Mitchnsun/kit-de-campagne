@@ -1,6 +1,6 @@
 {
   "id": "victimisation",
-  "retrievedOn": "2026-11-09",
+  "retrievedOn": "2026-12-01",
   "sources": [
     {
       "producer": "Insee",
@@ -21,12 +21,17 @@
       "producer": "Eurostat",
       "publication": "Police-recorded offences by offence category",
       "publishedOn": "2026-04-29"
+    },
+    {
+      "producer": "SSMSI",
+      "publication": "Vécu et ressenti en matière de sécurité : rapport d’enquête, édition 2025",
+      "publishedOn": "2026-10-29"
     }
   ],
   "headline": {
     "series": "physicalViolenceVictims",
-    "period": "2023",
-    "value": 643000,
+    "period": "2024",
+    "value": 658000,
     "trend": null
   },
   "series": [
@@ -34,8 +39,8 @@
       "id": "physicalViolenceVictims",
       "frequency": "annual",
       "unit": "count",
-      "sourceId": "Figure 2",
-      "points": [["2023", 643000]]
+      "sourceId": "Figure 1",
+      "points": [["2024", 658000]]
     },
     {
       "id": "domesticViolenceRecorded",
@@ -75,7 +80,7 @@
       "unit": "count",
       "points": [
         ["2016", 2259],
-        ["2025", 4501]
+        ["2025", 4477]
       ]
     }
   ],
@@ -83,21 +88,21 @@
     {
       "id": "victimsDeclared",
       "unit": "count",
-      "period": "2023",
+      "period": "2024",
       "values": [
-        ["physicalViolence", 643000],
-        ["sexualViolence", 325000],
-        ["burglary", 1516000]
+        ["physicalViolence", 658000],
+        ["sexualViolence", 320000],
+        ["burglary", 1066000]
       ]
     },
     {
       "id": "victimsShare",
       "unit": "percent",
-      "period": "2023",
+      "period": "2024",
       "values": [
         ["physicalViolence", 1.2],
         ["sexualViolence", 0.6],
-        ["burglary", 2.9]
+        ["burglary", 2.0]
       ]
     },
     {

@@ -5,7 +5,7 @@
 | Champ | Valeur |
 | --- | --- |
 | Indicateur | `ineligibilitySentences`, dossier « Institutions » (`institutions`), aussi dans « Sécurité et justice » (`security`), page de type série, demande du PO du 25/11/2026 |
-| Données | `briefings/manual/ineligibilitySentences.json`, saisi à la main le 2026-11-25 |
+| Données | `briefings/manual/ineligibilitySentences.json`, saisi à la main le 2026-11-25, valeurs relues à la source le 2026-12-01 |
 | Sources | Sénat, rapport n° 89 (2025-2026) de M. Olivier Bitz au nom de la commission des lois, sur la proposition de loi visant à créer un fichier national des personnes inéligibles, enregistré le 29/10/2025, https://www.senat.fr/rap/l25-089/l25-0891.pdf (pages imprimées), p. 17 : tableau « Nombre de condamnations pour des infractions faisant encourir la peine complémentaire obligatoire d'inéligibilité et taux de prononcé », « éléments transmis par le ministère de la justice au rapporteur » ; p. 18 : décisions d'inéligibilité du Conseil constitutionnel depuis 2021. Chiffres cités avec leur source |
 | Séries | `convictions` : condamnations pour une infraction qui fait encourir l'inéligibilité obligatoire, 2020-2024, 5 points ; `pronounced` : celles où la mesure a été prononcée, 2020-2024 ; `rate` : le taux de prononcé, en %, tel que le tableau l'arrondit. 2023 et 2024 « données provisoires » (`provisional`) |
 | Chiffre clé | 15 723 condamnations assorties de l'inéligibilité en 2024 (provisoire), en hausse (11 332 en 2023) |
@@ -36,6 +36,7 @@ Corrections reprises : la liste du II ne se limite pas à la probité (violences
 
 ## Mises à jour
 
+- **01/12/2026** : valeurs relues à la source, date de récupération au 01/12/2026.
 Aucune.
 
 ## Relecture

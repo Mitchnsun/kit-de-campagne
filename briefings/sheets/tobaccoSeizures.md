@@ -5,7 +5,7 @@
 | Champ | Valeur |
 | --- | --- |
 | Indicateur | `tobaccoSeizures`, dossier « Sécurité et justice » (`security`), aussi dans « Santé » (`health`), page de type série, demande du PO du 24/11/2026 |
-| Données | `briefings/manual/tobaccoSeizures.json`, saisi à la main le 2026-11-24 |
+| Données | `briefings/manual/tobaccoSeizures.json`, saisi à la main le 2026-11-24, valeurs relues à la source le 2026-12-01 |
 | Sources | 1. Douanes, Bilan de la douane 2025 (19/02/2026), p. 30-31 et tableau p. 51 : 2021 à 2025, les infractions, le montant, les saisies à l'étranger, la Nouvelle-Calédonie (p. 8). 2. Douanes, Bilan DGDDI 2024 (PDF du 24/03/2025), graphique 2019-2024 : 2020. 3. Douanes, Résultats 2019 (PDF du 02/06/2020) : « 360,3 t saisies sur le territoire national ». 4. Résultats 2018 (PDF du 19/03/2019) : 241,1 t. 5. Résultats 2017 (PDF du 29/05/2018), p. 29 : 259 t en 2016, 238,2 t en 2017, et à l'étranger 206,9 et 112,3 t. 6. OFDT, note de bilan 2026 (27/05/2026), p. 11 : 1,8 % des ventes. 7. OFDT, « L'approvisionnement en tabac des fumeurs en France 2014-2022 » (31/05/2024), p. 12-13. Les dates des Résultats sont celles de leur fichier PDF : aucune date n'est imprimée |
 | Série | `seizures` : tabac saisi par les douanes sur le territoire national, en tonnes, 2016-2025 |
 | Chiffre clé | 547,94 tonnes en 2025, en hausse (488,73 en 2024) |
@@ -31,7 +31,7 @@ Faite le 24/11/2026 : les Résultats 2017, 2018 et 2019 rouverts par l'agent pri
 
 ## Mises à jour
 
-Aucune.
+- **01/12/2026** : valeurs relues à la source, date de récupération au 01/12/2026 (Résultats 2017, 2018 et 2019 de la douane ; tableaux des Bilans 2024 et 2025).
 
 ## Relecture
 

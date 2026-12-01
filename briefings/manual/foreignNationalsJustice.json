@@ -1,6 +1,6 @@
 {
   "id": "foreignNationalsJustice",
-  "retrievedOn": "2026-11-09",
+  "retrievedOn": "2026-12-01",
   "sources": [
     {
       "producer": "Ministère de la Justice",
@@ -9,8 +9,8 @@
     },
     {
       "producer": "Ministère de l'Intérieur",
-      "publication": "Réponse à la question écrite n° 9474, Journal officiel du 2 décembre 2025",
-      "publishedOn": "2025-12-02"
+      "publication": "Insécurité et délinquance en 2025 : bilan statistique, édition 2026",
+      "publishedOn": "2026-07-09"
     },
     {
       "producer": "Ministère de la Justice",
@@ -68,14 +68,15 @@
     {
       "id": "suspectsForeignShare",
       "unit": "percent",
-      "period": "2024",
+      "period": "2025",
+      "sourceId": "Fiches 1, 3, 4, 5.1 et 5.2, p. 19",
       "values": [
         ["homicide", 18],
-        ["assault", 20],
+        ["assault", 16],
         ["sexualViolence", 13],
-        ["armedRobbery", 22],
-        ["violentTheft", 30],
-        ["burglary", 38]
+        ["armedRobbery", 18],
+        ["violentTheft", 33],
+        ["burglary", 36]
       ]
     },
     {
