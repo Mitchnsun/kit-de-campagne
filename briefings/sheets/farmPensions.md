@@ -6,7 +6,7 @@
 | --- | --- |
 | Indicateur | `farmPensions`, dossier « Travail et retraites » (`work`), aussi dans « Économie » (`economy`), page de type comparaison, ticket Mitchnsun/moi-president#571 (recherche du 30/11/2026) |
 | Données | `briefings/manual/farmPensions.json`, saisi à la main le 2026-11-30 |
-| Sources | MSA, « Les retraites du régime des non-salariés agricoles au 31 décembre 2025 » (2026-09-04), https://statistiques.msa.fr/wp-content/uploads/2026/09/TB-retraites-NSA-T4-2025-stock.pdf, licence `citation-only` |
+| Sources | MSA, « Les retraites du régime des non-salariés agricoles au 31 décembre 2025 » (2026-09-07, date de publication affichée par la MSA ; mise à jour du 2026-09-04), https://statistiques.msa.fr/wp-content/uploads/2026/09/TB-retraites-NSA-T4-2025-stock.pdf, licence `citation-only` |
 | Série `average` | euro, 2 points, 2024 à 2025 |
 | Chiffre clé | 508, 2025, tendance up |
 | Règles | Les seules valeurs lues dans le document du producteur ; aucune valeur vue seulement dans la presse ou un résumé de recherche (règle du PO du 30/11/2026). La recherche : `research/dossiers-agri-handicap-2026-11/` dans le dépôt de l'app |
@@ -26,4 +26,4 @@ Montants lus dans le tableau de bord MSA au 31/12/2025 (tableaux 7, 8 et 10) par
 
 ## Mises à jour
 
-Aucune.
+- **01/12/2026** : valeurs, chiffre clé et notes relus dans le tableau de bord NSA (stock au 31/12/2025, MSA, septembre 2026) et dans la fiche thématique du 23/11/2026, aucun écart ; date du tableau de bord : « Date de publication : 07 septembre 2026 » (affichée par la MSA ; dernière mise à jour le 04/09/2026), qui remplace le 2026-09-04 du fichier.

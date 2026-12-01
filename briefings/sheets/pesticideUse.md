@@ -26,4 +26,4 @@ Totaux recalculés le 30/11/2026 dans `Ventes de produits phytosanitaires en Fra
 
 ## Mises à jour
 
-Aucune.
+- **01/12/2026** (passe de vérification avant la 0.3.0) : page du SDES (24/07/2026) et fichier de données relus, 16 totaux et notes inchangés ; HRI1 relu sur le PDF du ministère (09/2026) ; pas de millésime 2025.
