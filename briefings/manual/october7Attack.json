@@ -1,11 +1,16 @@
 {
   "id": "october7Attack",
-  "retrievedOn": "2026-11-27",
+  "retrievedOn": "2026-12-01",
   "sources": [
     {
       "producer": "Commission d'enquête de l'ONU",
       "publication": "Rapport de la Commission internationale indépendante chargée d’enquêter dans le Territoire palestinien occupé, y compris Jérusalem-Est, et en Israël (A/HRC/56/26)",
       "publishedOn": "2024-06-14"
+    },
+    {
+      "producer": "Commission d'enquête de l'ONU",
+      "publication": "Rapport de la Commission internationale indépendante chargée d’enquêter dans le Territoire palestinien occupé, y compris Jérusalem-Est, et en Israël (A/HRC/62/22)",
+      "publishedOn": "2026-05-08"
     }
   ],
   "headline": {
@@ -47,8 +52,8 @@
       "id": "hostages",
       "frequency": "daily",
       "unit": "count",
-      "sourceId": "A/HRC/56/26, § 9",
-      "points": [["2023-10-07", 252]]
+      "sourceId": "A/HRC/62/22, § 69",
+      "points": [["2023-10-07", 251]]
     }
   ]
 }
