@@ -5,7 +5,7 @@
 | Champ | Valeur |
 | --- | --- |
 | Indicateur | `belgiumPlacements`, dossier « Santé » (`health`), page de type comparaison, ticket Mitchnsun/moi-president#572 (recherche du 30/11/2026) |
-| Données | `briefings/manual/belgiumPlacements.json`, saisi à la main le 2026-11-30 |
+| Données | `briefings/manual/belgiumPlacements.json`, saisi à la main le 2026-11-30, valeurs relues à la source le 2026-12-01 |
 | Sources | Cour des comptes, « L'accueil des Français en situation de handicap en Wallonie » (2024-09-18), https://www.ccomptes.fr/sites/default/files/2024-09/20240918-Accueil-francais-en-situation-de-handicap-en-Wallonie_0.pdf, licence `citation-only` |
 | Série `insured` | count, 2 points, 2013 à 2021 |
 | Chiffre clé | 4115, 2021, tendance up |
@@ -26,4 +26,4 @@ Chiffres relus le 30/11/2026 dans le PDF du rapport de la Cour des comptes (p. d
 
 ## Mises à jour
 
-- 01/12/2026 : la note sur le moratoire précise sa portée (rapport de la Cour des comptes, p. 47).
+- 01/12/2026 : la note sur le moratoire précise sa portée (rapport de la Cour des comptes, p. 47) ; valeurs relues à la source, date de récupération au 01/12/2026.

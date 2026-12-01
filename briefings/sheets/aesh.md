@@ -27,4 +27,4 @@ Effectifs, CDI, quotité et salaire relus le 30/11/2026 dans le PDF du chapitre 
 
 ## Mises à jour
 
-Aucune.
+- **01/12/2026** : passe de vérification ; valeurs relues dans le Panorama 2025-2026, aucun écart.

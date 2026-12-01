@@ -26,4 +26,4 @@ Taux relus dans `ECRT2026_F22.xlsx` (Insee, figures 3 et 4) par un agent Claude 
 
 ## Mises à jour
 
-Aucune.
+- **01/12/2026** : valeurs, chiffre clé et notes relus dans l'édition 2026 d'« Emploi, chômage, revenus du travail » (Insee, 02/07/2026, figures 3 et 4) et dans les chiffres clés CNSA 2026, aucun écart ; aucune publication plus récente.

@@ -26,4 +26,4 @@ Taux relus le 30/11/2026 dans le PDF de la CNSA (Repères statistiques n° 24, p
 
 ## Mises à jour
 
-Aucune.
+- **01/12/2026** : valeurs, chiffre clé et notes relus dans la CNSA RS n° 24 (avril 2025), aucun écart ; aucune édition plus récente (RS n° 25 à 28 d'autres sujets).

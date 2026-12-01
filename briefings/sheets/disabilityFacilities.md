@@ -5,7 +5,7 @@
 | Champ | Valeur |
 | --- | --- |
 | Indicateur | `disabilityFacilities`, dossier « Santé » (`health`), page de type série, ticket Mitchnsun/moi-president#572 (recherche du 30/11/2026) |
-| Données | `briefings/manual/disabilityFacilities.json`, saisi à la main le 2026-11-30 |
+| Données | `briefings/manual/disabilityFacilities.json`, saisi à la main le 2026-11-30, valeurs relues à la source le 2026-12-01 |
 | Sources | DREES, « Personnes en situation de handicap (indicateurs territoriaux) » (2026-10-06), https://data.drees.solidarites-sante.gouv.fr/explore/dataset/627_personnes-en-situation-de-handicap/, licence `etalab-2.0` ; DREES, « L'enquête auprès des établissements et services pour enfants et adultes handicapés (ES-Handicap) » (2025-11-19), https://data.drees.solidarites-sante.gouv.fr/explore/dataset/434_l-enquete-aupres-des-etablissements-et-services-pour-enfants-et-adultes-hand/, licence `etalab-2.0` |
 | Série `adultHousing` | perThousand, 13 points, 2013 à 2025 |
 | Série `childInstitutions` | perThousand, 13 points, 2013 à 2025 |
@@ -27,4 +27,5 @@ Taux d'équipement lus dans l'API des indicateurs territoriaux de la DREES (jeu 
 
 ## Mises à jour
 
+- **01/12/2026** : valeurs relues à la source, date de récupération au 01/12/2026.
 Aucune.
