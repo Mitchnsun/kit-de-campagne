@@ -1,0 +1,51 @@
+{
+  "id": "belgiumPlacements",
+  "retrievedOn": "2026-11-30",
+  "sources": [
+    {
+      "producer": "Cour des comptes",
+      "publication": "L'accueil des Français en situation de handicap en Wallonie",
+      "publishedOn": "2024-09-18"
+    }
+  ],
+  "headline": {
+    "series": "insured",
+    "period": "2021",
+    "value": 4115,
+    "trend": "up"
+  },
+  "series": [
+    {
+      "id": "insured",
+      "frequency": "annual",
+      "unit": "count",
+      "points": [
+        [
+          "2013",
+          1472
+        ],
+        [
+          "2021",
+          4115
+        ]
+      ]
+    }
+  ],
+  "breakdowns": [
+    {
+      "id": "byAge",
+      "unit": "count",
+      "period": "2022",
+      "values": [
+        [
+          "adults",
+          7000
+        ],
+        [
+          "children",
+          1200
+        ]
+      ]
+    }
+  ]
+}

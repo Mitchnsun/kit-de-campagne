@@ -1,0 +1,67 @@
+{
+  "id": "disabilityEmployment",
+  "retrievedOn": "2026-11-30",
+  "sources": [
+    {
+      "producer": "Insee",
+      "publication": "Travail, santé et handicap",
+      "publishedOn": "2026-07-02"
+    },
+    {
+      "producer": "CNSA",
+      "publication": "Les chiffres clés de l'aide à l'autonomie 2026",
+      "publishedOn": "2026-06-30"
+    }
+  ],
+  "headline": {
+    "series": "unemployment",
+    "period": "2025",
+    "value": 11.5,
+    "trend": null
+  },
+  "series": [
+    {
+      "id": "unemployment",
+      "frequency": "annual",
+      "unit": "percent",
+      "points": [
+        [
+          "2025",
+          11.5
+        ]
+      ]
+    }
+  ],
+  "breakdowns": [
+    {
+      "id": "employment",
+      "unit": "percent",
+      "period": "2025",
+      "values": [
+        [
+          "disabled",
+          41.4
+        ],
+        [
+          "all",
+          69.3
+        ]
+      ]
+    },
+    {
+      "id": "unemploymentRates",
+      "unit": "percent",
+      "period": "2025",
+      "values": [
+        [
+          "disabled",
+          11.5
+        ],
+        [
+          "all",
+          7.7
+        ]
+      ]
+    }
+  ]
+}
