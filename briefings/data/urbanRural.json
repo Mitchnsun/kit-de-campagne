@@ -1,6 +1,6 @@
 {
   "id": "urbanRural",
-  "retrievedOn": "2026-11-02",
+  "retrievedOn": "2026-12-01",
   "sources": [
     { "producer": "Insee", "publication": "La grille de densité 2025", "publishedOn": "2026-05-15" }
   ],

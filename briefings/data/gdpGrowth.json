@@ -1,6 +1,6 @@
 {
   "id": "gdpGrowth",
-  "retrievedOn": "2026-11-02",
+  "retrievedOn": "2026-12-01",
   "sources": [
     {
       "producer": "Insee",
@@ -10,7 +10,7 @@
     {
       "producer": "Insee",
       "publication": "Comptes nationaux trimestriels",
-      "publishedOn": "2026-10-30"
+      "publishedOn": "2026-11-27"
     }
   ],
   "headline": { "series": "growth", "period": "2025", "value": 0.805, "trend": "down" },
@@ -91,14 +91,14 @@
       "unit": "percent",
       "sourceId": "011794844",
       "points": [
-        ["2024-Q4", -0.1],
+        ["2024-Q4", 0],
         ["2025-Q1", 0.2],
         ["2025-Q2", 0.2],
         ["2025-Q3", 0.5],
         ["2025-Q4", 0.2],
         ["2026-Q1", -0.2],
         ["2026-Q2", 0],
-        ["2026-Q3", -0.1]
+        ["2026-Q3", -0.2]
       ]
     }
   ]

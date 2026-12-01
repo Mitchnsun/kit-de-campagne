@@ -5,7 +5,7 @@
 | Champ | Valeur |
 | --- | --- |
 | Indicateur | `gdpGrowth`, partie de la page composite `growth` (« PIB et croissance »), dossier « Économie et fiscalité » (`economy`), page de type série à deux volets (annuel, trimestriel), ticket #25 de l'app |
-| Données | `briefings/data/gdpGrowth.json`, écrit par `yarn briefings gdpGrowth` le 2026-11-02 |
+| Données | `briefings/data/gdpGrowth.json`, écrit par `yarn briefings gdpGrowth` le 2026-12-01 |
 | Sources | Insee, « Les comptes de la Nation en 2025 », Insee Première n° 2105, https://www.insee.fr/fr/statistiques/8996855 (en anglais : https://www.insee.fr/en/statistiques/9003381) ; Insee, « Comptes nationaux trimestriels », https://www.insee.fr/fr/metadonnees/source/serie/s1185 ; séries de la BDM par son API SDMX, sans clé ; Licence Ouverte 2.0 |
 | Séries | `growth` : PIB, évolution en volume, comptes annuels base 2020, BDM `011779995`, 2000 à 2025 ; `gdp` : PIB à prix courants, en milliards d'euros (BDM `011779992`, en millions), 2000 à 2025 ; `quarterly` : PIB, évolution en volume, CVS-CJO, BDM `011794844`, les 8 derniers trimestres (2024-T4 à 2026-T3) |
 | Statuts | 2025 provisoire, 2024 semi-définitif, 2023 et avant définitifs (comptes annuels) ; tous les trimestres sont marqués définitifs par l'Insee |
@@ -146,6 +146,7 @@ Presse et autres (recoupement, pas utilisés comme preuve principale) :
 - **16/11/2026** (Mitchnsun/moi-president#457) : notes « À savoir » relues (revue d'un joueur, réécriture, recherches et contre-vérification par des agents Claude, modèle Sonnet, validées par le PO) ; notes (← ancien numéro) : 1 nouvelle, 2 ← 2 + 4, 3 ← 3, 4 ← 1 ; fait ajouté (note 1) : Insee, « Produit Intérieur Brut (PIB) et ses composants », paru le 23/09/2016, https://www.insee.fr/fr/statistiques/2415846, seconde vérification : conforme.
 - **03/11/2026, projections de la Banque de France (#25)** : relevées par le PO sur banque-france.fr, que les scripts ne peuvent pas lire. « Projections macroéconomiques intermédiaires – Septembre 2026 », mises en ligne le 15/09/2026, hypothèses de l'Eurosystème arrêtées au 19/08/2026. Croissance du PIB : 0,4 % en 2026, 0,9 % en 2027, 1,2 % en 2028. IPCH : 2,3 %, 1,9 %, 1,6 % ; hors énergie et alimentation : 1,6 %, 2,3 %, 1,9 %. Édition précédente (juin 2026) : PIB 0,5 / 0,9 / 1,2 %, IPCH 2,5 / 1,7 / 1,7 %.
 - **Double vérification** (agent Claude Sonnet, sans le site de la Banque de France) : les neuf valeurs de septembre et celles de juin sont conformes (Daf-Mag et Franceinfo lus, résumés des pages de la Banque de France). « Intermédiaires », le 15/09 et le gel au 19/08 sont conformes. Non trouvé : les conditions de réutilisation de la Banque de France (mentions légales en 403). Un indicateur ne pouvant avoir à la fois des données de script et une saisie à la main, la page devient composite (PO, 03/11/2026 : un volet à part) : `growth`, « PIB et croissance », avec deux parties, `gdpGrowth` (ces comptes nationaux) et `growthProjections` (les projections, voir `growthProjections.md`).
+- **01/12/2026** (lot L2 de la passe 0.3.0) : `yarn briefings gdpGrowth` relancé après les résultats détaillés du T3 2026 (27/11/2026) : T3 2026 −0,1 → −0,2, T4 2024 −0,1 → 0,0 ; annuel inchangé ; chiffres relus dans l'API BDM (S0).
 
 ## Relecture
 

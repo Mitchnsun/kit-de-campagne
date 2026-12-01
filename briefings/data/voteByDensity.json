@@ -1,11 +1,11 @@
 {
   "id": "voteByDensity",
-  "retrievedOn": "2026-11-16",
+  "retrievedOn": "2026-12-01",
   "sources": [
     {
       "producer": "Ministère de l'Intérieur, data.gouv.fr",
       "publication": "Données des élections agrégées",
-      "publishedOn": "2026-04-05"
+      "publishedOn": "2026-07-07"
     },
     { "producer": "Insee", "publication": "La grille de densité 2025", "publishedOn": "2025-07-21" }
   ],

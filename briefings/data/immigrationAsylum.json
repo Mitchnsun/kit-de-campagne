@@ -1,6 +1,6 @@
 {
   "id": "immigrationAsylum",
-  "retrievedOn": "2026-11-02",
+  "retrievedOn": "2026-12-01",
   "sources": [
     {
       "producer": "Insee",
@@ -10,7 +10,7 @@
     {
       "producer": "Eurostat",
       "publication": "Permis délivrés pour la première fois par raison, durée de validité et nationalité",
-      "publishedOn": "2026-10-22"
+      "publishedOn": "2026-11-23"
     },
     {
       "producer": "Eurostat",
@@ -20,7 +20,7 @@
     {
       "producer": "Eurostat",
       "publication": "Acquisition de nationalité par classe d'âge, sexe et nationalité précédente",
-      "publishedOn": "2026-03-27"
+      "publishedOn": "2026-11-26"
     }
   ],
   "headline": { "series": "immigrants", "period": "2025", "value": 7970000, "trend": null },

@@ -1,6 +1,6 @@
 {
   "id": "emissions",
-  "retrievedOn": "2026-11-02",
+  "retrievedOn": "2026-12-01",
   "sources": [
     { "producer": "Citepa", "publication": "Secten, édition 2026", "publishedOn": "2026-06-16" }
   ],
