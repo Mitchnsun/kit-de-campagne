@@ -59,10 +59,12 @@ Faite le 09/11/2026 par un agent Claude (modèle Sonnet) qui cherche sur le web,
 
 ## Mises à jour
 
+- **01/12/2026** (lot L8, lecture des PDF de budget.gouv.fr téléchargés le 01/12/2026) : PAP « Engagements financiers de l'État » 2027 relu : un choc de +1 point (100 points de base) au 1er janvier 2027 coûterait 3,4 Md€ la première année et environ 19 Md€ la cinquième (p. 37) ; PLF 2027 : charge de la dette, SNCF comprise, 51,6 (2025), 59,3 (LFI 2026), 63,4 (révisé 2026) et 72,9 (2027) (p. 14), neutralisation de la provision d'indexation de 8,5 Md€ (tableau de financement) : conformes, aucune valeur changée.
 - **16/11/2026** (Mitchnsun/moi-president#457) : notes « À savoir » relues (revue d'un joueur, réécriture, recherches et contre-vérification par des agents Claude, modèle Sonnet, validées par le PO) ; notes (← ancien numéro) : 1 ← 1 réécrite, 2 ← 4, 3 ← 3 complétée, 4 ← 2 ; sigle développé ; fait ajouté (note 3) : Cour des comptes, « Analyse de l'exécution budgétaire 2025, Compte de commerce Gestion de la dette et de la trésorerie de l'État », avril 2026, https://www.ccomptes.fr/sites/default/files/2026-04/NEB-2026-Gestion-dette-et-tresorerie-Etat.pdf, seconde vérification : conforme.
 
 **09/11/2026** : le bloc « Ce qu'on entend » ne garde que les fausses vérités que les chiffres de la page démentent (décision du PO) : affirmations retirées : « On entend que la dette, c'est 50 000 € par Français. ».
 - **09/11/2026** : l'affirmation sur la dette par habitant revient, à la demande du PO, sous la forme d'une fausse vérité (« chaque Français doit 50 000 € à cause de la dette publique ») : la dette publique est celle des administrations, pas une dette personnelle exigible des habitants ; le calcul (environ 50 100 €, 3 460,1 Md€ pour 69,1 millions d'habitants) et la dette nette (3 242,7 Md€) restent ceux de la contre-vérification.
+- **01/12/2026** : relue contre les sources : aucune publication plus récente, aucun écart ; le PLF 2027 n'est pas adopté (rejeté par l'Assemblée le 04/11/2026, examiné au Sénat du 01 au 09/12/2026) ; PAP « Engagements financiers de l'État » non rouvert (budget.gouv.fr bloqué).
 
 ## Relecture
 

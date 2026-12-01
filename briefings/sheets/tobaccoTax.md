@@ -18,7 +18,7 @@ Valeurs écartées : la TVA sur le tabac (une seule année isolée, 2013) ; les 
 
 1. L'affectation : CCSS septembre 2018, p. 52 (« Elle est devenue l'unique affectataire des taxes tabacs ») ; la TVA d'un paquet : OFDT, note de bilan 2026, p. 10 (2,17 €).
 2. Le pic de 2020 : CCSS septembre 2021, p. 57.
-3. Les prévisions et les droits de licence : CCSS octobre 2026, p. 63 (11,4 et 10,7 Md€ ; 12,6 Md€ net ; 0,3 Md€).
+3. Les prévisions et les droits de licence : CCSS octobre 2026, p. 63 et tableau 3 (11,49 Md€ en 2026, soit 11,5 ; 11,4 Md€ net de frais d'assiette et de recouvrement ; 10,7 Md€ en 2027 ; 12,6 Md€ net en 2025 ; 0,3 Md€). Le règlement tardif de 656 M€ de 2025 n'est pas écrit dans la note (décision du PO).
 4. Le coût social : OFDT 2023, p. 1 et p. 10 (156 Md€, 73 189 vies, 16,5 Md€ de soins, 13 Md€ de taxes ; le tableau 3 p. 9 donne 16 439 M€).
 
 ## « Ce qu'on entend »
@@ -32,6 +32,7 @@ Faite le 24/11/2026 par un agent Claude (modèle Sonnet) qui a rouvert les 15 ra
 
 ## Mises à jour
 
+- **01/12/2026** (vérification avant la 0.3.0) : relu avant la 0.3.0 (CCSS d'octobre 2026, tableau 3 : 12 744 ; 12 687 ; 11 490 ; 10 723 M€), aucune valeur changée ; note 3 : 11,4 → 11,5 Md€ pour 2026, comme la courbe (11,49), avec « 11,4 net des frais de recouvrement » entre parenthèses.
 Aucune. La CCSS de septembre ou d'octobre 2027 donnera l'exécuté 2026.
 
 ## Relecture

@@ -50,6 +50,7 @@ Faite le 09/11/2026 par un agent Claude (modèle Sonnet) qui cherche sur le web,
 ## Mises à jour
 
 - **16/11/2026** (Mitchnsun/moi-president#457) : notes « À savoir » relues (revue d'un joueur, réécriture, recherches et contre-vérification par des agents Claude, modèle Sonnet, validées par le PO) ; notes (← ancien numéro) : 1 ← 2, 2 ← 1 complétée, 3 ← 3 réécrite, 4 ← 4 réécrite ; fait ajouté (note 2) : Eurostat, glossaire Statistics Explained « Purchasing power standard (PPS) » (non daté), https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Purchasing_power_standard_(PPS), seconde vérification : conforme.
+- **01/12/2026** : API Eurostat relues (tesem160, nama_10_lp_ulc, nama_10_a10, nama_10_a10_e du 30/11/2026 ; rd_e_gerdtot du 03/11/2026), tableur de l'OEB et baromètre de mars 2026 rouverts ; révision : Suède 2025 108,7 → 108,8 ; aucun autre écart.
 
 ## Relecture
 

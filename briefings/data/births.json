@@ -1,6 +1,6 @@
 {
   "id": "births",
-  "retrievedOn": "2026-11-25",
+  "retrievedOn": "2026-12-01",
   "sources": [
     { "producer": "Insee", "publication": "Bilan démographique 2025", "publishedOn": "2026-10-29" }
   ],

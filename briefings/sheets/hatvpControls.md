@@ -5,7 +5,7 @@
 | Champ | Valeur |
 | --- | --- |
 | Indicateur | `hatvpControls`, dossier « Institutions » (`institutions`), page de type série, demande du PO du 25/11/2026 |
-| Données | `briefings/manual/hatvpControls.json`, saisi à la main le 2026-11-25 |
+| Données | `briefings/manual/hatvpControls.json`, saisi à la main le 2026-11-25, valeurs relues à la source le 2026-12-01 |
 | Sources | 1. HATVP, Synthèse du rapport d'activité 2025, https://www.hatvp.fr/wordpress/wp-content/uploads/2026/05/HATVP_4-PAGES_dp.pdf (PDF du 19/05/2026) : 10 362 reçues, 5 795 contrôlées, 57 transmissions au parquet, 38,6 %, 641 avis, 3 % d'incompatibilité. 2. HATVP, rapports d'activité 2017 à 2024, bloc « Les chiffres clés de l'année » de chaque page https://www.hatvp.fr/rapports_activite/rapport_<année>/ ; la date retenue est celle du PDF du rapport 2024 (29/04/2025). Les pages de 2015 et 2016 répondent par une erreur (500). Chiffres cités avec leur source |
 | Séries | `received` : déclarations de patrimoine et d'intérêts reçues, 2017-2025, 9 points ; `controlled` : déclarations contrôlées, 2019-2025, 7 points |
 | Chiffre clé | 5 795 déclarations contrôlées en 2025, en hausse (5 122 en 2024) |
@@ -36,7 +36,7 @@ Corrections reprises : la note sur 2024 ne fait plus des 13 000 déclarations l'
 
 ## Mises à jour
 
-Aucune.
+- **01/12/2026** : valeurs relues à la source, date de récupération au 01/12/2026 (synthèse 2025 et pages « Les chiffres clés de l'année » des rapports d'activité 2017 à 2024 ; le tableau du Bilan des dix ans, qui diverge, n'est pas une source de ce fichier, arbitrage D5).
 
 ## Relecture
 

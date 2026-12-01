@@ -46,6 +46,7 @@ Points d'attention, sans effet sur les chiffres : la date de l'édition de juin 
 ## Mises à jour
 
 - **16/11/2026** (Mitchnsun/moi-president#457) : notes « À savoir » relues (revue d'un joueur, réécriture, recherches et contre-vérification par des agents Claude, modèle Sonnet, validées par le PO) ; ordre inchangé ; note 1 réécrite.
+- **01/12/2026** : relue contre la page de la Banque de France : identique ; prochaines projections (Eurosystème) attendues mi-décembre 2026 : à saisir alors (années 2026 à 2029 probables).
 
 ## Relecture
 

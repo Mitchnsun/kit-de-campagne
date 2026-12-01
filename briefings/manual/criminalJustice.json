@@ -1,6 +1,6 @@
 {
   "id": "criminalJustice",
-  "retrievedOn": "2026-11-09",
+  "retrievedOn": "2026-12-01",
   "sources": [
     {
       "producer": "Ministère de la Justice",
@@ -72,10 +72,11 @@
       "id": "firmPrisonShare",
       "frequency": "annual",
       "unit": "percent",
-      "status": { "2024": "provisional" },
+      "status": { "2024": "semiDefinitive", "2025": "provisional" },
       "points": [
         ["2017", 25],
-        ["2024", 24]
+        ["2024", 24],
+        ["2025", 24]
       ]
     },
     {

@@ -60,7 +60,9 @@ Faite le 09/11/2026 par un agent Claude (modèle Sonnet) qui cherche sur le web,
 
 ## Mises à jour
 
+- **01/12/2026** (lot L8, lecture des PDF de budget.gouv.fr téléchargés le 01/12/2026) : DPT 2027, relu : 2017 à 2025 des droits et pénalités (ligne 25 bis, 17 135 en 2025, p. 81), contrôles sur place (ligne 15, 39 009, p. 80), encaissements (11 442 ; 11 369, p. 93), crédits non remboursés (3 380 ; 8 392, p. 81), dénonciations (1 735), avis de la CIF (282), 1 101 M€, 2 138 dossiers (p. 91), condamnations 534 et 418 (p. 173), taux de poursuites 57,8 % (p. 173), peines et amende de 68 099 € (p. 174), 17 CJIP et 1 782 896 358 € (p. 177) : conformes, aucune valeur changée. La valeur 2025, qui n'avait pas été ouverte, est confirmée.
 - **16/11/2026** (Mitchnsun/moi-president#457) : notes « À savoir » relues (revue d'un joueur, réécriture, recherches et contre-vérification par des agents Claude, modèle Sonnet, validées par le PO) ; notes (← ancien numéro) : 1 ← 2 réécrite, 2 ← 3, 3 ← 4 réécrite, 4 ← 1 ; sigle développé.
+- **01/12/2026** (vérification avant la 0.3.0) : 2017 à 2024 relues dans le DPT 2026 (copie de l'Assemblée nationale), aucun écart ; 2025 non relu (budget.gouv.fr fermé aux téléchargements automatiques).
 
 ## Relecture
 

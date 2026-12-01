@@ -18,6 +18,7 @@
 | `maxUnder55`, `max55to56`, `max57AndOver` | Règlement général, art. 9, § 4, 2° (le texte écrit « âgés de moins 55 ans », sans « de ») | 548, 685, 822 jours |
 | `coefficient` | Règlement général, art. 9, § 1er, 1°, al. 2 | 0,75 |
 | `floor` | Règlement général, art. 9, § 4, 1°, al. 1 | 182 jours |
+| `floorFirstEntrants` | Règlement général, art. 9, § 4, 1°, al. 1, seconde phrase (en application de l'art. 3, § 1er bis) : primo-entrants, depuis le 1er avril 2026 | 152 jours |
 | `breakUnder55`, `break55AndOver` | Règlement général, art. 9, § 8, 2°, a) (avenant n° 2 du 10 avril 2026, art. 2, 2°, d) : même texte) | 456, 624 jours ; pas de palier à 57 ans |
 | `breakExtension` | Convention, art. 2, § 14, al. 2 | sans chiffre |
 | `breakStart` et la date `conventionalBreakRule` | Convention, art. 11, § 7 | 1er septembre 2026 |
@@ -41,6 +42,7 @@ Faite le 25/11/2026 par un agent Claude (modèle Sonnet) qui a ouvert chaque tex
 ## Mises à jour
 
 - **25/11/2026** : la quatrième source, la fiche « Durée d'indemnisation » de l'Unédic, est remplacée par le décret n° 2023-33, qui fixe la date du calendrier ; les textes lus sur Légifrance dans un navigateur le 25/11/2026 (`research/briefings-quiz-2026-11/releve-navigateur-legifrance.md` de l'app).
+- **01/12/2026** : texte consolidé du règlement général (version du 01/09/2026, avenants n° 1 et 2) rouvert : les 11 citations sont conformes mot pour mot ; une règle de plus, `floorFirstEntrants` : « Toutefois, en application du §1er bis de l'article 3, la durée minimale d'indemnisation ne peut être inférieure à 152 jours calendaires. » (art. 9, § 4, 1°, al. 1 ; primo-entrants, 5 mois de travail au lieu de 6 depuis le 01/04/2026, décret n° 2026-214 du 28/03/2026, arrêté du 28/03/2026, loi n° 2025-989 du 24/10/2025, non lus sur Légifrance) ; fiche Unédic « Durée d'indemnisation » (05/10/2026), circulaire n° 2026-06 et IR n° 270 (8,2 % au 3e trimestre 2026) relus.
 
 ## Relecture
 

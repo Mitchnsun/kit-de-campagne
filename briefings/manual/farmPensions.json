@@ -1,11 +1,11 @@
 {
   "id": "farmPensions",
-  "retrievedOn": "2026-11-30",
+  "retrievedOn": "2026-12-01",
   "sources": [
     {
       "producer": "MSA",
       "publication": "Les retraites du régime des non-salariés agricoles au 31 décembre 2025",
-      "publishedOn": "2026-09-04"
+      "publishedOn": "2026-09-07"
     }
   ],
   "headline": {

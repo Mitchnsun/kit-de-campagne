@@ -5,7 +5,7 @@
 | Champ | Valeur |
 | --- | --- |
 | Indicateur | `housingStock`, dossier « Pouvoir d'achat et logement » (`purchasingPower`), volet « Le parc » de la page composite `housing` (voir `housing.md`), page de type série, recherche du 09/11/2026 |
-| Données | `briefings/manual/housingStock.json`, saisi à la main le 2026-11-10 depuis la BDM de l'Insee (dataflow PARC-LOGEMENTS, mis à jour le 30/09/2026), le fichier France de LOVAC et l'API d'Eurostat (valeurs relues par la contre-vérification) |
+| Données | `briefings/manual/housingStock.json`, saisi à la main le 2026-11-10, valeurs relues à la source le 2026-12-01 depuis la BDM de l'Insee (dataflow PARC-LOGEMENTS, mis à jour le 30/09/2026), le fichier France de LOVAC et l'API d'Eurostat (valeurs relues par la contre-vérification) |
 | Sources | 1. Insee, « Parc de logements au 1er janvier 2026, Insee Focus n° 388 », https://www.insee.fr/fr/statistiques/9055697, séries BDM https://www.insee.fr/fr/statistiques/serie/001791241 (et 001791242, 001791243, 001791244, 001791247, 001791251, 001791252, 001791253), Licence Ouverte 2.0. 2. Ministère de la Transition écologique (DGALN, traitement Cerema, source DGFiP 1767 bis Com), « Logements vacants du parc privé par commune, département, région, France, de 2020 à 2026 », https://www.data.gouv.fr/datasets/61816c6e23197bb34835228e, fichier https://static.data.gouv.fr/resources/logements-vacants-du-parc-prive-par-commune-departement-region-france/20260625-163737/lovac-opendata-france26.csv, Licence Ouverte 2.0 (indiquée sur data.gouv.fr). 3. Eurostat, « Distribution de la population par statut d'occupation du logement, par type de ménage et par groupe de revenu » (`ilc_lvho02`), https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho02/default/table?lang=fr, licence Eurostat (« Source : Eurostat »), pour l'affirmation et le `readFirst` |
 | Dates de publication | 2026-09-30 (Insee Focus n° 388, « Paru le » de la page et mise à jour de la BDM) ; 2026-06-25 (mise à jour du jeu LOVAC sur data.gouv.fr) ; 2026-10-20 (mise à jour de `ilc_lvho02`) |
 | Séries | `dwellings`, `mainResidences`, `secondaryHomes`, `vacant` : logements, résidences principales, résidences secondaires et logements occasionnels, logements vacants au 1er janvier, France hors Mayotte, 1982 à 2026, 45 points chacune, comptes de l'Insee en milliers saisis × 1 000 (38 617 000 en 2026 = « 38 617 milliers ») ; 2024, 2025 et 2026 provisoires. `owners`, `privateTenants`, `publicTenants`, `rentFree` : propriétaires, locataires d'un bailleur privé, d'un bailleur public, logés gratuitement, en % des ménages, 1982 à 2026, 45 points, mêmes années provisoires. `privateVacant` (3 160 235) et `privateVacantOver2Years` (1 179 845) : un seul point, le millésime 2026 de LOVAC (colonnes `pp_vacant` et `pp_vacant_plus_2ans`) |
@@ -55,6 +55,7 @@ Faite le 10/11/2026 par un agent Claude (modèle Sonnet) qui cherche sur le web,
 ## Mises à jour
 
 - **16/11/2026** (Mitchnsun/moi-president#457) : notes « À savoir » relues (revue d'un joueur, réécriture, recherches et contre-vérification par des agents Claude, modèle Sonnet, validées par le PO) ; notes (← ancien numéro) : 1 ← 1 réécrite, 2 ← 3 réécrite, 3 ← 2 réécrite, 4 ← 4 réécrite ; sigles développés.
+- **01/12/2026** : valeurs relues à la source, date de récupération au 01/12/2026.
 
 ## Relecture
 

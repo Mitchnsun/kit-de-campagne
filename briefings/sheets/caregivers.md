@@ -5,7 +5,7 @@
 | Champ | Valeur |
 | --- | --- |
 | Indicateur | `caregivers`, dossier « Santé » (`health`), aussi dans « Travail et retraites » (`work`), page de type série, ticket Mitchnsun/moi-president#572 (recherche du 30/11/2026) |
-| Données | `briefings/manual/caregivers.json`, saisi à la main le 2026-11-30 |
+| Données | `briefings/manual/caregivers.json`, saisi à la main le 2026-11-30, valeurs relues à la source le 2026-12-01 |
 | Sources | Cnaf, « Toutes prestations - Répartition des allocataires selon la prestation [National] » (2026-11-23), https://data.caf.fr/explore/dataset/s_ben_nat/, licence `etalab-2.0` ; DREES, « Le nombre de proches aidants à la vie quotidienne baisse de 6 % entre 2008 et 2022, et l’aide apportée s’intensifie » (2026-06-24), https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse/etudes-et-resultats/260624_nombre-de-proches-aidants, licence `etalab-2.0` |
 | Série `ajpa` | count, 6 points, 2020 à 2025 |
 | Chiffre clé | 2118, 2025, tendance up |
@@ -26,4 +26,5 @@ Bénéficiaires de décembre relus dans le jeu `s_ben_nat` de la Cnaf (champ `in
 
 ## Mises à jour
 
+- **01/12/2026** : valeurs relues à la source, date de récupération au 01/12/2026.
 Aucune.

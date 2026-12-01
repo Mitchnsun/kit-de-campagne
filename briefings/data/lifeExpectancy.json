@@ -1,6 +1,6 @@
 {
   "id": "lifeExpectancy",
-  "retrievedOn": "2026-11-11",
+  "retrievedOn": "2026-12-01",
   "sources": [
     { "producer": "Insee", "publication": "Bilan démographique 2025", "publishedOn": "2026-01-13" }
   ],

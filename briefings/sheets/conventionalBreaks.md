@@ -9,7 +9,7 @@
 | Sources | Dares, « Les ruptures conventionnelles en 2024 » (Dares Résultats n° 15, Ayoub Berami, 8 avril 2026), https://dares.travail-emploi.gouv.fr/publication/les-ruptures-conventionnelles-en-2024, fichier `Données_ DR_ruptures co_2024_actualisé.xlsx`, feuille « Graphique 1 » ; Dares, « Les mouvements de main-d'œuvre », page de données mise à jour le 22 octobre 2026, https://dares.travail-emploi.gouv.fr/donnees/les-mouvements-de-main-doeuvre, fichiers `Dares_Données annuelles_Mouvements de main-doeuvre_DI2026T2_corrige.xlsx` (feuille « MMO_annuels ») et `Dares_Données trimestrielles-Mouvements de main-doeuvre_DI2026T2_corrige.xlsx` (feuille « MMO_trimestriels »). Mentions légales de la Dares : contenus « librement et gratuitement réutilisables dans les conditions fixées par la loi n°78-753 du 17 juillet 1978 » ; les liens pointent vers les pages, pas vers les fichiers, comme elle le demande (sauf le fichier de l'étude, dont l'adresse est dans la page). Citation seule dans le registre |
 | Séries | `homologatedFrance` : « Nombre de ruptures en France » (col. D), 2021 à 2024 ; `homologatedMetro` : « Nombre de ruptures en France métropolitaine » (col. B), 2008 à 2024, arrondies à l'unité (2013 à 2020 ont des décimales dans le fichier) ; champ « France, secteur privé » (A24) ; `declaredAnnual` : « Ruptures conventionnelles...11 » (col. K), « Ensemble des établissements / Ensemble des secteurs », 2008 à 2025 ; `declaredQuarterly` : même colonne, trimestriel, 2008-T3 à 2026-T2 (2008-T1 et T2 à 0, écartés) ; champ des MMO : « France métropolitaine du champ privé hors agriculture, hors contrats intérimaires et hors particuliers employeurs » |
 | Chiffre clé | 538 433 homologuées en France en 2024 (la publication écrit 538 400), en baisse (544 038 en 2023) ; le dernier trimestre déclaré à côté, 118 128 au 2e trimestre 2026 |
-| Règles | Deux comptes jamais additionnés ni comparés comme un seul : les homologations à la date de la demande, les déclarations sociales à la date de fin du contrat. Le total des homologations de 2025 n'est pas encore publié |
+| Règles | Deux comptes jamais additionnés ni comparés comme un seul : les homologations à date d'homologation, les déclarations sociales à la date de fin du contrat. Le total des homologations de 2025 n'est pas encore publié |
 | Première édition | La prochaine édition du kit |
 
 ## « À savoir »
@@ -25,7 +25,7 @@ Le relevé du navigateur (rapport `research/briefings-quiz-2026-11/releve-naviga
 
 ## Mises à jour
 
-Aucune.
+- **01/12/2026** : lu au navigateur sur la page de la Dares (22/10/2026, T2 2026 ; 514 854, 514 768, 518 619 en 2023, 2024, 2025 dans les mouvements de main-d'œuvre ; 118 128 en 2026-T2) : valeurs conformes. Note 2 corrigée : la Dares mesure les ruptures « à date d'homologation (contrairement aux mouvements de main-d'œuvre, qui sont enregistrés à la date de rupture de contrat) », non « à la date de la demande ». Note 4 confirmée (durée d'indemnisation réduite au 1er septembre 2026, arrêté du 19/06/2026). Pas de fichier T3 2026 ; pas d'édition « en 2025 » des ruptures conventionnelles.
 
 ## Relecture
 

@@ -2,7 +2,7 @@
 
 **Vérifiée le 02/11/2026** : tous les chiffres saisis concordent avec au moins une autre source officielle (avis n° 2026-5 du HCFP, dossier de presse « Budget 2027 », rapport économique, social et financier, projets annuels de performances, rapport de la commission des finances, Insee pour 2025) ; aucune erreur de transcription. Notes reprises de la vérification (périmètre des soldes, prévisions incertaines, crédits bruts, santé).
 
-**À dater dans la page** : à l'Assemblée nationale, l'article liminaire a été supprimé en séance le 14/10/2026 (amendement I-312) ; ses chiffres restent ceux du projet déposé, repris par le rapport économique et l'avis du HCFP. Au 02/11/2026, la première partie est en discussion, son vote solennel prévu le 03/11 ; la seconde partie (état B) n'est pas commencée. Ces chiffres sont à remplacer par ceux de la loi votée.
+**À dater dans la page** : au 01/12/2026, le projet de loi de finances pour 2027 (n° 3210) a été rejeté par l'Assemblée nationale le 04/11/2026 (première partie rejetée), son texte n° 155 est transmis au Sénat le 19/11/2026 et examiné en séance du 1er au 9 décembre ; ni commission mixte paritaire ni loi. L'article liminaire du n° 155 a les mêmes chiffres que le projet déposé. Ces chiffres sont à remplacer par ceux de la loi votée.
 
 | Champ | Valeur |
 | --- | --- |
@@ -289,8 +289,10 @@ Données ouvertes de l'Assemblée : Licence Ouverte (version non précisée sur 
 
 ## Mises à jour
 
+- **01/12/2026** (lot L8, lecture des PDF de budget.gouv.fr téléchargés le 01/12/2026) : PLF 2027 relu : déficit public de 5,0 % du PIB en 2027, 5,4 % en 2026 et 5,1 % en 2025, dette de 121,7 % du PIB en 2027 (exposé général) ; solde de l'État −156,4 Md€ (p. 14) : conformes, aucune valeur changée.
 - **16/11/2026** (Mitchnsun/moi-president#457) : notes « À savoir » relues (revue d'un joueur, réécriture, recherches et contre-vérification par des agents Claude, modèle Sonnet, validées par le PO) ; notes (← ancien numéro) : 1 ← 2 réécrite, 2 ← 1, 3 ← 3 réécrite, 4 ← 4 réécrite.
 - **03/11/2026, décision du PO** : la page dit « chiffres du projet déposé », avec une note sur l'article liminaire supprimé en séance à l'Assemblée le 14/10/2026. La loi de finances pour 2027, une fois promulguée, sera saisie dans une nouvelle édition ; la navette n'est pas suivie.
+- **01/12/2026** : chiffres relus dans le projet déposé (n° 3210) et dans le texte n° 155 du Sénat : identiques (solde −5,1 ; −5,4 ; −5,0 ; dette 115,7 ; 119,3 ; 121,7). État au 01/12/2026 : projet rejeté par l'Assemblée nationale le 04/11/2026 (première partie rejetée), texte n° 155 transmis au Sénat le 19/11/2026, examen en séance du 1er au 9 décembre, ni CMP ni loi. La page reste sur le projet déposé (décision du PO du 03/11/2026) ; note 1 mise à l'état du 01/12/2026. À saisir à la promulgation.
 
 ## Relecture
 

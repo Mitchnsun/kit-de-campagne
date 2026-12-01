@@ -5,7 +5,7 @@
 | Champ | Valeur |
 | --- | --- |
 | Indicateur | `farmPoverty`, dossier « Pouvoir d'achat et logement » (`purchasingPower`), aussi dans « Économie » (`economy`), page de type comparaison, ticket Mitchnsun/moi-president#571 (recherche du 30/11/2026) |
-| Données | `briefings/manual/farmPoverty.json`, saisi à la main le 2026-11-30 |
+| Données | `briefings/manual/farmPoverty.json`, saisi à la main le 2026-11-30, valeurs relues à la source le 2026-12-01 |
 | Sources | Insee, « Les exploitants agricoles vivent plus souvent sous le seuil de pauvreté que l’ensemble de la population » (2025-05-21), https://www.insee.fr/fr/statistiques/8376591, licence `etalab-2.0` |
 | Série `poverty` | percent, 1 points, 2020 à 2020 |
 | Chiffre clé | 17.7, 2020, tendance aucune |
@@ -26,4 +26,5 @@ Taux lus dans le PDF de l'Insee Références 2025 (tableau 10) par un agent Clau
 
 ## Mises à jour
 
+- **01/12/2026** : valeurs relues à la source, date de récupération au 01/12/2026.
 Aucune.

@@ -5,10 +5,10 @@
 | Champ | Valeur |
 | --- | --- |
 | Indicateur | `energyPrices`, partie de la page composite `costOfLiving`, dossier « Pouvoir d'achat » (aussi dans « Écologie et énergie » par sa page), ticket #28 (statut `planned`) |
-| Données | `briefings/data/energyPrices.json`, écrit par `yarn briefings energyPrices` le 2026-11-02 |
-| Sources | Insee, Indice des prix à la consommation, résultats définitifs de septembre 2026 publiés le 30/10/2026 (l'estimation provisoire d'octobre n'est pas reprise) ; Insee, Prix moyens mensuels de vente au détail en métropole, mis à jour le 15/10/2026 ; séries de la BDM ; Licence Ouverte (Insee) |
+| Données | `briefings/data/energyPrices.json`, écrit par `yarn briefings energyPrices` le 2026-12-01 |
+| Sources | Insee, Indice des prix à la consommation, résultats définitifs d'octobre 2026 publiés le 13/11/2026 (Informations rapides n° 271 ; l'estimation provisoire de novembre, 27/11/2026, n'est pas reprise) ; Insee, Prix moyens mensuels de vente au détail en métropole, mis à jour le 15/10/2026 ; séries de la BDM ; Licence Ouverte (Insee) |
 | Séries | `energyAnnualChange` : glissement annuel de l'IPC de l'énergie (BDM 011813866) ; `electricityIndex`, `gasIndex`, `fuelIndex` : indices base 2025 de l'électricité (04.5.1), du gaz (04.5.2), des carburants et lubrifiants pour véhicules personnels (07.2.2), mensuels depuis janvier 2000 (BDM 011815807, 011815822, 011816628) ; `dieselPrice`, `unleadedPrice` : prix moyens du gazole et du SP95-E10, le litre ; `heatingOilPrice` : fioul domestique, 1 000 litres livrés à domicile ; mensuels depuis janvier 2021 (BDM 000442588, 010596132, 000442573) |
-| Chiffre clé | Prix de l'énergie en septembre 2026 : +21,3 % sur un an, en hausse |
+| Chiffre clé | Prix de l'énergie en octobre 2026 : +24,1 % sur un an, en hausse |
 | Première édition | À remplir à la publication |
 
 À actualiser : chaque mois, avec les résultats définitifs de l'IPC (octobre 2026 le 13/11/2026). Les prix moyens de l'Insee manquent certains mois de 2020 (décembre pour le gazole et le SP95-E10, cinq mois pour le fioul) : le kit les prend à partir de janvier 2021.
@@ -18,6 +18,7 @@
 ## Mises à jour
 
 - **16/11/2026** (Mitchnsun/moi-president#457) : notes « À savoir » relues (revue d'un joueur, réécriture, recherches et contre-vérification par des agents Claude, modèle Sonnet, validées par le PO) ; notes (← ancien numéro) : 1 nouvelle, 2 ← 1, 3 ← 2, 4 ← 3 + 4 ; mention d'éditeur retirée (« ceux du kit ») ; fait ajouté (note 1) : Insee, Informations rapides n° 247, 15 octobre 2026, « En septembre 2026, les prix à la consommation augmentent de 3,1 % sur un an », https://www.insee.fr/fr/statistiques/9080209, seconde vérification : conforme.
+- **01/12/2026** (lot L2 de la passe 0.3.0) : `yarn briefings energyPrices` relancé pour octobre 2026 ; le glissement annuel de l'énergie passe de 21,3 % à 24,1 % ; point 1 des « À savoir » réécrit pour octobre (Insee, Informations rapides n° 271, paru le 13/11/2026, https://www.insee.fr/fr/statistiques/9131332, lue sur la page : produits pétroliers +38,5 %, gazole +46,7 %, gaz +27,1 %, électricité +2,7 %) ; chiffres relus dans l'API BDM (011813866 : 24,1 en octobre, 21,3 en septembre ; six autres séries), l'estimation provisoire de novembre (19,2) non reprise ; date de la source : 13/11/2026, celle du dernier chiffre repris, non le 27/11 (le script lit la page de l'IPC, `CPI_RELEASES`). Le tableau de double vérification de septembre n'est pas refait pour octobre (prix du ministère non relus).
 
 ## Relecture
 

@@ -1,11 +1,11 @@
 {
   "id": "healthSpending",
-  "retrievedOn": "2026-11-11",
+  "retrievedOn": "2026-12-01",
   "sources": [
     {
       "producer": "DREES",
       "publication": "Les comptes de la santé - Répartition par financeur",
-      "publishedOn": "2026-10-01"
+      "publishedOn": "2026-11-26"
     }
   ],
   "headline": { "series": "dcsi", "period": "2025", "value": 353.185, "trend": "up" },

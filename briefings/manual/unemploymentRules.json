@@ -1,6 +1,6 @@
 {
   "id": "unemploymentRules",
-  "retrievedOn": "2026-11-25",
+  "retrievedOn": "2026-12-01",
   "sources": [
     {
       "producer": "Unédic",
@@ -101,6 +101,14 @@
       "quote": "La durée d'indemnisation calculée conformément au premier alinéa du 1° du §1er et au 3° du même §1er donnant lieu au versement de l'allocation ne peut être inférieure à 182 jours calendaires.",
       "source": 0,
       "value": 182,
+      "unit": "count"
+    },
+    {
+      "id": "floorFirstEntrants",
+      "article": "Règlement général annexé à la convention du 15 novembre 2024, art. 9, § 4, 1°, al. 1",
+      "quote": "Toutefois, en application du §1er bis de l'article 3, la durée minimale d'indemnisation ne peut être inférieure à 152 jours calendaires.",
+      "source": 0,
+      "value": 152,
       "unit": "count"
     },
     {

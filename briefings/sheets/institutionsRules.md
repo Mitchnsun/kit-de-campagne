@@ -5,7 +5,7 @@
 | Champ | Valeur |
 | --- | --- |
 | Indicateur | `institutionsRules`, dossier « Institutions » (`institutions`), page de règles (`chart: 'rules'`, nature `law`), ticket #541 de l'app. Elle reprend l'encadré « Au-delà de l'élection » de `presidentialRules` (PO, 25/11/2026 : déplacé, pas doublé) |
-| Données | `briefings/manual/institutionsRules.json`, saisi à la main le 2026-11-25 ; les règles `deputies`, `senators`, `ripMembers`, `ripVoters` et `rip2019` viennent de `presidentialRules.json`, inchangées |
+| Données | `briefings/manual/institutionsRules.json`, saisi à la main le 2026-11-25, valeurs relues à la source le 2026-12-01 ; les règles `deputies`, `senators`, `ripMembers`, `ripVoters` et `rip2019` viennent de `presidentialRules.json`, inchangées |
 | Sources | Conseil constitutionnel, « Constitution du 4 octobre 1958 », texte intégral en vigueur à jour de la révision du 8 mars 2024 ; « Décision n° 2019-1 RIP du 9 mai 2019 » ; « Décision n° 2019-1-8 RIP du 26 mars 2020 », https://www.conseil-constitutionnel.fr/decision/2020/201918RIP.htm ; « L'histoire du référendum sous la Ve République », mise à jour le 11/02/2020, https://www.conseil-constitutionnel.fr/la-constitution/l-histoire-du-referendum-sous-la-ve-republique ; Insee, « Code officiel géographique au 1er janvier 2026 », mis à jour le 24/02/2026, https://www.insee.fr/fr/information/8740222 (fichiers `v_commune_2026.csv`, `v_departement_2026.csv`, `v_region_2026.csv`) |
 | Règles | Les comptes du territoire sont ceux de l'Insee (`valueSource`), sous l'article 72 de la Constitution, qui nomme les collectivités : aucune loi ne dit 18 régions. Les référendums : le compte du Conseil, neuf sur le fondement des articles 11 et 89 ; son tableau en a dix avec celui de 1958, dit dans les notes. Le code électoral (LO 119, LO 274) n'est cité que dans une note (326 sénateurs), lus sur Légifrance dans un navigateur le 25/11/2026 (`research/briefings-quiz-2026-11/releve-navigateur-legifrance.md` de l'app) |
 | Chiffre clé | 577 députés au plus (Constitution, art. 24) |
@@ -28,6 +28,7 @@ Faite le 25/11/2026 par un agent Claude (modèle Sonnet), citations vérifiées 
 
 ## Mises à jour
 
+- **01/12/2026** : valeurs relues à la source, date de récupération au 01/12/2026.
 Aucune.
 
 ## Relecture

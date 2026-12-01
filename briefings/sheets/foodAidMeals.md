@@ -5,7 +5,7 @@
 | Champ | Valeur |
 | --- | --- |
 | Indicateur | `foodAidMeals`, dossier « Pouvoir d'achat et logement » (`purchasingPower`), aussi dans « Économie » (`economy`), page de type série, demande du PO du 19/11/2026 après le débat présidentiel du 16/11/2026 dans un entrepôt de l'association |
-| Données | `briefings/manual/foodAidMeals.json`, saisi à la main le 2026-11-19 depuis les rapports annuels et le communiqué ci-dessous |
+| Données | `briefings/manual/foodAidMeals.json`, saisi à la main le 2026-11-19 depuis les rapports annuels et le communiqué ci-dessous, valeurs relues à la source le 2026-12-01 |
 | Sources | Les Restos du Cœur : communiqué « Les Restos du Cœur lancent leur 42e campagne » (16/11/2026) ; rapports annuels 2023-2024, 2022-2023, 2020-2021, 2019-2020 ; rapport moral 2016-2017 ; extraits du rapport moral 2014-2015. Chiffres cités (`citation-only`), en français seulement. Les dates de publication des rapports sont celles de leur fichier PDF |
 | Série | `meals` : repas distribués sur la campagne, l'année étant celle où finit la campagne (2026 pour 2025-2026). 9 points : 2015, 2017, 2020 à 2026 |
 | Chiffre clé | 186 millions de repas en 2025-2026, en hausse (161 millions en 2024-2025) |
@@ -44,7 +44,7 @@ Faite le 19/11/2026 par l'agent principal (PDF téléchargés et lus avec `pdfto
 
 ## Mises à jour
 
-Aucune.
+- **01/12/2026** : valeurs relues à la source, date de récupération au 01/12/2026 (communiqué du 16/11/2026, communiqué du 12/11/2025 et les rapports annuels, un par campagne).
 
 ## Relecture
 

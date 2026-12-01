@@ -46,6 +46,7 @@ Faite le 15/11/2026 par un agent Claude (modèle Sonnet) qui cherche sur le web 
 
 ## Mises à jour
 
+- **01/12/2026** (vérification avant la 0.3.0) : valeurs rouvertes à la source (PAP 2027, loi n° 2026-791, avis du HCFP), inchangées ; note 3 : état du projet de loi de finances au 01/12/2026 (rejeté par l'Assemblée le 04/11/2026, examen au Sénat du 01 au 09/12/2026), les chiffres restant ceux du projet (décision du PO).
 - **16/11/2026** (Mitchnsun/moi-president#457) : notes « À savoir » relues (revue d'un joueur, réécriture, recherches et contre-vérification par des agents Claude, modèle Sonnet, validées par le PO) ; notes (← ancien numéro) : 1 ← 2, 2 ← 1, 3 ← 3, 4 ← 4.
 
 ## Relecture

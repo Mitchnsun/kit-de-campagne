@@ -5,9 +5,9 @@
 | Champ | Valeur |
 | --- | --- |
 | Indicateur | `temporaryProtection`, dossier « Défense et Europe » (`defence`), volet de la page `ukrainianRefugees` (page de type volets), première série de la page, ticket #349 de l'app |
-| Données | `briefings/data/temporaryProtection.json`, écrit par `yarn briefings temporaryProtection` le 2026-11-11 |
+| Données | `briefings/data/temporaryProtection.json`, écrit par `yarn briefings temporaryProtection` le 2026-12-01 |
 | Sources | Eurostat, « Personnes bénéficiant d'une protection temporaire à la fin du mois par nationalité, âge et sexe - données mensuelles » (`migr_asytpsm`), page https://ec.europa.eu/eurostat/databrowser/view/migr_asytpsm/default/table?lang=fr, API https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_asytpsm?format=JSON&geo=FR&geo=EU27_2020&citizen=UA&sex=T&age=TOTAL&lang=en, mise à jour du 2026-11-10, licence d'Eurostat (« Source : Eurostat ») |
-| Séries | `france` : citoyens ukrainiens (`citizen=UA`), femmes et hommes (`sex=T`), tous âges (`age=TOTAL`), en France (`geo=FR`), `migr_asytpsm`, de 2022-03 à 2026-09, 55 points (26 315 puis 45 525) ; `europeanUnion` : les mêmes dans l'Union (`geo=EU27_2020`), de 2022-08 à 2026-09, 50 points (3 608 165 puis 4 302 850), cinq ruptures de série (2024-02, 2024-07, 2024-10, 2025-06, 2025-09, drapeau `b`) |
+| Séries | `france` : citoyens ukrainiens (`citizen=UA`), femmes et hommes (`sex=T`), tous âges (`age=TOTAL`), en France (`geo=FR`), `migr_asytpsm`, de 2022-03 à 2026-10, 56 points (26 315 puis 45 485) ; `europeanUnion` : les mêmes dans l'Union (`geo=EU27_2020`), de 2022-08 à 2026-09, 50 points (3 608 165 puis 4 302 850), cinq ruptures de série (2024-02, 2024-07, 2024-10, 2025-06, 2025-09, drapeau `b`) |
 | Chiffre clé | France, septembre 2026 : 45 525, en hausse sur août (45 185) |
 | Règles | Chiffres de fin de mois, jamais intitulés « réfugiés ». Chaque mois de chaque territoire doit avoir son chiffre, sinon le script échoue (le mois d'octobre 2026, sans chiffre, est écarté). Le drapeau `d` (définition différente) marque tous les mois de la France et n'est pas gardé dans le fichier : la page le dit dans sa note. Le drapeau `b` devient les `breaks` de la série de l'Union. L'Union n'a aucun chiffre avant 2022-08 |
 | Première édition | À remplir à la publication |
@@ -39,6 +39,7 @@ Faite le 11/11/2026 par un agent Claude qui cherche sur le web, sans passer par 
 ## Mises à jour
 
 - **16/11/2026** (Mitchnsun/moi-president#457) : notes « À savoir » relues (revue d'un joueur, réécriture, recherches et contre-vérification par des agents Claude, modèle Sonnet, validées par le PO) ; notes (← ancien numéro) : 1 nouvelle, 2 ← 1 réécrite, 3 ← 2 réécrite, 4 ← 3 réécrite ; sigle développé ; fait ajouté (note 1) : Eurostat, Statistics Explained « Temporary protection for persons fleeing Ukraine - monthly statistics » (données extraites le 4 novembre 2026), https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Temporary_protection_for_persons_fleeing_Ukraine_-_monthly_statistics, seconde vérification : conforme.
+- **01/12/2026** (lot L2 de la passe 0.3.0) : `yarn briefings temporaryProtection` relancé : octobre 2026 ajouté (France : 45 485, en baisse sur septembre 45 525, drapeau `d`) ; Eurostat mis à jour le 26/11/2026 ; la série `europeanUnion` n'a pas de point d'octobre (à relire sur Eurostat).
 
 ## Relecture
 

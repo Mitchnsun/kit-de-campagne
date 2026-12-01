@@ -62,6 +62,8 @@ Faite le 09/11/2026 par un agent Claude (modèle Sonnet) qui cherche sur le web,
 ## Mises à jour
 
 - **16/11/2026** (Mitchnsun/moi-president#457) : notes « À savoir » relues (revue d'un joueur, réécriture, recherches et contre-vérification par des agents Claude, modèle Sonnet, validées par le PO) ; notes (← ancien numéro) : 1 ← 3 réécrite, 2 ← 1 réécrite, 3 ← 2 réécrite, 4 ← 4 ; sigles développés ; mention d'éditeur retirée (« l'original n'a pas été rouvert »).
+- **01/12/2026** : Sénat, HCSP (rapport et note n° 157), Trésor-Éco rouverts : 211/108, 82/187, 111,9, 88-211 et phrase du HCSP conformes ; rapport du Gouvernement (budget.gouv.fr) non ouvert (403) par les scripts.
+- **01/12/2026** (lot L12) : jaune « Aides publiques aux entreprises » (PDF téléchargé par le navigateur) relu : 59,8 et 166,1 Md€, 24,3 / 27,1 / 4,5 / 3,9, 64,7 / 22,6 / 19,0 Md€, graphiques 3 et 4 (lus sur les pages rendues, p. 35 et 40), conformes ; France Stratégie (2020), tableau 1, relu : 223 206 ; 175 023 ; 152 855 ; 139 406 M€ conformes. Toutes les valeurs du fichier sont relues à la source le 01/12/2026.
 
 ## Relecture
 

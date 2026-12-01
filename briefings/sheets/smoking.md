@@ -5,7 +5,7 @@
 | Champ | Valeur |
 | --- | --- |
 | Indicateur | `smoking`, dossier « Santé » (`health`), page de type série, demande du PO du 24/11/2026 (lot du tabac) |
-| Données | `briefings/manual/smoking.json`, saisi à la main le 2026-11-24 |
+| Données | `briefings/manual/smoking.json`, saisi à la main le 2026-11-24, valeurs relues à la source le 2026-12-01 |
 | Sources | 1. Santé publique France, synthèse « Tabagisme » du Baromètre 2024 (publiée le 24/11/2025, mise à jour le 06/10/2026), p. 7 : 18,2 % en 2024. 2. Odissé, « Tabac : Prévalence selon le sexe » (modifié le 10/01/2025, Licence ouverte 2.0) : 2000 à 2023. 3. OFDT, Tendances n° 155, ESCAPAD 2022 (communiqué du 09/03/2023), figure 1 : les fumeurs quotidiens à 17 ans. 4. Odissé, « Vapotage : Prévalence » (modifié le 09/01/2025, Licence ouverte 2.0) : 2014 à 2023. 5. Santé publique France, synthèse « Vapotage » du Baromètre 2024 (11/12/2025), p. 6 : 6,5 % en 2024. 6. Santé publique France, « Les décès attribuables au tabagisme », Le point sur du 16/02/2026 (notes et réponses). 7. Eurostat, `hlth_ehis_sk1e` (données du 01/04/2022) : la comparaison européenne. Les PDF de Santé publique France et de l'OFDT : chiffres cités (`citation-only`) |
 | Séries | `daily` : part des 18-75 ans qui fument chaque jour, France hexagonale, années d'enquête 2000, 2005, 2010, 2014 à 2024 (valeurs d'Odissé à deux décimales, 2024 de la synthèse). `daily17` : à 17 ans, France métropolitaine, années d'ESCAPAD 2000 à 2022. `vapingDaily` : vapotage quotidien des 18-75 ans, 2014 à 2024 |
 | Chiffre clé | 18,2 % en 2024, en baisse (23,12 % en 2023) |
@@ -35,7 +35,9 @@ Faite le 24/11/2026 par un agent Claude (modèle Sonnet) qui a rouvert chaque so
 
 ## Mises à jour
 
-Aucune. Prochaine édition du Baromètre de Santé publique France : 2026 (il devient bisannuel).
+- **01/12/2026** : valeurs relues à la source, date de récupération au 01/12/2026 (2000-2023 et vapotage 2014-2023 par l'API d'Odissé ; 18,2 % et 6,5 % de 2024 dans les deux synthèses du Baromètre 2024 de Santé publique France ; ESCAPAD 2000-2022 dans la fiche de l'OFDT).
+
+Prochaine édition du Baromètre de Santé publique France : 2026 (il devient bisannuel).
 
 ## Relecture
 

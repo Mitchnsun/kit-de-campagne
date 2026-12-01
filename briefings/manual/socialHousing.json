@@ -1,6 +1,6 @@
 {
   "id": "socialHousing",
-  "retrievedOn": "2026-11-10",
+  "retrievedOn": "2026-12-01",
   "sources": [
     {
       "producer": "SDES",
@@ -26,6 +26,11 @@
       "producer": "Insee",
       "publication": "Conditions de logement, Immigrés et descendants d'immigrés en France, Insee Références, édition 2023",
       "publishedOn": "2023-03-27"
+    },
+    {
+      "producer": "Ancols",
+      "publication": "Les attributions de logements sociaux, Tableau de bord 2025",
+      "publishedOn": "2026-06-02"
     }
   ],
   "headline": {
@@ -72,7 +77,8 @@
         ["2021", 436000],
         ["2022", 418000],
         ["2023", 393000],
-        ["2024", 383857]
+        ["2024", 383857],
+        ["2025", 394000]
       ]
     }
   ],

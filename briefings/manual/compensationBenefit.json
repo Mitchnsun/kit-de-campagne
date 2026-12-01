@@ -1,6 +1,6 @@
 {
   "id": "compensationBenefit",
-  "retrievedOn": "2026-11-30",
+  "retrievedOn": "2026-12-01",
   "sources": [
     {
       "producer": "DREES",
@@ -15,8 +15,8 @@
   ],
   "headline": {
     "series": "pch",
-    "period": "2024",
-    "value": 436740,
+    "period": "2025",
+    "value": 468633,
     "trend": "up"
   },
   "series": [
@@ -24,6 +24,9 @@
       "id": "pch",
       "frequency": "annual",
       "unit": "count",
+      "status": {
+        "2025": "provisional"
+      },
       "points": [
         [
           "2013",
@@ -72,6 +75,10 @@
         [
           "2024",
           436740
+        ],
+        [
+          "2025",
+          468633
         ]
       ]
     },
@@ -122,11 +129,11 @@
         ],
         [
           "2023",
-          1367256
+          1365344
         ],
         [
           "2024",
-          1392676
+          1386822
         ]
       ]
     }

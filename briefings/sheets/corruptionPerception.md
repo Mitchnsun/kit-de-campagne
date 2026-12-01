@@ -5,7 +5,7 @@
 | Champ | Valeur |
 | --- | --- |
 | Indicateur | `corruptionPerception`, dossier « Institutions » (`institutions`), page de type série, demande du PO du 25/11/2026 |
-| Données | `briefings/manual/corruptionPerception.json`, saisi à la main le 2026-11-25 |
+| Données | `briefings/manual/corruptionPerception.json`, saisi à la main le 2026-11-25, valeurs relues à la source le 2026-12-01 |
 | Sources | Transparency International, Corruption Perceptions Index 2025 (publié le 10/02/2026, « EMBARGOED UNTIL 10.02.2026 »), https://www.transparency.org/fr/cpi/2025, classeur https://images.transparencycdn.org/images/CPI2025_Results.xlsx (feuilles « CPI Timeseries 2012 - 2025 », « CPI 2025 Regional Averages », « Significant Changes since 2012 », « CPI2025 ») et note de méthode (CPI-2025-Methodology.zip). Licence CC BY-ND 4.0 : la FAQ demande de créditer « CONTENT TITLE (YEAR) by Transparency International is licensed under CC-BY-ND 4.0 » avec un lien, sans remanier le contenu ; les notes sont reprises telles quelles |
 | Séries | `france` : note de la France sur 100, 2012-2025, 14 points ; `westernEurope` : moyenne de la région « WE/EU » (Europe de l'Ouest et Union européenne, 31 pays en 2025), 2016-2025, au centième, comme le classeur la donne (entière de 2023 à 2025) |
 | Chiffre clé | 66 sur 100 en 2025, en baisse (67 en 2024) |
@@ -35,6 +35,7 @@ Faite le 25/11/2026 par un agent Claude (modèle Sonnet) qui a décompressé le 
 
 ## Mises à jour
 
+- **01/12/2026** : valeurs relues à la source, date de récupération au 01/12/2026.
 Aucune.
 
 ## Relecture

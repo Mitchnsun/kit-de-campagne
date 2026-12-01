@@ -28,4 +28,4 @@ Série relue dans `sect-iaa-com-ext.xlsx` (Insee, paru le 29/05/2026) le 30/11/2
 
 ## Mises à jour
 
-Aucune.
+- **01/12/2026** (passe de vérification avant la 0.3.0) : fichier de l'Insee du 29/05/2026 relu, les 78 valeurs et les statuts inchangés ; aucune publication plus récente. Document de FranceAgriMer non rouvert (403).

@@ -5,7 +5,7 @@
 | Champ | Valeur |
 | --- | --- |
 | Indicateur | `electedOfficialsAttacks`, dossier « Institutions » (`institutions`), aussi dans « Sécurité et justice » (`security`), page de type série, demande du PO du 25/11/2026 |
-| Données | `briefings/manual/electedOfficialsAttacks.json`, saisi à la main le 2026-11-25 |
+| Données | `briefings/manual/electedOfficialsAttacks.json`, saisi à la main le 2026-11-25, valeurs relues à la source le 2026-12-01 |
 | Sources | Ministère de l'Intérieur, Centre d'analyse et de lutte contre les atteintes aux élus (Calaé), rapport d'activité 2025, publié sur vie-publique.fr, https://www.vie-publique.fr/rapport/304298 (PDF https://www.vie-publique.fr/files/rapport/pdf/304298.pdf), p. 6 « Les chiffres clés, données au 31 décembre 2025 », p. 7-9. Date : le rapport, présenté au ministre le mardi 30/06/2026 selon une dépêche AFP reprise par Maire-info le 01/07/2026 ; le PDF ne porte aucune date imprimée. Chiffres cités avec leur source. Le site du ministère de l'Intérieur refuse les requêtes automatiques (403) : le rapport a été lu sur vie-publique.fr |
 | Séries | `procedures` : nombre de procédures pour des atteintes aux élus, 2022-2025, 4 points ; `closed` : nombre de procédures clôturées, 2022-2025 |
 | Chiffre clé | 2 478 procédures en 2025, stable (2 501 en 2024, −0,9 %) |
@@ -36,6 +36,7 @@ Corrections reprises : « judiciaires » retiré (le tableau dit « procédures 
 
 ## Mises à jour
 
+- **01/12/2026** : valeurs relues à la source, date de récupération au 01/12/2026.
 Aucune.
 
 ## Relecture

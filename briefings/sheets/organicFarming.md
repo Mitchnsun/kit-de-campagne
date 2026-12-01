@@ -26,4 +26,4 @@ Chiffres lus à l'écran dans le communiqué de l'Agence Bio du 16/06/2026 (p. 1
 
 ## Mises à jour
 
-Aucune.
+- **01/12/2026** (passe de vérification avant la 0.3.0) : aucune édition plus récente de l'observatoire de l'Agence BIO ; le communiqué du 16/06/2026, relu au navigateur le 01/12/2026, confirme les chiffres cités (5,8 % de la consommation des ménages ; 61 159 exploitations, 17,3 % des fermes ; surfaces −1,1 %, 2,69 millions d'hectares, 10 % de la SAU) ; les deux autres PDF de l'Agence BIO n'ont pas été ouverts.

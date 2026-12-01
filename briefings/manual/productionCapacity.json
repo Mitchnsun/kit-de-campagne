@@ -1,16 +1,16 @@
 {
   "id": "productionCapacity",
-  "retrievedOn": "2026-11-09",
+  "retrievedOn": "2026-12-01",
   "sources": [
     {
       "producer": "Eurostat",
       "publication": "Labour productivity per person employed and hour worked (EU27_2020=100)",
-      "publishedOn": "2026-11-05"
+      "publishedOn": "2026-11-30"
     },
     {
       "producer": "Eurostat",
       "publication": "Labour productivity and unit labour costs - annual data",
-      "publishedOn": "2026-11-05"
+      "publishedOn": "2026-11-30"
     },
     {
       "producer": "Conseil national de productivité",
@@ -20,7 +20,7 @@
     {
       "producer": "Eurostat",
       "publication": "Gross value added and income by main industry (NACE Rev.2 ) - annual data",
-      "publishedOn": "2026-11-05"
+      "publishedOn": "2026-11-30"
     },
     {
       "producer": "Eurostat",
@@ -117,7 +117,7 @@
         ["germany", 124.1],
         ["austria", 117.3],
         ["france", 114.6],
-        ["sweden", 108.7],
+        ["sweden", 108.8],
         ["finland", 105.5],
         ["italy", 96.2],
         ["spain", 95.3],

@@ -5,9 +5,9 @@
 | Champ | Valeur |
 | --- | --- |
 | Indicateur | `livretA`, dossier « Pouvoir d'achat et logement » (`purchasingPower`), page de type série, ticket #307 de l'app (un chiffre public que le quiz du débat pourra demander) ; « Dans votre campagne » : le thème Pouvoir d'achat et la mesure de l'emprunt national pour la défense (`nationalDefenceLoan`), rémunéré au taux du Livret A |
-| Données | `briefings/data/livretA.json`, écrit par `yarn briefings livretA` le 2026-11-09 |
+| Données | `briefings/data/livretA.json`, écrit par `yarn briefings livretA` le 2026-12-01 |
 | Sources | Banque de France, Webstat, « Taux du Livret A » (série `MIR1.M.FR.B.L23FRLA.D.R.A.2230U6.EUR.O`, jeu MIR1), page https://webstat.banque-france.fr/fr/catalogue/mir1/MIR1.M.FR.B.L23FRLA.D.R.A.2230U6.EUR.O (anglais : https://webstat.banque-france.fr/en/catalog/mir1/MIR1.M.FR.B.L23FRLA.D.R.A.2230U6.EUR.O), export CSV https://webstat.banque-france.fr/export/csv/fr/catalogue/mir1/MIR1.M.FR.B.L23FRLA.D.R.A.2230U6.EUR.O ; mise à jour le 30/10/2026 (`updated_at` du dernier mois). Citée seulement (`citation-only`) : la fiche de la série ne nomme aucune licence, data.gouv.fr indique « licence non spécifiée » pour le jeu MIR1, et les conditions générales de Webstat demandent « en toute hypothèse » de mentionner la source |
-| Séries | `rate` : taux annuel du Livret A en vigueur chaque mois, en %, mensuel, 1966-01 à 2026-11, 731 points, tous au statut normal (`OBS_STATUS` A) et libres (`OBS_CONF` F) ; 43 paliers |
+| Séries | `rate` : taux annuel du Livret A en vigueur chaque mois, en %, mensuel, 1966-01 à 2026-12, 732 points, tous au statut normal (`OBS_STATUS` A) et libres (`OBS_CONF` F) ; 43 paliers |
 | Chiffre clé | 1,70 % depuis août 2026 (le 1er août), en hausse après 1,50 % (février à juillet 2026) |
 | Règles | Le script lit l'export CSV de la série (l'API de Webstat demande une clé, `Authorization: Apikey`, pas l'export) ; il vérifie la clé de la série, son titre « Taux du Livret A », la fréquence mensuelle et l'unité en % ; il écarte un mois postérieur à celui de la récupération, et un dernier mois qui ne serait pas définitif (un mois non définitif avant lui fait échouer le script). Le chiffre clé est le taux en vigueur, au mois où il a pris effet, comme pour le Smic. La page écrit les taux au centième (« 2,25 % »), comme les arrêtés. Un changement au 16 du mois (16 juin 1998, 16 octobre 1981…) tombe dans le mois de son entrée en vigueur |
 | Première édition | À remplir à la publication |
@@ -61,6 +61,7 @@ Les quatre écarts ne touchent que des taux antérieurs à octobre 1981. Deux pu
 ## Mises à jour
 
 - **16/11/2026** (Mitchnsun/moi-president#457) : notes « À savoir » relues (revue d'un joueur, réécriture, recherches et contre-vérification par des agents Claude, modèle Sonnet, validées par le PO) ; notes (← ancien numéro) : 1 ← 1, 2 ← 4 réécrite, 3 ← 2, 4 ← 3 ; sigles développés.
+- **01/12/2026** (lot L2 de la passe 0.3.0) : `yarn briefings livretA` relancé : décembre 2026 ajouté (1,7 %, taux inchangé depuis août) ; Webstat mis à jour le 30/11/2026 (S0).
 
 ## Relecture
 

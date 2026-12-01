@@ -5,7 +5,7 @@
 | Champ | Valeur |
 | --- | --- |
 | Indicateur | `tobaccoSales`, dossier « Santé » (`health`), aussi dans « Économie » (`economy`), page de type série, demande du PO du 24/11/2026 |
-| Données | `briefings/manual/tobaccoSales.json`, saisi à la main le 2026-11-24 |
+| Données | `briefings/manual/tobaccoSales.json`, saisi à la main le 2026-11-24, valeurs relues à la source le 2026-12-01 |
 | Sources | 1. OFDT, « Tabagisme et arrêt du tabac en 2025 », Notes de bilan (27/05/2026), p. 2-3 et 9-11 : 2017 à 2025 en tonnes, les buralistes, la remise, le chiffre d'affaires. 2. OFDT, série « Ventes de tabac et de cigarettes - Evolution depuis 2000 » (04/06/2025), tableau du graphique : 2000 à 2016, en milliers de tonnes. 3. OFDT, série « Vente annuelle et prix annuel moyen du paquet […] de la marque la plus vendue » (04/06/2025) : les prix 2000-2024, 2025 dans la note de bilan, p. 10. 4. Douanes, Bilan de la douane 2025 (19/02/2026), p. 18-19 : 22 200 buralistes. 5. Assemblée nationale, réponse à la question écrite n° 92077 (JO du 15/02/2011, p. 1494) : 32 850 débits en 2002. 6. Douanes, synthèse de l'étude TAFE (24/09/2025). 7. KPMG pour Philip Morris Products SA, résultats 2025 (03/06/2026), p. 97 |
 | Séries | `total` : tout tabac livré aux buralistes de France continentale, en tonnes (2000-2016 : milliers de tonnes à une décimale, × 1 000 ; 2017-2025 : tonnes exactes). `cigarettes` : en tonnes, une cigarette pour 1 g (2000-2024 : milliards d'unités à une décimale, × 1 000 ; 2025 : 23 326 t). `packPrice` : prix moyen annuel du paquet de 20 de la marque la plus vendue, en euros |
 | Chiffre clé | 30 165 tonnes en 2025, en baisse (32 846 en 2024) |
@@ -33,7 +33,7 @@ Faite le 24/11/2026 par deux agents Claude (modèle Sonnet) : `verify-sonnet.md`
 
 ## Mises à jour
 
-Aucune.
+- **01/12/2026** : valeurs relues à la source, date de récupération au 01/12/2026 (2000-2024 dans les deux fichiers de l'OFDT, graphiques lus sur l'image ; 2017-2025, prix de 2025 et cigarettes de 2025 dans la note de bilan 2026).
 
 ## Relecture
 
