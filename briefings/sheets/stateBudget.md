@@ -61,7 +61,9 @@ Faite le 09/11/2026 par un agent Claude (modèle Sonnet) qui cherche sur le web,
 
 ## Mises à jour
 
+- **01/12/2026** (lot L8, lecture des PDF de budget.gouv.fr téléchargés le 01/12/2026) : PLF 2027 relu (tableau de l'exposé général, p. 14) : dépenses du budget général 433,8 (2025) et 474,9 Md€ (2027), charge de la dette 51,6 et 72,9 Md€ : conformes, aucune valeur changée.
 - **16/11/2026** (Mitchnsun/moi-president#457) : notes « À savoir » relues (revue d'un joueur, réécriture, recherches et contre-vérification par des agents Claude, modèle Sonnet, validées par le PO) ; notes (← ancien numéro) : 1 ← 1, 2 nouvelle, 3 ← 4 réécrite, 4 ← 2 + 3 ; fait ajouté (note 2) : Cour des comptes, « Analyse de l'exécution budgétaire 2025, Compte d'affectation spéciale Pensions », avril 2026, https://www.ccomptes.fr/sites/default/files/2026-04/NEB-2026-Pensions.pdf, seconde vérification : écart expliqué, la note reprend « l'équilibre du compte à moyen terme » de la source.
+- **01/12/2026** : relue contre le PLF n° 3210 (état B, article d'équilibre, état D), le projet n° 2694 et la note Pensions de la Cour : aucun écart ; aucun des deux textes n'est adopté définitivement.
 
 ## Relecture
 
