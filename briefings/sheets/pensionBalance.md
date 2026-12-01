@@ -19,6 +19,7 @@
 1. Définition : notes de l'onglet « Fig 2.14 » (« défini par le décret n°2014-654 du 20 juin 2014 », « données hors produits charges financières, hors dotations et reprises sur provisions. Convention conforme à la législation : contributions et subventions d'équilibre évoluant de manière à équilibrer chaque année le solde de ces régimes », « ensemble des régimes de retraite français légalement obligatoires, y compris FSV, hors RAFP »).
 2. Le scénario de référence : note de l'onglet (fécondité de 1,45 enfant par femme à partir de 2028, solde migratoire de 150 000 par an, productivité horaire de 0,7 % par an, chômage de 7,0 % à partir de 2040) ; valeurs : −0,20 (2030), −1,22 (2050), −2,39 (2070).
 3. Les réserves : onglet « Tab 2.3 », au 31/12/2025, total des réserves 223,92 Md€, Agirc-Arrco 113,61 Md€, FRR 20,7 Md€.
+4. La suspension de la réforme de 2023 : rapport du COR de juin 2026 (« en tenant compte de la suspension de la réforme des retraites de 2023 ») ; loi de financement pour 2026 (loi n° 2025-1403 du 30/12/2025, art. 105) ; état du projet de loi de financement pour 2027 au 01/12/2026 : en cours d'examen au Parlement (dossiers législatifs de l'Assemblée et du Sénat, lus par D9).
 
 ## Double vérification
 
@@ -38,7 +39,7 @@ Faite le 17/11/2026 par un agent Claude (modèle Opus), dans le rapport du COR e
 
 ## Mises à jour
 
-Aucune.
+- **01/12/2026** : les 69 points de la figure 2.14 (convention EPR) et le tableau 2.3 relus dans `Données_RA2026_P2.xlsx`, aucun écart ; aucun rapport du COR plus récent que celui du 11/06/2026 ; point 4 ajouté, état au 01/12/2026 : les projections tiennent compte de la suspension de la réforme de 2023 (loi de financement pour 2026), que le projet de loi de financement pour 2027, en cours d'examen, peut encore modifier (décision du PO).
 
 ## Relecture
 

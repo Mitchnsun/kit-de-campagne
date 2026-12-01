@@ -37,7 +37,7 @@ Faite le 25/11/2026 par un agent Claude (modèle Sonnet), sur une autre publicat
 
 ## Mises à jour
 
-Aucune.
+- **01/12/2026** : passe de vérification ; valeurs du RERS 2026 relues, aucun écart.
 
 ## Relecture
 

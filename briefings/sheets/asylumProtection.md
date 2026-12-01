@@ -5,7 +5,7 @@
 | Champ | Valeur |
 | --- | --- |
 | Indicateur | `asylumProtection`, dossier « Immigration » (`immigration`), page de type comparaison |
-| Données | `briefings/manual/asylumProtection.json`, saisi à la main le 2026-11-09 depuis les rapports d'activité 2025 de l'Ofpra et de la CNDA, le rapport au Parlement 2025 de la DGEF et l'API d'Eurostat, d'après la recherche contre-vérifiée du 09/11/2026 (`final-immigration.json`) |
+| Données | `briefings/manual/asylumProtection.json`, saisi à la main le 2026-11-09, valeurs relues à la source le 2026-12-01 depuis les rapports d'activité 2025 de l'Ofpra et de la CNDA, le rapport au Parlement 2025 de la DGEF et l'API d'Eurostat, d'après la recherche contre-vérifiée du 09/11/2026 (`final-immigration.json`) |
 | Sources | Ofpra, « Rapport d'activité 2025 » (page du 27/07/2026 et PDF) ; CNDA, « Rapport d'activité 2025 » (PDF créé le 26/03/2026) ; ministère de l'Intérieur (DGEF), « Les étrangers en France 2025 – Rapport au Parlement » (PDF créé le 28/09/2026) ; Eurostat, `migr_asydcfsta` (mis à jour le 28/10/2026), `migr_asyappctza` (03/09/2026) et `tps00001` (27/10/2026) ; Gouvernement, « Projet annuel de performances 2027, mission Immigration, asile et intégration » (page https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2027/projet-loi-finances/budget-general/immigration-asile-integration, PDF https://www.budget.gouv.fr/documentation/file-download/33625, créé le 29/09/2026 ; cité depuis la copie de l'Assemblée nationale jusqu'au 12/11/2026). Licence Ouverte 2.0 pour le PAP, « citation seule » pour l'Ofpra, la CNDA et la DGEF (en français seulement), réutilisation libre avec mention de la source pour Eurostat |
 | Séries | `ofpraRate` : taux de protection de l'Ofpra, %, 2024 et 2025, 2 points ; `cndaRate` : taux de protection de la CNDA, %, 2024 et 2025, 2 points ; `syntheticRate` : taux synthétique de protection publié par la DGEF, %, 2025, 1 point |
 | Valeurs par catégorie | `applicantsPer100k` (2025, provisoire) : primo-demandeurs d'asile pour 100 000 habitants, France 169, UE 149, **calculé** ; `firstInstancePositive` (2025) : part des décisions positives en première instance, France 40,0 %, UE 39,1 %, **calculé** |
@@ -60,6 +60,7 @@ Faite le 09/11/2026 par un agent Claude (modèle Sonnet) qui cherche sur le web,
 
 - **16/11/2026** (Mitchnsun/moi-president#457) : notes « À savoir » relues (revue d'un joueur, réécriture, recherches et contre-vérification par des agents Claude, modèle Sonnet, validées par le PO) ; ordre inchangé ; notes 1, 2 et 3 réécrites ; sigles développés.
 - **16/11/2026** (#448 de l'app, notes « À savoir » à compléter) : les points 1 et 4 fusionnés, le point 4 sur le pacte européen (sources ci-dessus, fin de « À savoir »). Dates confirmées par la double vérification sur le web par un agent Claude (modèle Sonnet), 15/11/2026 (rapport `check-gap-g2.md`, § 3 : règlements 2024/1347, 1348, 1349, 1351, 1356, 1358, 1359 et directive 2024/1346). Le pacte ne s'applique pas en bloc le 12 juin 2026 : la règle de relecture du jeu qui le disait est corrigée par #440.
+- **01/12/2026** : valeurs relues à la source, date de récupération au 01/12/2026.
 
 ## Relecture
 

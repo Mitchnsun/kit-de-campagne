@@ -1,11 +1,11 @@
 {
   "id": "unemploymentSituations",
-  "retrievedOn": "2026-11-09",
+  "retrievedOn": "2026-12-01",
   "sources": [
     {
       "producer": "Insee",
-      "publication": "Au deuxième trimestre 2026, le taux de chômage augmente de 0,2 point et atteint 8,3 %, Informations rapides n° 192",
-      "publishedOn": "2026-08-07"
+      "publication": "Au troisième trimestre 2026, le taux de chômage s'établit à 8,2 %, en hausse de 0,4 point sur un an, Informations rapides n° 270",
+      "publishedOn": "2026-11-10"
     },
     {
       "producer": "Insee",
@@ -30,8 +30,8 @@
   ],
   "headline": {
     "series": "unemployed",
-    "period": "2026-Q2",
-    "value": 2677000,
+    "period": "2026-Q3",
+    "value": 2630000,
     "trend": null
   },
   "series": [
@@ -40,56 +40,56 @@
       "frequency": "quarterly",
       "unit": "count",
       "sourceId": "011818555",
-      "points": [["2026-Q2", 2677000]]
+      "points": [["2026-Q3", 2630000]]
     },
     {
       "id": "halo",
       "frequency": "quarterly",
       "unit": "count",
       "sourceId": "011818564",
-      "points": [["2026-Q2", 1865000]]
+      "points": [["2026-Q3", 1863000]]
     },
     {
       "id": "underemployed",
       "frequency": "quarterly",
       "unit": "count",
       "sourceId": "011818739",
-      "points": [["2026-Q2", 1296000]]
+      "points": [["2026-Q3", 1345000]]
     },
     {
       "id": "longTermUnemployed",
       "frequency": "quarterly",
       "unit": "count",
       "sourceId": "011818577",
-      "points": [["2026-Q2", 671000]]
+      "points": [["2026-Q3", 680000]]
     },
     {
       "id": "unemploymentRate",
       "frequency": "quarterly",
       "unit": "percent",
       "sourceId": "011818543",
-      "points": [["2026-Q2", 8.3]]
+      "points": [["2026-Q3", 8.2]]
     },
     {
       "id": "haloShare",
       "frequency": "quarterly",
       "unit": "percent",
       "sourceId": "011818623",
-      "points": [["2026-Q2", 4.4]]
+      "points": [["2026-Q3", 4.3]]
     },
     {
       "id": "underemploymentShare",
       "frequency": "quarterly",
       "unit": "percent",
       "sourceId": "011818670",
-      "points": [["2026-Q2", 4.4]]
+      "points": [["2026-Q3", 4.6]]
     },
     {
       "id": "longTermRate",
       "frequency": "quarterly",
       "unit": "percent",
       "sourceId": "011818581",
-      "points": [["2026-Q2", 2.1]]
+      "points": [["2026-Q3", 2.1]]
     }
   ],
   "breakdowns": [

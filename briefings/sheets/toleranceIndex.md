@@ -3,7 +3,7 @@
 | Champ | Valeur |
 | --- | --- |
 | Indicateur | `toleranceIndex`, dossier « Électorat » (`electorate`), page de type série, nature statistique (PO, 27/11/2026) |
-| Données | `briefings/manual/toleranceIndex.json`, saisi à la main le 2026-11-27 |
+| Données | `briefings/manual/toleranceIndex.json`, saisi à la main le 2026-11-27, valeurs relues à la source le 2026-12-01 |
 | Source | CNCDH, « La lutte contre le racisme, l'antisémitisme et la xénophobie - Année 2025 », publié le 25/06/2026 (communiqué de presse du même jour), page https://www.cncdh.fr/actualite/lutte-contre-le-racisme-lantisemitisme-et-la-xenophobie-la-cncdh-publie-son-rapport-2025, PDF https://www.cncdh.fr/sites/default/files/2026-06/CNCDH_Rapport%20racisme%202025.pdf (383 pages). Reproduction soumise à l'autorisation de l'éditeur (mention du rapport) : citation seule |
 | Série | `tolerance`, indice longitudinal de tolérance sur 100, figure 13 du rapport (« L'indice longitudinal de tolérance (1990-2025) », p. 257 imprimée, page 258 du PDF) : les 19 années dont le graphique écrit la valeur, 1990 52 ; 1991 46 ; 1993 50 ; 1994 49 ; 1995 50 ; 1998 56 ; 2000 49 ; 2002 59 ; 2003 61 ; 2005 55 ; 2009 63 ; 2013 51 ; 2017 63 ; 2018 62 ; 2019 65 ; 2022 65 ; 2023 63 ; 2024 64 ; 2025 64 |
 | Chiffre clé | 64 sur 100 en 2025, stable (64 en 2024) ; aussi p. 5 des « Essentiels » (« L'indice longitudinal de tolérance se situe à 64/100 ») |
@@ -20,3 +20,7 @@
 ## Relecture
 
 - [ ] Relue par le PO.
+
+## Mises à jour
+
+- **01/12/2026** : valeurs relues à la source, date de récupération au 01/12/2026.

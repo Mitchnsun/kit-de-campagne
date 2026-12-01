@@ -1,6 +1,6 @@
 {
   "id": "housingCosts",
-  "retrievedOn": "2026-11-10",
+  "retrievedOn": "2026-12-01",
   "sources": [
     {
       "producer": "Insee",
@@ -9,13 +9,13 @@
     },
     {
       "producer": "Insee",
-      "publication": "Au deuxième trimestre 2026, les prix des logements anciens reculent de 1,0 %, Informations rapides n° 216",
-      "publishedOn": "2026-09-08"
+      "publication": "Au troisième trimestre 2026, les prix des logements anciens baissent de 0,3 %, Informations rapides n° 284",
+      "publishedOn": "2026-11-24"
     },
     {
       "producer": "Insee",
       "publication": "Indice des prix à la consommation",
-      "publishedOn": "2026-10-30"
+      "publishedOn": "2026-11-27"
     },
     {
       "producer": "DILA, service-public.gouv.fr",
@@ -114,7 +114,7 @@
       "base": 2015,
       "sourceId": "010567119",
       "status": {
-        "2026-Q2": "provisional"
+        "2026-Q3": "provisional"
       },
       "points": [
         ["2010-Q1", 98],
@@ -182,7 +182,8 @@
         ["2025-Q3", 126.6],
         ["2025-Q4", 127.1],
         ["2026-Q1", 126.8],
-        ["2026-Q2", 125.5]
+        ["2026-Q2", 125.5],
+        ["2026-Q3", 125.2]
       ]
     },
     {
@@ -192,7 +193,7 @@
       "base": 2015,
       "sourceId": "010567118",
       "status": {
-        "2026-Q2": "provisional"
+        "2026-Q3": "provisional"
       },
       "points": [
         ["2010-Q1", 97.1],
@@ -260,7 +261,8 @@
         ["2025-Q3", 128.3],
         ["2025-Q4", 127.2],
         ["2026-Q1", 126.2],
-        ["2026-Q2", 125.1]
+        ["2026-Q2", 125.1],
+        ["2026-Q3", 126.8]
       ]
     }
   ]

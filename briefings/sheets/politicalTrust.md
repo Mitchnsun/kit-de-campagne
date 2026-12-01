@@ -7,7 +7,7 @@
 | Champ | Valeur |
 | --- | --- |
 | Indicateur | `politicalTrust`, seconde partie du ticket #144, dossier « Institutions » (statut `published` depuis le 04/11/2026), nature `survey` : marqué « sondage » avec l'institut, l'échantillon et les dates (PO, 02/11/2026), et ses « Mentions du sondage » (section plus bas) |
-| Données | `briefings/manual/politicalTrust.json`, saisi à la main le 2026-11-02 depuis les rapports des vagues 1 à 17 |
+| Données | `briefings/manual/politicalTrust.json`, saisi à la main le 2026-11-02, valeurs relues à la source le 2026-12-01 depuis les rapports des vagues 1 à 17 |
 | Source | Sciences Po CEVIPOF, « Baromètre de la confiance politique, vague 17, 2026 » (la publication porte l'année, pour que la ligne de source de l'app se lise comme la mention demandée), publiée le 09/02/2026 ; OpinionWay, 3 166 inscrits sur les listes électorales (sur 3 445 personnes de 18 ans et plus), en ligne, méthode des quotas, terrain du 12 au 28 janvier 2026 ; citation avec la mention « Sciences Po CEVIPOF, Baromètre de la confiance politique, vague 17, 2026, OpinionWay » (accord écrit du 04/11/2026) ; en français seulement |
 | Séries | `politicsTrust` : confiance dans la politique, 2025 et 2026 ; `mayorTrust` : confiance dans « le ou la maire de votre commune » (Q14), 2009 à 2026 ; `presidentTrust` : dans le président de la République en exercice (Q14), 2013 à 2026 (question non posée en décembre 2012, valeurs de 2009 à 2011 non saisies) ; `assemblyTrust` : dans l'Assemblée nationale (Q13), 2009 à 2026 (question non posée en 2010 et 2011) ; `positionFarLeft` à `positionNoAnswer` : auto-positionnement de 0 à 10 regroupé en blocs (0-1, 2-4, 5, 6-8, 9-10) et sans réponse, 2016 à 2026 |
 | Valeurs par catégorie | 2026 : `institutions` (Q13, 12 institutions, de 58 % pour le conseil municipal à 17 % pour le gouvernement) et `personalities` (Q14, 7 élus, de 60 % pour « le ou la maire de votre commune » à 18 % pour le président de la République) |
@@ -462,6 +462,7 @@ Lecture pratique (sans valeur de conseil juridique) :
 - **04/11/2026, mention** : l'intitulé de la publication devient « Baromètre de la confiance politique, vague 17, 2026 » (au lieu de « … vague 17 »), et l'app ajoute l'institut (`survey.institute`) : sa ligne de source se lit « Sciences Po CEVIPOF, Baromètre de la confiance politique, vague 17, 2026, OpinionWay », dans l'ordre de la mention. Le registre de l'app change avec lui.
 - **04/11/2026, mentions du sondage** : le fichier saisi reçoit les mentions de la loi de 1977 (commanditaire et partenaires, population en anglais, échantillon d'origine, mode et méthode, marge telle qu'OpinionWay l'écrit, première publication, questions par identifiant et items des séries, rapport des résultats faute de notice), vérifiées le même jour (section « Mentions du sondage »). Libellé du maire corrigé dans la fiche et les « À savoir » : « le ou la maire de votre commune ».
 - **16/11/2026** (Mitchnsun/moi-president#457) : notes « À savoir » relues (revue d'un joueur, réécriture, recherches et contre-vérification par des agents Claude, modèle Sonnet, validées par le PO) ; notes (← ancien numéro) : 1 ← 3, 2 ← 1 réécrite, 3 ← 2, 4 ← 4.
+- **01/12/2026** : valeurs relues à la source, date de récupération au 01/12/2026.
 
 ## Relecture
 

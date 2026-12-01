@@ -1,6 +1,6 @@
 {
   "id": "minimumIncomes",
-  "retrievedOn": "2026-11-09",
+  "retrievedOn": "2026-12-01",
   "sources": [
     {
       "producer": "DILA, service-public.gouv.fr",
@@ -10,12 +10,12 @@
     {
       "producer": "DILA, service-public.gouv.fr",
       "publication": "Smic (salaire minimum interprofessionnel de croissance)",
-      "publishedOn": "2026-06-01"
+      "publishedOn": "2026-12-01"
     },
     {
       "producer": "DILA, service-public.gouv.fr",
       "publication": "Prime d'activité : salarié ou fonctionnaire",
-      "publishedOn": "2026-06-01"
+      "publishedOn": "2026-12-01"
     },
     {
       "producer": "DILA, service-public.gouv.fr",
@@ -62,7 +62,7 @@
       "values": [
         ["rsaSingle", 651.69],
         ["aspaSingle", 1043.59],
-        ["smicNet", 1477.93]
+        ["smicNet", 1501.94]
       ]
     },
     {

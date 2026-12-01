@@ -47,6 +47,7 @@ Faite le 17/11/2026 par un agent Claude (modèle Opus) : documents retélécharg
 ## Mises à jour
 
 Aucune. À actualiser : la page « chiffres clés » de RTE (mise à jour sans calendrier), le Bilan prévisionnel 2026 (décembre). `yarn kit:build` signale ce fichier comme en retard (sa plus ancienne série, fin 2024) : c'est voulu, chaque date est une série d'un point.
+- **01/12/2026** (passe de vérification avant la 0.3.0) : page « chiffres clés » de RTE relue (mise à jour du 01/06/2026, 18, 5, 7 et 6 GW inchangés) ; pas de Bilan prévisionnel 2026 paru ; aucune valeur changée. Relus le même jour (lot L12) avec `pdftotext` : Bilan prévisionnel 2025, principaux résultats (p. 21 : « de l'ordre de 30 GW », 14 GW pour des centres de données, 9,5 GW d'hydrogène, 6,5 GW d'industrie) et chapitre « La consommation » (§ 2.5.3, figure 2.10 : 10 et 15 TWh en 2030, 21 et 32 TWh en 2035), conformes ; page RTE : 18, 5, 7 et 6 GW.
 
 ## Relecture
 

@@ -58,6 +58,7 @@ Faite le 09/11/2026 par un agent Claude (modèle Sonnet) qui cherche sur le web,
 ## Mises à jour
 
 - **16/11/2026** (Mitchnsun/moi-president#457) : notes « À savoir » relues (revue d'un joueur, réécriture, recherches et contre-vérification par des agents Claude, modèle Sonnet, validées par le PO) ; notes (← ancien numéro) : 1 ← 1 + 2, 2 ← 3, 3 ← 4.
+- **01/12/2026** : relu à la source (API Eurostat, séries `une_rt_a`, `yth_empl_140`, `edat_lfse_20`, `une_rt_m`) : valeurs, rangs et taux mensuel de septembre 2026 (21,9 %) identiques ; le taux d'octobre 2026 n'est pas encore publié.
 
 ## Relecture
 

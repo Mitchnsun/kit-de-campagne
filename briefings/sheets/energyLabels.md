@@ -5,7 +5,7 @@
 | Champ | Valeur |
 | --- | --- |
 | Indicateur | `energyLabels`, volet de « Le logement » (`housing`), dossier « Pouvoir d'achat et logement » (`purchasingPower`), page de type série, ticket #541 de l'app |
-| Données | `briefings/manual/energyLabels.json`, saisi à la main le 2026-11-25 depuis deux fichiers XLSX du SDES |
+| Données | `briefings/manual/energyLabels.json`, saisi à la main le 2026-11-25, valeurs relues à la source le 2026-12-01 depuis deux fichiers XLSX du SDES |
 | Sources | SDES-ONRE, « Le parc de logements par classe de performance énergétique au 1er janvier 2025 », publié le 12/11/2025, https://www.statistiques.developpement-durable.gouv.fr/le-parc-de-logements-par-classe-de-performance-energetique-au-1er-janvier-2025 , fichier https://www.statistiques.developpement-durable.gouv.fr/media/8810/download?inline (feuille `Ensemble`, colonnes « DPE 2024 » et « DPE 2025 Résidences principales ») et publication https://www.statistiques.developpement-durable.gouv.fr/media/8813/download?inline ; SDES-ONRE, « … au 1er janvier 2023 », publié le 20/11/2023, https://www.statistiques.developpement-durable.gouv.fr/le-parc-de-logements-par-classe-de-performance-energetique-au-1er-janvier-2023 , fichier https://www.statistiques.developpement-durable.gouv.fr/media/6806/download?inline (feuille `Ensemble`, colonnes « DPE 2023 Résidences principales ») ; licence ouverte (mentions légales du site, décret n° 2017-638), https://www.statistiques.developpement-durable.gouv.fr/mentions-legales |
 | Séries | Résidences principales, France métropolitaine, au 1er janvier 2023, 2024 et 2025 : `poorShare` (part des étiquettes F et G, ligne « Passoires », en %, arrondie au dixième), `poorCount` (leur nombre, en milliers dans le fichier, arrondi au millier), `labelA` à `labelG` (part de chaque étiquette, en %, arrondie au dixième ; les sept font 99,8 à 100,0 % à l'arrondi) |
 | Chiffre clé | 12,7 % au 1er janvier 2025 (0,12665 dans le fichier), en baisse (13,9 % en 2024) ; le nombre à côté, 3 915 000 (3 914,7 milliers) |
@@ -36,6 +36,7 @@ Faite le 25/11/2026 : la recherche d'un agent Claude (modèle Sonnet, rapport `r
 
 ## Mises à jour
 
+- **01/12/2026** : valeurs relues à la source, date de récupération au 01/12/2026.
 Aucune.
 
 ## Relecture

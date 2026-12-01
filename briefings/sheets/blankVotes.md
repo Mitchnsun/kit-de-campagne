@@ -5,7 +5,7 @@
 | Champ | Valeur |
 | --- | --- |
 | Indicateur | `blankVotes`, dossier « Électorat » (`electorate`), aussi dans « Institutions », page de type série, ticket #541 de l'app |
-| Données | `briefings/manual/blankVotes.json`, saisi à la main le 2026-11-25 (calculs ci-dessous) |
+| Données | `briefings/manual/blankVotes.json`, saisi à la main le 2026-11-25 (calculs ci-dessous), valeurs relues à la source le 2026-12-01 |
 | Sources | Ministère de l'Intérieur, « Données des élections agrégées » (data.gouv.fr), la source de `pastElections`, pour 2017 et 2022, dont les comptes sont ceux que le Conseil constitutionnel a proclamés (le script de `pastElections` échoue sur tout écart pour 2017 ; 2022 relu ci-dessous) ; Conseil constitutionnel, décisions n° 2012-152 PDR du 25 avril 2012, 2012-154 PDR du 10 mai 2012, 2007-139 PDR du 25 avril 2007, 2007-141 PDR du 10 mai 2007, 2002-109 PDR du 24 avril 2002, 2002-111 PDR du 8 mai 2002, https://www.conseil-constitutionnel.fr/decision/AAAA/AAAANNNPDR.htm ; citation seule pour le Conseil (comme ses autres décisions du kit), Licence Ouverte 2.0 pour data.gouv.fr. Un fichier tient 8 sources au plus : les dix proclamations n'y entrent pas toutes |
 | Séries | En % des votants, deux décimales, calculées : `firstRound` et `secondRound`, (votants − suffrages exprimés) / votants, aux présidentielles de 2002, 2007, 2012, 2017 et 2022 ; `blankFirstRound` et `blankSecondRound`, bulletins blancs / votants, 2017 et 2022 (comptés à part depuis la loi du 21 février 2014) |
 | Chiffre clé | 8,66 % au second tour de 2022, en baisse (11,52 % en 2017) ; le premier tour à côté, 2,20 % |
@@ -48,7 +48,7 @@ Les décisions de 2002 à 2012 et de 2022 lues deux fois le 25/11/2026, par deux
 
 ## Mises à jour
 
-Aucune.
+- **01/12/2026** : valeurs relues à la source, date de récupération au 01/12/2026 (votants, exprimés et blancs des dix proclamations du Conseil constitutionnel, parts recalculées).
 
 ## Relecture
 

@@ -2,24 +2,24 @@
   "fr": [
     "Un indice de prix suit le prix des mêmes produits, à qualité constante : il ne dit ni ce que les ménages dépensent ni ce qu'ils achètent. Les indices annuels sont des moyennes de l'année, base 100 en 2025. L'« alimentation » de l'Insee comprend les boissons alcoolisées.",
     "En 2026, l'alimentation, boissons alcoolisées comprises, pèse 1 485 sur 10 000 dans l'indice des prix, soit 14,85 % (calculé), dont 170 pour les produits frais ; l'énergie pèse 764, selon l'Insee.",
-    "L'indice de la grande distribution, nouvelle série de 2026 remontée à janvier 2020, suit les prix de produits d'alimentation industrielle, d'entretien et d'hygiène-beauté : ce n'est pas le coût d'un panier. De décembre 2021 à septembre 2026, il monte de 20,0 % (calculé).",
+    "L'indice de la grande distribution, nouvelle série de 2026 remontée à janvier 2020, suit les prix de produits d'alimentation industrielle, d'entretien et d'hygiène-beauté : ce n'est pas le coût d'un panier. De décembre 2021 à octobre 2026, il monte de 19,9 % (calculé).",
     "Seuls les mois définitifs entrent, pas l'estimation provisoire du dernier mois. Selon l'Insee, les indices provisoires ne doivent pas servir aux revalorisations contractuelles."
   ],
   "en": [
     "A price index follows the price of the same products, at constant quality: it says neither what households spend nor what they buy. The yearly indices are averages of the year, 2025 = 100. The Insee’s “food” includes alcoholic beverages.",
     "In 2026, food, alcoholic beverages included, weighs 1,485 per 10,000 in the price index, or 14.85% (calculated), of which 170 for fresh products; energy weighs 764, according to the Insee.",
-    "The large retailers’ index, a new series in 2026 taken back to January 2020, follows the prices of processed food, household cleaning and personal care products: it is not the cost of a basket. From December 2021 to September 2026, it rose by 20.0% (calculated).",
+    "The large retailers’ index, a new series in 2026 taken back to January 2020, follows the prices of processed food, household cleaning and personal care products: it is not the cost of a basket. From December 2021 to October 2026, it rose by 19.9% (calculated).",
     "Only final months enter, not the provisional estimate of the latest month. According to the Insee, provisional indices must not be used for contractual revaluations."
   ],
   "claims": {
     "fr": [
       {
         "heard": "On entend que l'inflation de 2026 vient de l'alimentation.",
-        "answer": "Selon l'Insee, les prix à la consommation augmentent de 3,1 % sur un an en septembre 2026, une hausse qui s'explique par l'énergie : +21,3 % en septembre, dont le gazole +44,1 %. L'alimentation n'augmente que de 1,4 % : les produits frais, +9,5 % après des vagues de chaleur, pèsent 170 sur 10 000 dans l'indice, le reste de l'alimentation, +0,4 %, 1 315. Les produits manufacturés baissent de 0,3 %."
+        "answer": "Selon l'Insee, les prix à la consommation augmentent de 3,4 % sur un an en octobre 2026, une hausse qui s'explique par l'énergie : +24,1 %, dont le gazole +46,7 %. L'alimentation n'augmente que de 1,2 % : les produits frais, +8,0 %, pèsent 170 sur 10 000 dans l'indice, le reste de l'alimentation, +0,3 %, 1 315. Les produits manufacturés baissent de 0,2 %."
       },
       {
         "heard": "On entend que l'inflation frappe beaucoup plus les ménages modestes que les autres.",
-        "answer": "Selon l'Insee, en septembre 2026, les prix augmentent de 3,3 % sur un an pour les 20 % de ménages les plus modestes, contre 3,1 % pour l'ensemble des ménages, tabac exclu dans les deux cas. De 2019 à 2025, en moyenne annuelle, la hausse est la même : +15,5 % (calculé). Les plus modestes consacrent en revanche une plus grande part de leur budget au logement (22,1 % contre 12,2 % pour les plus aisés) et à l'alimentation (18,3 % contre 14,2 %), selon l'enquête Budget de famille de 2017, la dernière publiée."
+        "answer": "Selon l'Insee, en octobre 2026, les prix augmentent de 3,6 % sur un an pour les 20 % de ménages les plus modestes, contre 3,4 % pour l'ensemble des ménages, tabac exclu dans les deux cas. De 2019 à 2025, en moyenne annuelle, la hausse est la même : +15,5 % (calculé). Les plus modestes consacrent en revanche une plus grande part de leur budget au logement (22,1 % contre 12,2 % pour les plus aisés) et à l'alimentation (18,3 % contre 14,2 %), selon l'enquête Budget de famille de 2017, la dernière publiée."
       },
       {
         "heard": "On entend que l'inflation officielle ne tient pas compte du logement.",
@@ -33,11 +33,11 @@
     "en": [
       {
         "heard": "You hear that the inflation of 2026 comes from food.",
-        "answer": "According to the Insee, consumer prices rise by 3.1% over a year in September 2026, a rise explained by energy: +21.3% in September, with diesel at +44.1%. Food rises by only 1.4%: fresh products, +9.5% after heatwaves, weigh 170 per 10,000 in the index, the rest of food, +0.4%, 1,315. Manufactured goods fall by 0.3%."
+        "answer": "According to the Insee, consumer prices rise by 3.4% over a year in October 2026, a rise explained by energy: +24.1%, with diesel at +46.7%. Food rises by only 1.2%: fresh products, +8.0%, weigh 170 per 10,000 in the index, the rest of food, +0.3%, 1,315. Manufactured goods fall by 0.2%."
       },
       {
         "heard": "You hear that inflation hits the poorest households far harder than the others.",
-        "answer": "According to the Insee, in September 2026, prices rise by 3.3% over a year for the poorest 20% of households, against 3.1% for all households, tobacco excluded in both cases. From 2019 to 2025, as a yearly average, the rise is the same: +15.5% (calculated). The poorest do, however, spend a larger share of their budget on housing (22.1% against 12.2% for the richest) and on food (18.3% against 14.2%), according to the Budget de famille survey of 2017, the last one published."
+        "answer": "According to the Insee, in October 2026, prices rise by 3.6% over a year for the poorest 20% of households, against 3.4% for all households, tobacco excluded in both cases. From 2019 to 2025, as a yearly average, the rise is the same: +15.5% (calculated). The poorest do, however, spend a larger share of their budget on housing (22.1% against 12.2% for the richest) and on food (18.3% against 14.2%), according to the Budget de famille survey of 2017, the last one published."
       },
       {
         "heard": "You hear that official inflation does not take housing into account.",

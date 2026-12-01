@@ -1,16 +1,16 @@
 {
   "id": "fuelPrice",
-  "retrievedOn": "2026-11-09",
+  "retrievedOn": "2026-12-01",
   "sources": [
     {
       "producer": "DGEC",
-      "publication": "Cours, prix et marges des produits pétroliers en France et dans l'Union Européenne, NPG-2026.10.30",
-      "publishedOn": "2026-11-02"
+      "publication": "Cours, prix et marges des produits pétroliers en France et dans l'Union Européenne, NPG-2026.11.27",
+      "publishedOn": "2026-11-30"
     },
     {
       "producer": "DGEC",
       "publication": "Prix des produits pétroliers",
-      "publishedOn": "2026-11-09"
+      "publishedOn": "2026-11-30"
     },
     {
       "producer": "Douanes",
@@ -30,7 +30,7 @@
     {
       "producer": "Commission européenne",
       "publication": "Weekly Oil Bulletin",
-      "publishedOn": "2026-11-05"
+      "publishedOn": "2026-11-26"
     },
     {
       "producer": "Ministère de la Transition écologique",
@@ -45,9 +45,9 @@
   ],
   "headline": {
     "series": "dieselMonthly",
-    "period": "2026-10",
-    "value": 2.3503,
-    "trend": "up"
+    "period": "2026-11",
+    "value": 2.1046,
+    "trend": "down"
   },
   "series": [
     {
@@ -57,7 +57,8 @@
       "sourceId": "Moyennes mensuelles",
       "points": [
         ["2026-09", 2.3255],
-        ["2026-10", 2.3503]
+        ["2026-10", 2.3503],
+        ["2026-11", 2.1046]
       ]
     },
     {
@@ -183,23 +184,23 @@
     {
       "id": "dieselLitre",
       "unit": "euro",
-      "period": "2026-10",
+      "period": "2026-11",
       "values": [
-        ["refinedProduct", 1.126],
-        ["transportDistribution", 0.242],
+        ["refinedProduct", 0.914],
+        ["transportDistribution", 0.161],
         ["excise", 0.6075],
-        ["vat", 0.3951]
+        ["vat", 0.3366]
       ]
     },
     {
       "id": "unleadedLitre",
       "unit": "euro",
-      "period": "2026-10",
+      "period": "2026-11",
       "values": [
-        ["refinedProduct", 0.795],
-        ["transportDistribution", 0.281],
+        ["refinedProduct", 0.599],
+        ["transportDistribution", 0.319],
         ["excise", 0.6702],
-        ["vat", 0.3492]
+        ["vat", 0.3175]
       ]
     },
     {
@@ -207,9 +208,9 @@
       "unit": "euro",
       "period": "2026-11",
       "values": [
-        ["france", 2.37062],
-        ["europeanUnion", 2.15394],
-        ["euroArea", 2.20313]
+        ["france", 2.0983],
+        ["europeanUnion", 2.00024],
+        ["euroArea", 2.05628]
       ]
     },
     {
@@ -217,8 +218,8 @@
       "unit": "euro",
       "period": "2026-11",
       "values": [
-        ["france", 1.36802],
-        ["europeanUnion", 1.35192]
+        ["france", 1.14108],
+        ["europeanUnion", 1.22209]
       ]
     },
     {
@@ -226,9 +227,9 @@
       "unit": "euro",
       "period": "2026-11",
       "values": [
-        ["france", 2.15805],
-        ["europeanUnion", 1.9291],
-        ["euroArea", 2.00388]
+        ["france", 2.00202],
+        ["europeanUnion", 1.77777],
+        ["euroArea", 1.85726]
       ]
     },
     {
@@ -236,8 +237,8 @@
       "unit": "euro",
       "period": "2026-11",
       "values": [
-        ["france", 1.10818],
-        ["europeanUnion", 1.04443]
+        ["france", 0.97815],
+        ["europeanUnion", 0.91723]
       ]
     },
     {
@@ -248,7 +249,7 @@
         ["france", 0.6075],
         ["germany", 0.33],
         ["spain", 0.179],
-        ["italy", 0.6229]
+        ["italy", 0.6329]
       ]
     },
     {
