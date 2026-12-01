@@ -18,9 +18,9 @@
       "publishedOn": "2026-10-22"
     },
     {
-      "producer": "Ministère du Travail",
-      "publication": "SMIC : une augmentation au 1er décembre 2026, quelles conséquences sur les salaires ?",
-      "publishedOn": "2026-11-17"
+      "producer": "Légifrance",
+      "publication": "Décret n° 2026-1082 du 25 novembre 2026 portant relèvement du salaire minimum de croissance",
+      "publishedOn": "2026-11-26"
     }
   ],
   "headline": { "series": "hourly", "period": "2026-12", "value": 12.51, "trend": "up" },
