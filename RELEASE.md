@@ -22,7 +22,7 @@ Les Releases sont **immuables** : une fois publiée, une Release ne change plus,
   - ses crédits ;
   - la taille et l'empreinte SHA-256 de chaque fichier.
 
-  Les éditions plus anciennes restent dans le manifeste, et leurs fichiers dans leur propre Release. Une app trop ancienne pour la dernière édition télécharge ainsi la dernière qu'elle sait lire.
+  Le manifeste ne garde que la dernière édition de chaque partie (`KEPT_EDITIONS` dans `scripts/kitBuild.ts` du dépôt de l'app, Mitchnsun/moi-president#586 ; décision du 2 décembre 2026, à revoir à la prochaine Release). Il liste chaque fichier des éditions qu'il garde : sans cette règle, il grossirait à chaque Release, jusqu'à la limite de lecture de l'app. Les éditions plus anciennes restent en ligne, avec leurs fichiers, dans leur propre Release, et le kit déjà installé sur un téléphone continue de servir. Une app trop ancienne pour la dernière édition d'une partie ne propose plus de la télécharger, jusqu'à sa mise à jour.
 
 Ne jamais supprimer une Release publiée : des joueurs peuvent encore en dépendre.
 
@@ -52,7 +52,7 @@ cd moi-president
 
 Choisir l'identifiant : le mois de la Release, puis le numéro qui suit celui de la dernière Release. Les étapes suivantes le reprennent.
 
-**Les parties** : par défaut, l'édition ne prépare que les illustrations. `--parts briefings` ne prépare que les données des Dossiers (voir « Les données des Dossiers »), `--parts illustrations,briefings` les deux. Avec `--previous`, une partie laissée de côté garde ses éditions précédentes, qui pointent toujours vers la Release qui porte leurs fichiers : un joueur ne retélécharge que ce qui a changé.
+**Les parties** : par défaut, l'édition ne prépare que les illustrations. `--parts briefings` ne prépare que les données des Dossiers (voir « Les données des Dossiers »), `--parts illustrations,briefings` les deux. Avec `--previous`, une partie laissée de côté garde sa dernière édition, qui pointe toujours vers la Release qui porte ses fichiers : un joueur ne retélécharge que ce qui a changé.
 
 **Première édition :**
 
@@ -61,7 +61,7 @@ EDITION=kit-france-2611-0001
 yarn kit:build --edition $EDITION
 ```
 
-**Édition suivante :** partir du manifeste de la dernière Release, pour garder les éditions précédentes. Si la dernière est `kit-france-2611-0001` :
+**Édition suivante :** partir du manifeste de la dernière Release, pour garder la dernière édition des parties laissées de côté. Si la dernière est `kit-france-2611-0001` :
 
 ```bash
 EDITION=kit-france-2612-0002
@@ -78,7 +78,7 @@ Le script :
 - **liste les cartes du jeu sans image**, sans échouer : une carte sans image reste jouable ;
 - **liste les images dont le nom n'est l'`id` d'aucune carte**, sans échouer : par exemple une carte d'une branche pas encore fusionnée. Relire la liste : une faute de frappe dans un nom y apparaît aussi, et l'image ne s'afficherait jamais.
 
-**La version minimale de l'app** est par défaut celle du dépôt de l'app, dans `package.json`. On la change avec `--min-app-version 0.2.0`, seulement quand l'édition demande une app plus récente : un nouveau format de fichier, une nouvelle partie. Les éditions précédentes restent alors proposées aux apps plus anciennes.
+**La version minimale de l'app** est par défaut celle du dépôt de l'app, dans `package.json`. On la change avec `--min-app-version 0.2.0`, seulement quand l'édition demande une app plus récente : un nouveau format de fichier, une nouvelle partie. Le manifeste ne gardant que la dernière édition de chaque partie, les apps plus anciennes ne trouvent alors plus d'édition à télécharger pour cette partie : à décider avant une telle Release (voir « Ce qu'une Release contient »).
 
 ## 3. Essayer l'édition avant de la publier (conseillé)
 
