@@ -1,6 +1,6 @@
 # `mayotteAnger` · La colère de Mamoudzou
 
-**Validée par le PO le 04/12/2026**, au premier essai, après une retouche du maillot (voir « Retouches »). Elle sert telle quelle en clair et en sombre.
+**Validée par le PO le 04/12/2026**, au second essai (le premier, retouché, est écarté : voir « Essais écartés »). Elle sert telle quelle en clair et en sombre.
 
 ![La colère de Mamoudzou](../../illustrations/field/mayotteAnger.webp)
 
@@ -11,8 +11,8 @@
 | Ton | Tendu, digne |
 | Date | 2026-12-04 |
 | Outil | ChatGPT Images, modèle GPT 6.2 Astra, effort Light |
-| Format rendu | 1672 × 941 (16:9), sans recadrage, export en 1290 × 726 px, WebP de qualité 75, 284 Ko, fait depuis la copie WebP de la conversation après la retouche |
-| Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude, retouchée par Claude |
+| Format rendu | 1672 × 941 (16:9), sans recadrage, export en 1290 × 726 px, WebP de qualité 75, 299 Ko, fait depuis la copie WebP de la conversation |
+| Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
 | Première édition | La prochaine édition des illustrations, après `kit-france-2612-0007` |
 
 ## Texte de la carte
@@ -50,24 +50,24 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 
 ## Décisions prises sur cette image
 
-Le conseiller du premier plan, vu de dos, montre des cheveux longs et roux au bord gauche et une veste de costume : ce n'est pas le candidat, gardé. Le grain hachuré couvre l'image, un peu moins lourd que sur [`hexagonWord`](hexagonWord.md), gardé comme elle. La foule est faite de Mahoraises et de Mahorais, comme la scène le demande ; un gendarme impassible au fond, les drapeaux français et européen sur la mairie.
+Le conseiller du premier plan est vu de dos, sans visage ni cheveux visibles : ce n'est pas le candidat. Le grain hachuré couvre l'image, comme sur [`hexagonWord`](hexagonWord.md), gardé. La foule est faite de Mahoraises et de Mahorais, comme la scène le demande ; le vieil homme s'appuie sur une canne ; le gendarme, en gilet, impassible derrière la foule ; les drapeaux français et européen sur une mairie au toit encore arraché.
 
 ## Essais écartés
 
-Aucun.
+Le premier essai (04/12/2026) : le maillot du jeune homme qui crie portait le logo à trois bandes d'une marque de sport et ses bandes sur l'épaule. Claude l'avait retouché par script à la demande du PO (logo couvert, bandes recolorées en bleu), puis le PO a préféré un second essai, sans logo. Le conseiller y montrait aussi des cheveux longs et roux.
 
 ## Retouches
 
-Le maillot du jeune homme qui crie portait le logo à trois bandes d'une marque de sport sur la poitrine, et ses trois bandes sur l'épaule et le flanc gauche (un logo, interdit par les contraintes du prompt). À la demande du PO (04/12/2026), Claude a retouché la copie de la conversation par script : le logo couvert d'un morceau du même maillot pris juste à côté, et les bandes beiges recolorées en bleu, dans le ton du maillot, leurs bords fondus. Rien d'autre n'a changé.
+Aucune.
 
 ## Relecture
 
 Faite le 04/12/2026.
 
-- [x] Aucun texte lisible : bidons, vêtements, téléphone et mairie sans inscription lisible ; plus de logo après la retouche.
+- [x] Aucun texte lisible : bidons, vêtements, téléphone, insignes du gendarme et mairie sans inscription lisible ; aucun logo.
 - [x] Aucun sosie d'une personne réelle.
 - [x] Le candidat du joueur est hors champ : le conseiller, vu de dos et sans visage, n'est pas lui.
-- [x] Mains et visages sans défaut visible à 343 px de large : la main de la mère sur le bidon et celle du conseiller ont leurs cinq doigts.
+- [x] Mains et visages sans défaut visible à 343 px de large : la main de la mère sur le bidon, celle du conseiller et la main levée du vieil homme ont leurs cinq doigts.
 - [x] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps et la coiffure.
 - [x] En 3:2 : sans objet, l'image est en 16:9.
 - [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app, une fois la carte publiée.
