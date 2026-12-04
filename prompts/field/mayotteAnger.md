@@ -1,17 +1,19 @@
 # `mayotteAnger` · La colère de Mamoudzou
 
-**À générer** : fiche écrite le 04/12/2026 avec la carte, prompt prêt, image pas encore faite. Les champs « Date », « Format rendu », « Première édition » et la relecture se remplissent à la validation par le PO.
+**Validée par le PO le 04/12/2026**, au premier essai, après une retouche du maillot (voir « Retouches »). Elle sert telle quelle en clair et en sombre.
+
+![La colère de Mamoudzou](../../illustrations/field/mayotteAnger.webp)
 
 | Champ | Valeur |
 | --- | --- |
-| Carte | `mayotteAnger`, catégorie `field` (Terrain), une des dix-sept cartes des outre-mer (branche `claude/hexagone-metropole-search-i0fkm4` de l'app, PR Mitchnsun/moi-president#619) |
+| Carte | `mayotteAnger`, catégorie `field` (Terrain), une des seize cartes des outre-mer de la 0.3.x (PR Mitchnsun/moi-president#619 vers `release/0.3.x` ; l'étiquette « Le regard de Paris » que sa dernière réponse donnera en V4, PR Mitchnsun/moi-president#626) |
 | Style | Reportage dessiné |
 | Ton | Tendu, digne |
-| Date | À remplir |
+| Date | 2026-12-04 |
 | Outil | ChatGPT Images, modèle GPT 6.2 Astra, effort Light |
-| Format rendu | À remplir |
-| Fichier d'origine | À remplir |
-| Première édition | À remplir |
+| Format rendu | 1672 × 941 (16:9), sans recadrage, export en 1290 × 726 px, WebP de qualité 75, 284 Ko, fait depuis la copie WebP de la conversation après la retouche |
+| Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude, retouchée par Claude |
+| Première édition | La prochaine édition des illustrations, après `kit-france-2612-0007` |
 
 ## Texte de la carte
 
@@ -48,7 +50,7 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 
 ## Décisions prises sur cette image
 
-Aucune.
+Le conseiller du premier plan, vu de dos, montre des cheveux longs et roux au bord gauche et une veste de costume : ce n'est pas le candidat, gardé. Le grain hachuré couvre l'image, un peu moins lourd que sur [`hexagonWord`](hexagonWord.md), gardé comme elle. La foule est faite de Mahoraises et de Mahorais, comme la scène le demande ; un gendarme impassible au fond, les drapeaux français et européen sur la mairie.
 
 ## Essais écartés
 
@@ -56,16 +58,16 @@ Aucun.
 
 ## Retouches
 
-Aucune.
+Le maillot du jeune homme qui crie portait le logo à trois bandes d'une marque de sport sur la poitrine, et ses trois bandes sur l'épaule et le flanc gauche (un logo, interdit par les contraintes du prompt). À la demande du PO (04/12/2026), Claude a retouché la copie de la conversation par script : le logo couvert d'un morceau du même maillot pris juste à côté, et les bandes beiges recolorées en bleu, dans le ton du maillot, leurs bords fondus. Rien d'autre n'a changé.
 
 ## Relecture
 
-À faire.
+Faite le 04/12/2026.
 
-- [ ] Aucun texte lisible : cans, clothes, phone, building compris.
-- [ ] Aucun sosie d'une personne réelle.
-- [ ] Le candidat du joueur est hors champ ; toute image de lui n'a ni visage ni genre.
-- [ ] Mains, visages et foules sans défaut visible à 343 px de large.
-- [ ] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
-- [ ] En 3:2 : sans objet si l'image est en 16:9.
-- [ ] Lisible sur la page de l'événement, en clair et en sombre.
+- [x] Aucun texte lisible : bidons, vêtements, téléphone et mairie sans inscription lisible ; plus de logo après la retouche.
+- [x] Aucun sosie d'une personne réelle.
+- [x] Le candidat du joueur est hors champ : le conseiller, vu de dos et sans visage, n'est pas lui.
+- [x] Mains et visages sans défaut visible à 343 px de large : la main de la mère sur le bidon et celle du conseiller ont leurs cinq doigts.
+- [x] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps et la coiffure.
+- [x] En 3:2 : sans objet, l'image est en 16:9.
+- [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app, une fois la carte publiée.
