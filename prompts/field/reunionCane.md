@@ -1,0 +1,71 @@
+# `reunionCane` · La canne couchée
+
+**À générer** : fiche écrite le 04/12/2026 avec la carte, prompt prêt, image pas encore faite. Les champs « Date », « Format rendu », « Première édition » et la relecture se remplissent à la validation par le PO.
+
+| Champ | Valeur |
+| --- | --- |
+| Carte | `reunionCane`, catégorie `field` (Terrain), une des dix-sept cartes des outre-mer (branche `claude/hexagone-metropole-search-i0fkm4` de l'app, PR Mitchnsun/moi-president#619) |
+| Style | Reportage dessiné |
+| Ton | Observateur, grave |
+| Date | À remplir |
+| Outil | ChatGPT Images, modèle GPT 6.2 Astra, effort Light |
+| Format rendu | À remplir |
+| Fichier d'origine | À remplir |
+| Première édition | À remplir |
+
+## Texte de la carte
+
+> **La canne couchée**
+>
+> Le cyclone a couché les champs, et la récolte de canne a été la pire de l'histoire moderne de l'île. Dans les Hauts, un planteur vous tend une machette : « Une matinée avec nous, et après vous parlerez ». Au bord du champ, son fils de vingt-quatre ans dit qu'il partira comme ses amis : un actif sur cinq est au chômage.
+
+## Le moment choisi
+
+Un champ de canne couché par le cyclone, dans les Hauts de La Réunion, un matin : un planteur tend une machette au candidat (hors champ), dont on voit la main ouverte au premier plan. Son fils, au bord du champ, regarde ailleurs ; les cannes à terre, les remparts verts, les nuages.
+
+## Prompt complet
+
+Dans une nouvelle conversation, avec [`primeTime.webp`](../../illustrations/media/primeTime.webp) comme seule image de référence :
+
+```
+Use the attached image as the style reference and copy its drawing: a realistic reportage drawing made on the spot for a newspaper, with quick, nervous pencil lines, often drawn twice, ink hatching in the shadows, transparent watercolour washes that spill a little over the lines, and the warm paper showing through. Take from the reference its line, its washes and its paper, not the finish of the presenter's face, which is the most finished and almost photographic part of it: every face here stays a drawing. Not the same scene and not the same people: never reuse the face or the hair of the woman in the reference.
+Like in the reference, the setting can be full when the story needs it, with the things that say where we are and what is happening, but each one is sketched with a few pencil lines and a light wash, never rendered or finished, and the drawing gets looser and paler towards the edges until it fades into the bare paper.
+This must look like a drawing made by hand on paper by a press illustrator, halfway between a quick sketch and a realistic picture: never a photograph, a film poster or a digital painting, and never a cartoon, a comic strip, a caricature or a children's book illustration. Continuous lines, never dotted or dashed outlines; the fine mottled grain of the reference is welcome, as long as the pencil lines and the washes stay clearly visible under it, but never a heavy texture, an oil-paint look or a hatching filter laid over a finished picture; no glossy highlights, no smooth gradients, in the sky and on the walls too. Colour can be rich in places, on a piece of clothing, a light or a flag, but it stays transparent and within the palette below. The fade into the paper at the edges stays narrow, without a wide white margin. No blur and no depth-of-field effect: everything, the foreground included, is drawn sharp, like a sketch made on the spot.
+People are drawn from life with realistic anatomy and proportions: each face is drawn with the same visible pencil and ink lines, hatching and transparent washes as the clothes and the room, looser and sketchier than the presenter's face in the reference, with realistic features but never photographic (no photographic skin, no smooth shading, no airbrushed or digital-painting look). Expressions stay natural and restrained, even in laughter or tears: no exaggerated grins, no wide-open mouths full of teeth, no rubbery or cartoonish faces.
+
+Editorial illustration, landscape 16:9 (1536 × 864 px), the scene filling the frame, with only a light fade into the paper at the edges. A sugar-cane field flattened by a cyclone, in the Hauts of La Réunion, on a cool bright morning in 2027; the harvest was the worst in the island's modern history. A planter hands the player's candidate a machete: "One morning with us, and then you can talk." The scene is seen from the place of the candidate, who stays off-camera: in the foreground, only the candidate's open hand reaching for the handle of the machete, the sleeve plain and ungendered. In the right third, a planter in his fifties of mixed Réunionese descent (Creole, with Malagasy and Indian features), broad and solid, with a wide straw hat, a sun-darkened face and a grey stubble, a long-sleeved work shirt and rubber boots, holds out the machete handle first and looks straight at the viewer, half challenge, half welcome, his face above mid-height. At the edge of the field, sketched in pencil and light washes: his son of twenty-four, slim, with short curly hair and earphones around his neck, a phone in his hand, looking away towards the sea; a woman cutter in her forties of Tamil descent with a scarf over her hair, bending over the fallen canes. Around them, the canes lying flat on the red earth, a small tractor, and behind, the steep green ramparts of the mountains with clouds on the peaks. Nothing on the phone, the tractor or the clothes is readable.
+
+Style: Reportage drawing made on the spot, like a press illustrator or courtroom sketch artist: pencil and ink with loose watercolour washes, lively unfinished lines, white paper showing through.
+
+Palette: navy #13203F, vellum #F5EFE1, gold #A9802A, brick #B5523B, ochre #D9A441, sage #8FA58A, slate #5E7186, sand #DCC8A4, warm grey #8C8279; use 4 to 6 of them, subtle warm paper grain.
+
+Tone: observant and grave, the cool bright light of the Hauts in the morning, clouds on the peaks.
+
+Constraints: realistic proportions, natural expressions, never cartoonish or caricatured faces, drawn like the rest of the illustration and never photographic; people of varied ages, genders, origins and body types (heavy, stocky, round, tall, short, wiry, not only slim), each with a distinct face and haircut (no two people alike), drawn with respect and never as a joke; each person's age, build and look plausible for their job and the scene (working people of working age), no stereotype tying an origin or a gender to a role, and no person of colour shown alone in a featured service or deferential role; anatomically correct hands with exactly five fingers, few hands visible, the others in pockets, behind objects or out of frame; no readable text anywhere (the phone, the tractor and the clothes stay unreadable); no captions or speech bubbles; no logos or political party colours; no recognisable real person, no lookalike of a real politician; no explicit violence; no photographic rendering, no blur or bokeh, no dotted outlines, no heavy texture or hatching filter over a finished picture (the fine grain of the reference is fine), no oil-paint texture, no wide white margin or frame (a light fade into the paper at the edges is fine).
+
+Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and the bottom 80 px free of anything important (faces, hands, the main action): they will be cropped.
+```
+
+## Décisions prises sur cette image
+
+Aucune.
+
+## Essais écartés
+
+Aucun.
+
+## Retouches
+
+Aucune.
+
+## Relecture
+
+À faire.
+
+- [ ] Aucun texte lisible : phone, tractor, clothes compris.
+- [ ] Aucun sosie d'une personne réelle.
+- [ ] Le candidat du joueur est hors champ ; toute image de lui n'a ni visage ni genre.
+- [ ] Mains, visages et foules sans défaut visible à 343 px de large.
+- [ ] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
+- [ ] En 3:2 : sans objet si l'image est en 16:9.
+- [ ] Lisible sur la page de l'événement, en clair et en sombre.

@@ -1,0 +1,86 @@
+{
+  "id": "overseasPrices",
+  "retrievedOn": "2026-12-04",
+  "sources": [
+    {
+      "producer": "Insee",
+      "publication": "En 2022, les prix à la consommation restent plus élevés dans les DOM qu'en France métropolitaine, Insee Première n° 1958",
+      "publishedOn": "2023-07-11"
+    }
+  ],
+  "headline": {
+    "series": "guadeloupe",
+    "period": "2022",
+    "value": 15.8,
+    "trend": null
+  },
+  "series": [
+    {
+      "id": "guadeloupe",
+      "frequency": "annual",
+      "unit": "percent",
+      "points": [
+        [
+          "2022",
+          15.8
+        ]
+      ]
+    }
+  ],
+  "breakdowns": [
+    {
+      "id": "overall",
+      "unit": "percent",
+      "period": "2022",
+      "values": [
+        [
+          "guadeloupe",
+          15.8
+        ],
+        [
+          "martinique",
+          13.8
+        ],
+        [
+          "guyane",
+          13.7
+        ],
+        [
+          "mayotte",
+          10.3
+        ],
+        [
+          "reunion",
+          8.9
+        ]
+      ]
+    },
+    {
+      "id": "food",
+      "unit": "percent",
+      "period": "2022",
+      "values": [
+        [
+          "guadeloupe",
+          41.8
+        ],
+        [
+          "martinique",
+          40.2
+        ],
+        [
+          "guyane",
+          39.4
+        ],
+        [
+          "reunion",
+          36.7
+        ],
+        [
+          "mayotte",
+          30.2
+        ]
+      ]
+    }
+  ]
+}
