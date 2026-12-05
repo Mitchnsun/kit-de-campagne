@@ -1,17 +1,19 @@
 # `guadeloupeWater` · Les robinets à sec
 
-**À générer** : fiche écrite le 04/12/2026 avec la carte, prompt prêt, image pas encore faite. Les champs « Date », « Format rendu », « Première édition » et la relecture se remplissent à la validation par le PO.
+**Validée par le PO le 05/12/2026**, au second essai, sur une nouvelle scène (voir « Essais écartés »). Elle sert telle quelle en clair et en sombre.
+
+![Les robinets à sec](../../illustrations/field/guadeloupeWater.webp)
 
 | Champ | Valeur |
 | --- | --- |
-| Carte | `guadeloupeWater`, catégorie `field` (Terrain), une des dix-sept cartes des outre-mer (branche `claude/hexagone-metropole-search-i0fkm4` de l'app, PR Mitchnsun/moi-president#619) |
+| Carte | `guadeloupeWater`, catégorie `field` (Terrain), une des seize cartes des outre-mer de la 0.3.x (PR Mitchnsun/moi-president#619 vers `release/0.3.x`) |
 | Style | Reportage dessiné |
 | Ton | Tendu, digne |
-| Date | À remplir |
+| Date | 2026-12-05 |
 | Outil | ChatGPT Images, modèle GPT 6.2 Astra, effort Light |
-| Format rendu | À remplir |
-| Fichier d'origine | À remplir |
-| Première édition | À remplir |
+| Format rendu | 1672 × 941 (16:9), sans recadrage, export en 1290 × 726 px, WebP de qualité 75, 225 Ko, fait depuis la copie WebP de la conversation |
+| Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
+| Première édition | La prochaine édition des illustrations, après `kit-france-2612-0007` |
 
 ## Texte de la carte
 
@@ -44,11 +46,14 @@ Tone: tense and dignified, a hot overcast afternoon, the hard light of the Antil
 Constraints: realistic proportions, natural expressions, never cartoonish or caricatured faces, drawn like the rest of the illustration and never photographic; people of varied ages, genders, origins and body types (heavy, stocky, round, tall, short, wiry, not only slim), each with a distinct face and haircut (no two people alike), drawn with respect and never as a joke; each person's age, build and look plausible for their job and the scene (working people of working age), no stereotype tying an origin or a gender to a role, and no person of colour shown alone in a featured service or deferential role; anatomically correct hands with exactly five fingers, few hands visible, the others in pockets, behind objects or out of frame; no readable text anywhere (the cans, the truck, the folder and the clothes stay unreadable); no captions or speech bubbles; no logos or political party colours; no recognisable real person, no lookalike of a real politician; no explicit violence; no photographic rendering, no blur or bokeh, no dotted outlines, no heavy texture or hatching filter over a finished picture (the fine grain of the reference is fine), no oil-paint texture, no wide white margin or frame (a light fade into the paper at the edges is fine).
 
 Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and the bottom 80 px free of anything important (faces, hands, the main action): they will be cropped.
+
+Draw every outline with continuous pencil lines (no dashed contours on clothes or objects), and keep the faces, the skin and the sky free of heavy cross-hatched texture: light washes on the warm paper, like the reference. No brand logos or stripes on any clothing.
+
 ```
 
 ## Décisions prises sur cette image
 
-Aucune.
+Les quatre personnages du premier plan, alignés face au spectateur, posent un peu comme pour une photo de groupe, et la colère du collectif se lit peu : gardé, la pose passant pour une famille qui attend, résignée. La grand-mère est plus grande que la « petite et ronde » du prompt. Le dernier paragraphe du prompt (contours continus, grain léger, aucun logo) a été ajouté au prompt de cette fiche après [`hexagonWord`](hexagonWord.md) et [`mayotteAnger`](mayotteAnger.md) ; le rendu est le plus proche de la référence des trois.
 
 ## Essais écartés
 
@@ -60,13 +65,13 @@ Aucune.
 
 ## Relecture
 
-À faire.
+Faite le 05/12/2026.
 
-- [ ] Aucun texte lisible : bidons, camion-citerne, dossier et vêtements compris.
-- [ ] Les personnages en pied, sans jambes coupées par le cadre.
-- [ ] Aucun sosie d'une personne réelle.
-- [ ] Le candidat du joueur est hors champ ; toute image de lui n'a ni visage ni genre.
-- [ ] Mains, visages et foules sans défaut visible à 343 px de large.
-- [ ] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
-- [ ] En 3:2 : sans objet si l'image est en 16:9.
-- [ ] Lisible sur la page de l'événement, en clair et en sombre.
+- [x] Aucun texte lisible : bidons, camion-citerne, classeur et vêtements compris.
+- [x] Les personnages en pied, sans jambes coupées par le cadre.
+- [x] Aucun sosie d'une personne réelle.
+- [x] Le candidat du joueur est hors champ : seuls ses deux bidons pleins, au premier plan.
+- [x] Mains et visages sans défaut visible à 343 px de large : la main de la grand-mère sur le bidon a ses cinq doigts ; l'infirmière, bras croisés ; le garçon, les deux mains sur l'anse du seau.
+- [x] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
+- [x] En 3:2 : sans objet, l'image est en 16:9.
+- [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app, une fois la carte publiée.
