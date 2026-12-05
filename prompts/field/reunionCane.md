@@ -1,17 +1,19 @@
 # `reunionCane` · La canne couchée
 
-**À générer** : fiche écrite le 04/12/2026 avec la carte, prompt prêt, image pas encore faite. Les champs « Date », « Format rendu », « Première édition » et la relecture se remplissent à la validation par le PO.
+**Validée par le PO le 05/12/2026**, au second essai, sur une scène sans main du candidat (voir « Essais écartés »). Elle sert telle quelle en clair et en sombre.
+
+![La canne couchée](../../illustrations/field/reunionCane.webp)
 
 | Champ | Valeur |
 | --- | --- |
-| Carte | `reunionCane`, catégorie `field` (Terrain), une des dix-sept cartes des outre-mer (branche `claude/hexagone-metropole-search-i0fkm4` de l'app, PR Mitchnsun/moi-president#619) |
+| Carte | `reunionCane`, catégorie `field` (Terrain), une des seize cartes des outre-mer de la 0.3.x (PR Mitchnsun/moi-president#619 vers `release/0.3.x`) |
 | Style | Reportage dessiné |
 | Ton | Observateur, grave |
-| Date | À remplir |
+| Date | 2026-12-05 |
 | Outil | ChatGPT Images, modèle GPT 6.2 Astra, effort Light |
-| Format rendu | À remplir |
-| Fichier d'origine | À remplir |
-| Première édition | À remplir |
+| Format rendu | 1536 × 1024 (3:2) : 72 px retirés en haut et 88 px en bas (1536 × 864, de y = 72 à 936), export en 1290 × 726 px, WebP de qualité 75, 314 Ko, fait depuis la copie WebP de la conversation |
+| Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
+| Première édition | La prochaine édition des illustrations, après `kit-france-2612-0007` |
 
 ## Texte de la carte
 
@@ -51,7 +53,7 @@ Draw every outline with continuous pencil lines (no dashed contours on clothes o
 
 ## Décisions prises sur cette image
 
-Aucune.
+Rendue en 3:2, le chapeau du planteur près du haut et ses bottes près du bas : aucun recadrage en 16:9 ne garde tout. Le PO a retenu celui qui coupe de y = 72 à 936 : le chapeau touche le bord du haut sans être entamé, les semelles des bottes touchent le bord du bas, celle de gauche à peine rognée (05/12/2026). Le planteur tend la machette manche en avant, la lame vers lui.
 
 ## Essais écartés
 
@@ -63,12 +65,13 @@ Aucune.
 
 ## Relecture
 
-À faire.
+Faite le 05/12/2026.
 
-- [ ] Aucun texte lisible : phone, tractor, clothes compris.
-- [ ] Aucun sosie d'une personne réelle.
-- [ ] Le candidat du joueur est hors champ : aucune main, aucun bras de lui ; toute image de lui n'a ni visage ni genre.
-- [ ] Mains, visages et foules sans défaut visible à 343 px de large.
-- [ ] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
-- [ ] En 3:2 : sans objet si l'image est en 16:9.
-- [ ] Lisible sur la page de l'événement, en clair et en sombre.
+- [x] Aucun texte lisible : téléphone, tracteur, caisse, gourde et vêtements compris.
+- [x] Les personnages en pied : les bottes du planteur frôlent le bord du bas après le recadrage (voir les décisions).
+- [x] Aucun sosie d'une personne réelle.
+- [x] Le candidat du joueur est hors champ : aucune main, aucun bras de lui ; seuls les gants et la gourde posés pour lui sur la caisse.
+- [x] Mains et visages sans défaut visible à 343 px de large : la main du planteur sur le manche, l'autre le long du corps ; la coupeuse, les mains dans les cannes ; le fils, son téléphone.
+- [x] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
+- [x] En 3:2 : 72 px retirés en haut et 88 px en bas, rien d'important perdu, de justesse.
+- [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app, une fois la carte publiée.
