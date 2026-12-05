@@ -1,8 +1,6 @@
 # `parisMarathon` · Le doyen du marathon
 
-**À régénérer** (PO, 05/12/2026) : l'image montre la main du candidat, peau claire, qui tend la bouteille d'eau par-dessus la barrière (audit du 05/12/2026) ; le candidat n'a ni couleur de peau ni aucune main au premier plan. Le prompt ci-dessous est corrigé ; l'image publiée reste en place jusqu'à la validation de la nouvelle.
-
-**Validée par le PO le 04/11/2026**, au premier essai, avec `primeTime.webp` comme référence. Elle sert telle quelle en clair et en sombre.
+**Régénérée et validée par le PO le 05/12/2026**, sans main du candidat (voir « Essais écartés »). Elle sert telle quelle en clair et en sombre.
 
 ![Le doyen du marathon](../../illustrations/chance/parisMarathon.webp)
 
@@ -11,11 +9,11 @@
 | Carte | `parisMarathon`, catégorie `chance` (Coup de chance), carte ajoutée par la PR #297 de l'app |
 | Style | Reportage dessiné, trait de `primeTime` |
 | Ton | Chaleureux, ému |
-| Date | 2026-11-04 |
-| Outil | ChatGPT Images |
-| Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px, WebP de qualité 75, 255 Ko, sans recadrage |
+| Date | 2026-12-05 |
+| Outil | ChatGPT Images, modèle GPT 6.2 Astra, effort Light |
+| Format rendu | 1672 × 941 (16:9), sans recadrage, export en 1290 × 726 px, WebP de qualité 75, 280 Ko, fait depuis la copie WebP de la conversation |
 | Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
-| Première édition | La prochaine Release qui suit le merge de la PR #297 de l'app |
+| Première édition | La prochaine édition des illustrations, après `kit-france-2612-0007` |
 
 ## Texte de la carte
 
@@ -54,11 +52,11 @@ Draw every outline with continuous pencil lines (no dashed contours on clothes o
 
 ## Décisions prises sur cette image
 
-- **Le doyen a 92 ans** (PO, 04/11/2026) : en 2026, le doyen réel du marathon de Paris avait 92 ans ; l'image suit cet âge, et le texte de la carte est passé de 78 à 92 ans dans la PR #297 de l'app.
+La bouteille d'eau est posée sur la barrière, sans main (PO, 05/12/2026). Une partie de la foule regarde aussi le spectateur, et pas seulement le doyen : gardé, la foule « se tourne vers vous » dans la carte.
 
 ## Essais écartés
 
-Aucun.
+L'image du 04/11/2026 (validée alors), écartée le 05/12/2026 : elle montrait une main du candidat, ce qui lui donnait une couleur de peau (audit du 05/12/2026).
 
 ## Retouches
 
@@ -66,14 +64,13 @@ Aucune.
 
 ## Relecture
 
-Faite et validée par le PO le 04/11/2026.
+Faite le 05/12/2026.
 
-- [x] Aucun texte lisible : le dossard, la médaille, l'arche et les gilets sont vierges, la bouteille n'a pas d'étiquette, aucun logo de course.
+- [x] Aucun texte lisible : dossards, arche, médaille, gilets, barrières et bouteilles compris ; aucun logo de course ni de sponsor.
+- [x] Aucun corps coupé dans le vide.
 - [x] Aucun sosie d'une personne réelle.
-- [x] Le candidat du joueur est hors champ.
-- [x] Mains, visages et foules sans défaut visible à 343 px de large.
+- [x] Le candidat du joueur est hors champ : seule la bouteille posée sur la barrière, sans main.
+- [x] Mains et visages sans défaut visible à 343 px de large : les mains du doyen sur sa couverture, celles de la bénévole sur la médaille, de la coureuse sur son visage.
 - [x] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
-- [x] En 3:2 : sans objet, l'image est en 16:9.
-- [x] Lisible sur la page de l'événement, en clair et en sombre.
-
-Ce que la relecture a accepté : la main du candidat apparaît au premier plan avec la bouteille, une manche sombre sans indice de genre ; les couvertures de survie ont une texture froissée en facettes, plus marquée que le reste du dessin.
+- [x] En 3:2 : sans objet, l'image est en 16:9.
+- [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app.
