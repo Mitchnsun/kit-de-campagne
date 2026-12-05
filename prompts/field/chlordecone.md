@@ -1,6 +1,8 @@
 # `chlordecone` · Le poison dans le sang
 
-**Validée par le PO le 05/12/2026**, au premier essai. **Le fichier reste à déposer** : l'image a été montrée dans la conversation avec Claude sans y être enregistrée, et `illustrations/field/chlordecone.webp` n'existe pas encore. Les champs « Format rendu » et « Fichier d'origine » se remplissent au dépôt.
+**Validée par le PO le 05/12/2026**, au premier essai. Elle sert telle quelle en clair et en sombre.
+
+![Le poison dans le sang](../../illustrations/field/chlordecone.webp)
 
 | Champ | Valeur |
 | --- | --- |
@@ -9,8 +11,8 @@
 | Ton | Tendu, digne |
 | Date | 2026-12-05 |
 | Outil | ChatGPT Images, modèle GPT 6.2 Astra, effort Light |
-| Format rendu | À remplir |
-| Fichier d'origine | À remplir |
+| Format rendu | 1672 × 941 (16:9), sans recadrage, export en 1290 × 726 px, WebP de qualité 75, 215 Ko, fait depuis la copie WebP de la conversation |
+| Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
 | Première édition | La prochaine édition des illustrations, après `kit-france-2612-0007` |
 
 ## Texte de la carte
@@ -63,12 +65,13 @@ Aucune.
 
 ## Relecture
 
-Faite le 05/12/2026, à l'œil, sur l'image de la conversation (sans zoom).
+Faite le 05/12/2026.
 
 - [x] Aucun texte lisible : analyses, carnet et vêtements compris.
 - [x] Les personnages en pied, sans jambes coupées par le cadre.
 - [x] Aucun sosie d'une personne réelle.
 - [x] Le candidat du joueur est hors champ : seul son carnet ouvert, au premier plan.
-- [ ] Mains et visages sans défaut visible à 343 px de large : à revoir sur le fichier déposé.
+- [x] Mains et visages sans défaut visible à 343 px de large : les deux mains de l'ouvrier sur la feuille, celle de sa femme sur son épaule et sur ses genoux ; la voisine, bras croisés.
 - [x] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
+- [x] En 3:2 : sans objet, l'image est en 16:9.
 - [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app, une fois la carte publiée.
