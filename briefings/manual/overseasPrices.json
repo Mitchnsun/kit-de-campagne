@@ -1,0 +1,192 @@
+{
+  "id": "overseasPrices",
+  "retrievedOn": "2026-12-05",
+  "sources": [
+    {
+      "producer": "Insee",
+      "publication": "En Martinique, les produits alimentaires sont 40 % plus chers qu’en France métropolitaine",
+      "publishedOn": "2023-07-11"
+    },
+    {
+      "producer": "Insee",
+      "publication": "Les prix restent plus élevés dans les DOM, en particulier pour les produits alimentaires",
+      "publishedOn": "2023-07-11"
+    }
+  ],
+  "headline": {
+    "series": "martinique",
+    "period": "2022",
+    "value": 14,
+    "trend": "up"
+  },
+  "series": [
+    {
+      "id": "martinique",
+      "frequency": "annual",
+      "unit": "percent",
+      "points": [
+        [
+          "2010",
+          10
+        ],
+        [
+          "2015",
+          12
+        ],
+        [
+          "2022",
+          14
+        ]
+      ]
+    },
+    {
+      "id": "guadeloupe",
+      "frequency": "annual",
+      "unit": "percent",
+      "points": [
+        [
+          "2010",
+          8
+        ],
+        [
+          "2015",
+          13
+        ],
+        [
+          "2022",
+          16
+        ]
+      ]
+    },
+    {
+      "id": "guyane",
+      "frequency": "annual",
+      "unit": "percent",
+      "points": [
+        [
+          "2010",
+          13
+        ],
+        [
+          "2015",
+          12
+        ],
+        [
+          "2022",
+          14
+        ]
+      ]
+    }
+  ],
+  "breakdowns": [
+    {
+      "id": "byFunction",
+      "unit": "percent",
+      "period": "2022",
+      "values": [
+        [
+          "all",
+          14
+        ],
+        [
+          "food",
+          40
+        ],
+        [
+          "communications",
+          37
+        ],
+        [
+          "furnishings",
+          25
+        ],
+        [
+          "alcoholTobacco",
+          23
+        ],
+        [
+          "leisure",
+          14
+        ],
+        [
+          "health",
+          13
+        ],
+        [
+          "other",
+          10
+        ],
+        [
+          "clothing",
+          9
+        ],
+        [
+          "restaurants",
+          8
+        ],
+        [
+          "housing",
+          7
+        ],
+        [
+          "transport",
+          -5
+        ]
+      ]
+    },
+    {
+      "id": "byDepartment",
+      "unit": "percent",
+      "period": "2022",
+      "values": [
+        [
+          "guadeloupe",
+          16
+        ],
+        [
+          "martinique",
+          14
+        ],
+        [
+          "guyane",
+          14
+        ],
+        [
+          "reunion",
+          9
+        ],
+        [
+          "mayotte",
+          10
+        ]
+      ]
+    },
+    {
+      "id": "foodByDepartment",
+      "unit": "percent",
+      "period": "2022",
+      "values": [
+        [
+          "guadeloupe",
+          42
+        ],
+        [
+          "martinique",
+          40
+        ],
+        [
+          "guyane",
+          39
+        ],
+        [
+          "reunion",
+          37
+        ],
+        [
+          "mayotte",
+          30
+        ]
+      ]
+    }
+  ]
+}
