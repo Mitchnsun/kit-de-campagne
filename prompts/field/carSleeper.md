@@ -1,6 +1,6 @@
 # `carSleeper` · Le bénévole qui dort dans sa voiture
 
-**À régénérer** (PO, 05/12/2026) : l'image montre la main du candidat, peau claire, qui tient le gobelet de café (audit du 05/12/2026) ; le candidat n'a ni couleur de peau ni aucune main au premier plan. Le prompt ci-dessous est corrigé ; l'image publiée reste en place jusqu'à la validation de la nouvelle.
+**Régénérée et validée par le PO le 05/12/2026**, sans main du candidat (voir « Essais écartés »). Elle sert telle quelle en clair et en sombre.
 
 **Retenue par le PO le 19/11/2026** : l'image envoyée dans la session de l'app, sans retouche. Le nombre d'essais et les messages de correction sont à compléter. Elle sert telle quelle en clair et en sombre.
 
@@ -11,11 +11,11 @@
 | Carte | `carSleeper`, catégorie `field` (Rencontre), poids 0,12, toute semaine, sans condition (Mitchnsun/moi-president, PO, 19/11/2026) |
 | Style | Reportage dessiné |
 | Ton | Observateur et calme, la première lumière de l'aube, ombres bleu nuit sur le parking, lueur abricot sur les collines et le visage |
-| Date | 2026-11-19 |
-| Outil | ChatGPT Images |
-| Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px, WebP de qualité 75, 241 Ko, sans recadrage, fait depuis la copie WebP reçue |
+| Date | 2026-12-05 |
+| Outil | ChatGPT Images, modèle GPT 6.2 Astra, effort Light |
+| Format rendu | 1672 × 941 (16:9), sans recadrage, export en 1290 × 726 px, WebP de qualité 75, 238 Ko, fait depuis la copie WebP de la conversation |
 | Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
-| Première édition | `kit-france-2611-0004` |
+| Première édition | La prochaine édition des illustrations, après `kit-france-2612-0007` |
 
 ## Texte de la carte
 
@@ -54,11 +54,13 @@ Draw every outline with continuous pencil lines (no dashed contours on clothes o
 
 ## Décisions prises sur cette image
 
-Retenue par le PO (19/11/2026).
+Le café est posé sur une borne en béton, sans main (PO, 05/12/2026). Les platanes jaunis et les feuilles mortes disent l'automne, alors que la carte tombe entre février et avril : gardé, invisible à la taille de la carte. Le bénévole a les mains dans les poches.
 
 ## Essais écartés
 
 À compléter.
+
+L'image du premier essai (validée alors), écartée le 05/12/2026 : elle montrait une main du candidat, ce qui lui donnait une couleur de peau (audit du 05/12/2026).
 
 ## Retouches
 
@@ -66,14 +68,13 @@ Aucune.
 
 ## Relecture
 
-Faite le 19/11/2026 sur l'image reçue, zoomée sur le texte possible et les mains ; retenue par le PO le même jour.
+Faite le 05/12/2026.
 
-- [x] Aucun texte lisible : voiture, gilet, gobelet, sacs et devantures sans inscription ; pas de plaque visible.
-- [x] Le candidat du joueur est hors champ : seule sa main tient le gobelet au premier plan, une main sans bijou dans une manche sombre, sans indice de genre.
-- [x] Écart au prompt : la main du candidat est visible (le prompt ne demandait que le gobelet tendu) ; la femme au loin porte un seau et un vaporisateur, comme une agente d'entretien.
-- [x] Rendu : un grain craquelé couvre l'image, surtout sur la carrosserie et le pantalon, la dérive que le gabarit signale ; le PO l'a gardée telle quelle.
-- [x] Aucun sosie d'une personne réelle repéré.
-- [x] Mains sans défaut visible.
-- [x] Aucune couleur, aucun logo ni aucun drapeau de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
-- [x] En 16:9 : pas de recadrage.
-- [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app, une fois la carte publiée.
+- [x] Aucun texte lisible : voiture, gilet, gobelet, sacs et magasins compris ; aucune plaque visible, aucune marque.
+- [x] Aucun corps coupé dans le vide.
+- [x] Aucun sosie d'une personne réelle.
+- [x] Le candidat du joueur est hors champ : seul le gobelet posé sur la borne, sans main.
+- [x] Mains et visages sans défaut visible à 343 px de large : le bénévole, les mains dans les poches ; l'agente d'entretien au loin.
+- [x] Aucune couleur ni aucun logo de parti.
+- [x] En 3:2 : sans objet, l'image est en 16:9.
+- [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app.
