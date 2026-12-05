@@ -1,17 +1,19 @@
 # `caledoniaFuture` · L'avenir de la Nouvelle-Calédonie
 
-**À générer** : fiche écrite le 04/12/2026 avec la carte, prompt prêt, image pas encore faite. Les champs « Date », « Format rendu », « Première édition » et la relecture se remplissent à la validation par le PO.
+**Validée par le PO le 05/12/2026**, au premier essai. Elle sert telle quelle en clair et en sombre.
+
+![L'avenir de la Nouvelle-Calédonie](../../illustrations/institutions/caledoniaFuture.webp)
 
 | Champ | Valeur |
 | --- | --- |
-| Carte | `caledoniaFuture`, catégorie `institutions` (Institutions), une des dix-sept cartes des outre-mer (branche `claude/hexagone-metropole-search-i0fkm4` de l'app, PR Mitchnsun/moi-president#619) |
+| Carte | `caledoniaFuture`, catégorie `institutions` (Institutions), une des seize cartes des outre-mer de la 0.3.x (PR Mitchnsun/moi-president#619 vers `release/0.3.x`) |
 | Style | Reportage dessiné |
 | Ton | Tendu, solennel |
-| Date | À remplir |
+| Date | 2026-12-05 |
 | Outil | ChatGPT Images, modèle GPT 6.2 Astra, effort Light |
-| Format rendu | À remplir |
-| Fichier d'origine | À remplir |
-| Première édition | À remplir |
+| Format rendu | 1672 × 941 (16:9), sans recadrage, export en 1290 × 726 px, WebP de qualité 75, 227 Ko, fait depuis la copie WebP de la conversation |
+| Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
+| Première édition | La prochaine édition des illustrations, après `kit-france-2612-0007` |
 
 ## Texte de la carte
 
@@ -51,7 +53,7 @@ Draw every outline with continuous pencil lines (no dashed contours on clothes o
 
 ## Décisions prises sur cette image
 
-Aucune.
+Gardée par le PO malgré un rendu plus chargé que la référence (05/12/2026) : un grain marbré épais sur les fonds, le pupitre, le blazer et le visage de la présentatrice, presque peint, et des contours repassés en traits hachés sur le verre et le pupitre. Une régénération du seul rendu avait été proposée. La présentatrice, au centre, partage l'image avec le journaliste de Nouméa, sur l'écran. La tour Eiffel et la Seine, par la baie vitrée, disent Paris.
 
 ## Essais écartés
 
@@ -63,12 +65,13 @@ Aucune.
 
 ## Relecture
 
-À faire.
+Faite le 05/12/2026.
 
-- [ ] Aucun texte lisible : screen, desk, cameras, clothes compris.
-- [ ] Aucun sosie d'une personne réelle.
-- [ ] Le candidat du joueur est hors champ ; toute image de lui n'a ni visage ni genre.
-- [ ] Mains, visages et foules sans défaut visible à 343 px de large.
-- [ ] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
-- [ ] En 3:2 : sans objet si l'image est en 16:9.
-- [ ] Lisible sur la page de l'événement, en clair et en sombre.
+- [x] Aucun texte lisible : écran, pupitre, caméras et vêtements compris ; aucun drapeau.
+- [x] Aucun corps coupé dans le vide : la présentatrice s'arrête derrière son pupitre, le journaliste au bord de l'écran.
+- [x] Aucun sosie d'une personne réelle.
+- [x] Le candidat du joueur est hors champ : seul le verre d'eau sur son pupitre, sans main.
+- [x] Mains et visages sans défaut visible à 343 px de large : peu de mains visibles.
+- [x] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
+- [x] En 3:2 : sans objet, l'image est en 16:9.
+- [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app, une fois la carte publiée.
