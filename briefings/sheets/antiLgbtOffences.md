@@ -6,7 +6,7 @@
 | --- | --- |
 | Indicateur | `antiLgbtOffences`, dossier « Sécurité et justice » (`security`), page de type comparaison, arbitrage du PO du 05/12/2026 (Q45, `research/chiffres-cartes-2026-12/` dans le dépôt de l'app) |
 | Données | `briefings/manual/antiLgbtOffences.json`, saisi à la main le 2026-12-05 depuis l'Info rapide n° 65 du SSMSI (PDF, p. 1) |
-| Sources | SSMSI, « Info rapide n° 65 » (2026-05-13), https://statistiques.interieur.gouv.fr/ssmsi/publications/les-infractions-anti-lgbt-enregistrees-par-les-services-de-securite-en-tres-legere, licence `citation-only` (la licence de la page n'a pas pu être lue) |
+| Sources | SSMSI, « Info rapide n° 65 » (2026-05-13), https://statistiques.interieur.gouv.fr/ssmsi/publications/les-infractions-anti-lgbt-enregistrees-par-les-services-de-securite-en-tres-legere, licence `etalab-2.0` : « Sauf mention explicite de propriété intellectuelle détenue par des tiers, les contenus de ce site sont proposés sous licence etalab-2.0 » (pied de page de statistiques.interieur.gouv.fr, lu au navigateur le 05/12/2026 ; relevé des licences, entrée 4) |
 | Série `crimesOffences` | count, 1 point, 2025 : crimes ou délits anti-LGBT+ enregistrés par la police et la gendarmerie, ensemble du territoire français |
 | Répartition `byKind` | count, 2025 : crimes ou délits 3 200, contraventions 1 800 (arrondis à la centaine par le SSMSI, note 2) |
 | Chiffre clé | 3200, 2025, tendance non calculée (une seule année saisie ; +4 % sur un an selon le SSMSI, dans les notes) |
