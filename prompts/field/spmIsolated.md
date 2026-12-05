@@ -1,6 +1,8 @@
 # `spmIsolated` · L'archipel oublié
 
-**Validée par le PO le 05/12/2026**, au premier essai. **Le fichier reste à déposer** : l'image a été montrée dans la conversation avec Claude sans y être enregistrée, et `illustrations/field/spmIsolated.webp` n'existe pas encore. Les champs « Format rendu » et « Fichier d'origine » se remplissent au dépôt.
+**Validée par le PO le 05/12/2026**, au premier essai. Elle sert telle quelle en clair et en sombre.
+
+![L'archipel oublié](../../illustrations/field/spmIsolated.webp)
 
 | Champ | Valeur |
 | --- | --- |
@@ -9,8 +11,8 @@
 | Ton | Observateur, froid |
 | Date | 2026-12-05 |
 | Outil | ChatGPT Images, modèle GPT 6.2 Astra, effort Light |
-| Format rendu | À remplir |
-| Fichier d'origine | À remplir |
+| Format rendu | 1672 × 941 (16:9), sans recadrage, export en 1290 × 726 px, WebP de qualité 75, 256 Ko, fait depuis la copie WebP de la conversation |
+| Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
 | Première édition | La prochaine édition des illustrations, après `kit-france-2612-0007` |
 
 ## Texte de la carte
@@ -63,12 +65,13 @@ Aucune.
 
 ## Relecture
 
-Faite le 05/12/2026, à l'œil, sur l'image de la conversation (sans zoom).
+Faite le 05/12/2026.
 
 - [x] Aucun texte lisible : bateaux, gobelet, vêtements, téléphone et avion compris.
 - [x] Aucun corps coupé dans le vide.
 - [x] Aucun sosie d'une personne réelle.
 - [x] Le candidat du joueur est hors champ : seul le gobelet sur le poteau d'amarrage, sans main.
-- [ ] Mains et visages sans défaut visible à 343 px de large : à revoir sur le fichier déposé.
+- [x] Mains et visages sans défaut visible à 343 px de large : la main du pêcheur sur la bitte d'amarrage, celles de la pêcheuse sur le filet.
 - [x] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps et la coiffure.
+- [x] En 3:2 : sans objet, l'image est en 16:9.
 - [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app, une fois la carte publiée.
