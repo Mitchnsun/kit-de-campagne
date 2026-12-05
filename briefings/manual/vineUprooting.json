@@ -1,0 +1,52 @@
+{
+  "id": "vineUprooting",
+  "retrievedOn": "2026-12-05",
+  "sources": [
+    {
+      "producer": "Ministère de l'Agriculture",
+      "publication": "Filière viticole : L’État annonce un plan national de sortie de crise et demande la mobilisation de la réserve de crise européenne",
+      "publishedOn": "2025-11-24"
+    },
+    {
+      "producer": "FranceAgriMer",
+      "publication": "Aide nationale à l’arrachage définitif de vignes 2026 : ouverture d’un appel à manifestation d’intérêt",
+      "publishedOn": "2026-02-06"
+    }
+  ],
+  "headline": {
+    "series": "uprooting",
+    "period": "2026",
+    "value": 130000000,
+    "trend": null
+  },
+  "series": [
+    {
+      "id": "uprooting",
+      "frequency": "annual",
+      "unit": "euro",
+      "points": [
+        [
+          "2026",
+          130000000
+        ]
+      ]
+    }
+  ],
+  "breakdowns": [
+    {
+      "id": "plan",
+      "unit": "euro",
+      "period": "2026",
+      "values": [
+        [
+          "uprooting",
+          130000000
+        ],
+        [
+          "socialRelief",
+          10000000
+        ]
+      ]
+    }
+  ]
+}
