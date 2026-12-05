@@ -1,0 +1,39 @@
+{
+  "id": "debateAudience",
+  "retrievedOn": "2026-12-05",
+  "sources": [
+    {
+      "producer": "France Télévisions",
+      "publication": "Information audience, communiqué de presse du 21/04/2022",
+      "publishedOn": "2022-04-21"
+    },
+    {
+      "producer": "France Télévisions",
+      "publication": "Plus de 15.1 millions de téléspectateurs au rendez-vous sur France 2 et TF1, communiqué de presse du 04/05/2017",
+      "publishedOn": "2017-05-04"
+    }
+  ],
+  "headline": {
+    "series": "viewers",
+    "period": "2022",
+    "value": 14100000,
+    "trend": "down"
+  },
+  "series": [
+    {
+      "id": "viewers",
+      "frequency": "annual",
+      "unit": "count",
+      "points": [
+        [
+          "2017",
+          15100000
+        ],
+        [
+          "2022",
+          14100000
+        ]
+      ]
+    }
+  ]
+}
