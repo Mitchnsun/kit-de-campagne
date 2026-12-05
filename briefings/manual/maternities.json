@@ -1,0 +1,98 @@
+{
+  "id": "maternities",
+  "retrievedOn": "2026-12-05",
+  "sources": [
+    {
+      "producer": "DREES",
+      "publication": "Les établissements de santé en 2024, édition 2026, fiche 19 : La naissance, les maternités",
+      "publishedOn": "2026-05-20"
+    }
+  ],
+  "headline": {
+    "series": "maternities",
+    "period": "2024",
+    "value": 428,
+    "trend": "down"
+  },
+  "series": [
+    {
+      "id": "maternities",
+      "frequency": "annual",
+      "unit": "count",
+      "points": [
+        [
+          "1975",
+          1369
+        ],
+        [
+          "2014",
+          511
+        ],
+        [
+          "2024",
+          428
+        ]
+      ]
+    },
+    {
+      "id": "type1",
+      "frequency": "annual",
+      "unit": "count",
+      "points": [
+        [
+          "2014",
+          229
+        ],
+        [
+          "2024",
+          147
+        ]
+      ]
+    },
+    {
+      "id": "type2a",
+      "frequency": "annual",
+      "unit": "count",
+      "points": [
+        [
+          "2014",
+          140
+        ],
+        [
+          "2024",
+          136
+        ]
+      ]
+    },
+    {
+      "id": "type2b",
+      "frequency": "annual",
+      "unit": "count",
+      "points": [
+        [
+          "2014",
+          82
+        ],
+        [
+          "2024",
+          85
+        ]
+      ]
+    },
+    {
+      "id": "type3",
+      "frequency": "annual",
+      "unit": "count",
+      "points": [
+        [
+          "2014",
+          60
+        ],
+        [
+          "2024",
+          60
+        ]
+      ]
+    }
+  ]
+}
