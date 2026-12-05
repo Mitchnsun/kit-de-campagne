@@ -1,17 +1,17 @@
 # `chlordecone` · Le poison dans le sang
 
-**À générer** : fiche écrite le 04/12/2026 avec la carte, prompt prêt, image pas encore faite. Les champs « Date », « Format rendu », « Première édition » et la relecture se remplissent à la validation par le PO.
+**Validée par le PO le 05/12/2026**, au premier essai. **Le fichier reste à déposer** : l'image a été montrée dans la conversation avec Claude sans y être enregistrée, et `illustrations/field/chlordecone.webp` n'existe pas encore. Les champs « Format rendu » et « Fichier d'origine » se remplissent au dépôt.
 
 | Champ | Valeur |
 | --- | --- |
-| Carte | `chlordecone`, catégorie `field` (Terrain), une des dix-sept cartes des outre-mer (branche `claude/hexagone-metropole-search-i0fkm4` de l'app, PR Mitchnsun/moi-president#619) |
+| Carte | `chlordecone`, catégorie `field` (Terrain), une des seize cartes des outre-mer de la 0.3.x (PR Mitchnsun/moi-president#619 vers `release/0.3.x`) |
 | Style | Reportage dessiné |
 | Ton | Tendu, digne |
-| Date | À remplir |
+| Date | 2026-12-05 |
 | Outil | ChatGPT Images, modèle GPT 6.2 Astra, effort Light |
 | Format rendu | À remplir |
 | Fichier d'origine | À remplir |
-| Première édition | À remplir |
+| Première édition | La prochaine édition des illustrations, après `kit-france-2612-0007` |
 
 ## Texte de la carte
 
@@ -51,7 +51,7 @@ Draw every outline with continuous pencil lines (no dashed contours on clothes o
 
 ## Décisions prises sur cette image
 
-Aucune.
+Les trois personnages posent face au spectateur, comme pour un portrait : gardé, l'ouvrier montrant ses analyses au candidat. Le rendu (contours continus, lavis clairs, grain léger) suit la ligne ajoutée en fin de prompt après [`hexagonWord`](hexagonWord.md) et [`mayotteAnger`](mayotteAnger.md).
 
 ## Essais écartés
 
@@ -63,12 +63,12 @@ Aucune.
 
 ## Relecture
 
-À faire.
+Faite le 05/12/2026, à l'œil, sur l'image de la conversation (sans zoom).
 
-- [ ] Aucun texte lisible : test results, notebook, clothes compris.
-- [ ] Aucun sosie d'une personne réelle.
-- [ ] Le candidat du joueur est hors champ ; toute image de lui n'a ni visage ni genre.
-- [ ] Mains, visages et foules sans défaut visible à 343 px de large.
-- [ ] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
-- [ ] En 3:2 : sans objet si l'image est en 16:9.
-- [ ] Lisible sur la page de l'événement, en clair et en sombre.
+- [x] Aucun texte lisible : analyses, carnet et vêtements compris.
+- [x] Les personnages en pied, sans jambes coupées par le cadre.
+- [x] Aucun sosie d'une personne réelle.
+- [x] Le candidat du joueur est hors champ : seul son carnet ouvert, au premier plan.
+- [ ] Mains et visages sans défaut visible à 343 px de large : à revoir sur le fichier déposé.
+- [x] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
+- [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app, une fois la carte publiée.
