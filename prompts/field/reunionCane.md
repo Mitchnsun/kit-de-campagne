@@ -21,7 +21,7 @@
 
 ## Le moment choisi
 
-Un champ de canne couché par le cyclone, dans les Hauts de La Réunion, un matin : un planteur tend une machette au candidat (hors champ), dont on voit la main ouverte au premier plan. Son fils, au bord du champ, regarde ailleurs ; les cannes à terre, les remparts verts, les nuages.
+Un champ de canne couché par le cyclone, dans les Hauts de La Réunion, un matin : un planteur tend une machette, manche en avant, au candidat (hors champ). Au premier plan, aucune main du candidat : une paire de gants de travail neufs et une gourde posés pour lui sur une caisse retournée. Son fils, au bord du champ, regarde vers la mer ; une coupeuse penchée sur les cannes à terre ; les remparts verts, les nuages. Le premier essai montrait la main du candidat, qui lui donnait une couleur de peau : le PO a demandé une scène sans elle (05/12/2026).
 
 ## Prompt complet
 
@@ -33,7 +33,7 @@ Like in the reference, the setting can be full when the story needs it, with the
 This must look like a drawing made by hand on paper by a press illustrator, halfway between a quick sketch and a realistic picture: never a photograph, a film poster or a digital painting, and never a cartoon, a comic strip, a caricature or a children's book illustration. Continuous lines, never dotted or dashed outlines; the fine mottled grain of the reference is welcome, as long as the pencil lines and the washes stay clearly visible under it, but never a heavy texture, an oil-paint look or a hatching filter laid over a finished picture; no glossy highlights, no smooth gradients, in the sky and on the walls too. Colour can be rich in places, on a piece of clothing, a light or a flag, but it stays transparent and within the palette below. The fade into the paper at the edges stays narrow, without a wide white margin. No blur and no depth-of-field effect: everything, the foreground included, is drawn sharp, like a sketch made on the spot.
 People are drawn from life with realistic anatomy and proportions: each face is drawn with the same visible pencil and ink lines, hatching and transparent washes as the clothes and the room, looser and sketchier than the presenter's face in the reference, with realistic features but never photographic (no photographic skin, no smooth shading, no airbrushed or digital-painting look). Expressions stay natural and restrained, even in laughter or tears: no exaggerated grins, no wide-open mouths full of teeth, no rubbery or cartoonish faces.
 
-Editorial illustration, landscape 16:9 (1536 × 864 px), the scene filling the frame, with only a light fade into the paper at the edges. A sugar-cane field flattened by a cyclone, in the Hauts of La Réunion, on a cool bright morning in 2027; the harvest was the worst in the island's modern history. A planter hands the player's candidate a machete: "One morning with us, and then you can talk." The scene is seen from the place of the candidate, who stays off-camera: in the foreground, only the candidate's open hand reaching for the handle of the machete, the sleeve plain and ungendered. In the right third, a planter in his fifties of mixed Réunionese descent (Creole, with Malagasy and Indian features), broad and solid, with a wide straw hat, a sun-darkened face and a grey stubble, a long-sleeved work shirt and rubber boots, holds out the machete handle first and looks straight at the viewer, half challenge, half welcome, his face above mid-height. At the edge of the field, sketched in pencil and light washes: his son of twenty-four, slim, with short curly hair and earphones around his neck, a phone in his hand, looking away towards the sea; a woman cutter in her forties of Tamil descent with a scarf over her hair, bending over the fallen canes. Around them, the canes lying flat on the red earth, a small tractor, and behind, the steep green ramparts of the mountains with clouds on the peaks. A medium-wide view: the planter, his son and the cutter are shown full-length, from head to feet (the planter's rubber boots on the red earth), no one cut at the knees or the waist by the frame. Nothing on the phone, the tractor or the clothes is readable.
+Editorial illustration, landscape 16:9 (1536 × 864 px), the scene filling the frame, with only a light fade into the paper at the edges. A sugar-cane field flattened by a cyclone, in the Hauts of La Réunion, on a cool bright morning in 2027; the harvest was the worst in the island's modern history. A planter hands the player's candidate a machete: "One morning with us, and then you can talk." The scene is seen from the place of the candidate, who stays off-camera: in the foreground, only an upturned wooden crate with a pair of new work gloves and a water bottle left on it for the candidate; no hand, arm or body of the candidate is visible anywhere. In the right third, a planter in his fifties of mixed Réunionese descent (Creole, with Malagasy and Indian features), broad and solid, with a wide straw hat, a sun-darkened face and a grey stubble, a long-sleeved work shirt and rubber boots, holds out the machete towards the viewer, handle first, his arm extended, and looks straight at the viewer, half challenge, half welcome, his face above mid-height. At the edge of the field, sketched in pencil and light washes: his son of twenty-four, slim, with short curly hair and earphones around his neck, a phone in his hand, looking away towards the sea; a woman cutter in her forties of Tamil descent with a scarf over her hair, bending over the fallen canes. Around them, the canes lying flat on the red earth, a small tractor, and behind, the steep green ramparts of the mountains with clouds on the peaks. A medium-wide view: the planter, his son and the cutter are shown full-length, from head to feet (the planter's rubber boots on the red earth), no one cut at the knees or the waist by the frame. Nothing on the phone, the tractor or the clothes is readable.
 
 Style: Reportage drawing made on the spot, like a press illustrator or courtroom sketch artist: pencil and ink with loose watercolour washes, lively unfinished lines, white paper showing through.
 
@@ -55,7 +55,7 @@ Aucune.
 
 ## Essais écartés
 
-Aucun.
+Le premier essai (05/12/2026) : la main ouverte du candidat, au premier plan, se tendait vers le manche ; claire de peau, elle donnait au candidat une couleur de peau. Le PO a demandé une scène sans main du candidat.
 
 ## Retouches
 
@@ -67,7 +67,7 @@ Aucune.
 
 - [ ] Aucun texte lisible : phone, tractor, clothes compris.
 - [ ] Aucun sosie d'une personne réelle.
-- [ ] Le candidat du joueur est hors champ ; toute image de lui n'a ni visage ni genre.
+- [ ] Le candidat du joueur est hors champ : aucune main, aucun bras de lui ; toute image de lui n'a ni visage ni genre.
 - [ ] Mains, visages et foules sans défaut visible à 343 px de large.
 - [ ] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
 - [ ] En 3:2 : sans objet si l'image est en 16:9.
