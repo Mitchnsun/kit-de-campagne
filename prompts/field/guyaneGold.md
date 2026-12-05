@@ -19,7 +19,7 @@
 
 > **L'or du fleuve**
 >
-> Sur le Maroni, les barges clandestines remontent le fleuve chaque nuit. Quelque huit mille orpailleurs illégaux creusent la forêt, et le mercure finit dans les poissons, puis dans le sang des enfants. Un capitaine de pirogue amérindien vous propose de remonter le fleuve avec lui, pendant que les gendarmes disent avoir atteint leurs limites.
+> Sur le Maroni, les barges clandestines remontent le fleuve chaque nuit. Quelque huit mille orpailleurs illégaux creusent la forêt, et le mercure finit dans les poissons, puis chez les enfants du fleuve. Un capitaine de pirogue amérindien vous propose de remonter le fleuve avec lui, pendant que les gendarmes disent avoir atteint leurs limites.
 
 ## Le moment choisi
 

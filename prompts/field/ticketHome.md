@@ -19,7 +19,7 @@
 
 > **Le billet du retour**
 >
-> Dans une résidence universitaire de Bordeaux, une étudiante réunionnaise vous raconte qu'elle n'ira pas à l'enterrement de sa grand-mère : le billet coûte plus que trois mois de loyer, et l'aide de l'État ne couvre qu'une partie du voyage. Autour d'elle, d'autres étudiants d'outre-mer ont la même histoire.
+> Dans une résidence universitaire de Bordeaux, une étudiante réunionnaise vous raconte qu'elle n'ira pas à l'enterrement de sa grand-mère : l'État ne paie qu'un aller-retour par an, déjà pris pour la rentrée, et un billet de plus coûte deux mois de loyer. Autour d'elle, d'autres étudiants d'outre-mer ont la même histoire.
 
 ## Le moment choisi
 

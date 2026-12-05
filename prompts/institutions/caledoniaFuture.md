@@ -19,7 +19,7 @@
 
 > **L'avenir de la Nouvelle-Calédonie**
 >
-> Deux ans et demi après les émeutes, un accord signé puis abandonné, des élections provinciales sans majorité, et le gouvernement qui renonce à toute discussion institutionnelle avant la fin du quinquennat. En duplex depuis Nouméa, un journaliste vous demande : « Indépendantistes et loyalistes vous écoutent. Que leur proposez-vous ? »
+> Deux ans et demi après les émeutes, un accord signé puis rejeté par l'Assemblée, des élections provinciales sans majorité, et des partis qui ne veulent plus discuter de l'avenir institutionnel avant la fin du quinquennat. En duplex depuis Nouméa, un journaliste vous demande : « Indépendantistes et loyalistes vous écoutent. Que leur proposez-vous ? »
 
 ## Le moment choisi
 

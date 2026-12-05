@@ -19,7 +19,7 @@
 
 > **La mer interdite**
 >
-> Depuis les attaques de requins des années 2010, la baignade est interdite sur une grande partie des côtes de La Réunion, et un millier de requins ont été pêchés depuis 2018. À Saint-Leu, les surfeurs veulent retrouver la mer ; sur la même plage, des défenseurs des animaux demandent l'arrêt de la pêche.
+> Depuis les attaques de requins des années 2010, la baignade est interdite sur une grande partie des côtes de La Réunion, et plus de sept cents requins ont été pêchés depuis 2018. À Saint-Leu, les surfeurs veulent retrouver la mer ; sur la même plage, des défenseurs des animaux demandent l'arrêt de la pêche.
 
 ## Le moment choisi
 

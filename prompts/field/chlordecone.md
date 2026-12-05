@@ -19,7 +19,7 @@
 
 > **Le poison dans le sang**
 >
-> Dans un village du nord de la Martinique, un ancien ouvrier de la banane vous montre ses analyses : la chlordécone, le pesticide épandu pendant vingt ans, est dans son sang comme dans celui de huit adultes sur dix aux Antilles. Une loi a reconnu la responsabilité de l'État, sans dire combien les victimes recevront. « Qui va payer ? » demande-t-il.
+> Dans un village du nord de la Martinique, un ancien ouvrier de la banane vous montre ses analyses : la chlordécone, le pesticide épandu pendant vingt ans, est dans son sang comme dans celui de huit adultes sur dix aux Antilles. Une loi a reconnu la part de responsabilité de l'État, sans dire combien les victimes recevront. « Qui va payer ? » demande-t-il.
 
 ## Le moment choisi
 

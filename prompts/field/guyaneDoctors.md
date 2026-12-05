@@ -19,7 +19,7 @@
 
 > **Le désert médical**
 >
-> À Saint-Laurent-du-Maroni, la salle d'attente déborde avant l'aube. La Guyane compte une centaine de médecins généralistes libéraux, dont un tiers ont plus de soixante-cinq ans, et l'hôpital de Cayenne a manqué d'eau trois fois cette année. Une infirmière vous demande ce que vous ferez, « à part venir ».
+> À Saint-Laurent-du-Maroni, la salle d'attente déborde avant l'aube. La Guyane compte une centaine de médecins libéraux, dont un quart ont plus de soixante-cinq ans, et l'hôpital de Cayenne a manqué d'eau deux fois cette année. Une infirmière vous demande ce que vous ferez, « à part venir ».
 
 ## Le moment choisi
 

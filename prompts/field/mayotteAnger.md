@@ -19,7 +19,7 @@
 
 > **La colère de Mamoudzou**
 >
-> Deux ans après le cyclone qui a fait au moins quarante morts, des quartiers de Mamoudzou n'ont toujours que quelques heures d'eau par jour. Votre visite était annoncée : une foule vous attend devant la mairie, des bidons vides à la main, et les cris montent. Votre équipe vous souffle de couper court.
+> Deux ans après le cyclone qui a fait au moins quarante morts, des quartiers de Mamoudzou n'ont toujours l'eau qu'un jour sur deux. Votre visite était annoncée : une foule vous attend devant la mairie, des bidons vides à la main, et les cris montent. Votre équipe vous souffle de couper court.
 
 ## Le moment choisi
 

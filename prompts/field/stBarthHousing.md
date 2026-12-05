@@ -19,7 +19,7 @@
 
 > **L'île sans logement**
 >
-> À Saint-Barthélemy, les villas se louent des dizaines de milliers d'euros la semaine. Une infirmière de l'hôpital vous raconte qu'elle dort dans sa voiture depuis un mois : aucun logement à son salaire. Les gendarmes, les enseignants et les serveurs disent la même chose. Le plan d'urgence pour le logement a été abandonné.
+> À Saint-Barthélemy, les villas se louent des dizaines de milliers d'euros la semaine. Une infirmière de l'hôpital vous raconte qu'elle dort dans sa voiture depuis un mois : aucun logement à son salaire. Les gendarmes, les enseignants et les serveurs disent la même chose. Le plan d'urgence pour le logement n'a pas été prolongé.
 
 ## Le moment choisi
 

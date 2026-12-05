@@ -19,7 +19,7 @@
 
 > **Les jeunes qui partent**
 >
-> Wallis-et-Futuna a perdu un quart de ses habitants en vingt ans : les jeunes partent vers la Nouvelle-Calédonie et l'Hexagone. Cette année, le carburant a augmenté trois fois et l'électricité a été coupée des heures durant. Pendant la cérémonie d'accueil, un chef coutumier vous dit : « Bientôt, il n'y aura plus que les anciens. »
+> Wallis-et-Futuna a perdu un quart de ses habitants en vingt ans : les jeunes partent vers la Nouvelle-Calédonie et l'Hexagone. Cette année, le carburant a augmenté trois fois en trois mois. Pendant la cérémonie d'accueil, un chef coutumier vous dit : « Bientôt, il n'y aura plus que les anciens. »
 
 ## Le moment choisi
 

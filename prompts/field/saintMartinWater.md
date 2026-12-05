@@ -19,7 +19,7 @@
 
 > **L'usine en panne**
 >
-> L'usine de dessalement de Saint-Martin est tombée en panne au printemps : l'eau est coupée la nuit dans une dizaine de quartiers, et la nouvelle usine se fait attendre. Sur l'île partagée avec les Pays-Bas, un tiers des actifs côté français sont au chômage. Un habitant vous montre son seau.
+> L'usine de dessalement de Saint-Martin est tombée en panne au printemps : l'eau est coupée la nuit dans une dizaine de quartiers, et l'agrandissement de l'usine se fait attendre. Sur l'île partagée avec les Pays-Bas, près d'un tiers des actifs côté français sont au chômage. Un habitant vous montre son seau.
 
 ## Le moment choisi
 

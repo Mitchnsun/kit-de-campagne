@@ -19,7 +19,7 @@
 
 > **Les robinets à sec**
 >
-> Aux Abymes, une famille vous ouvre sa porte : pas d'eau depuis trois jours, comme pour une partie de l'île soumise aux tours d'eau. Plus de la moitié de l'eau produite se perd dans des tuyaux qui fuient. Le collectif des usagers vous attend dehors, avec ses plaintes en justice et sa colère.
+> Aux Abymes, une famille vous ouvre sa porte : pas d'eau depuis trois jours, comme pour une partie de l'île soumise aux tours d'eau. Plus de la moitié de l'eau produite n'arrive jamais au robinet. Le collectif des usagers vous attend dehors, avec ses plaintes en justice et sa colère.
 
 ## Le moment choisi
 
