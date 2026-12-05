@@ -1,6 +1,6 @@
 # `gamePrice` · 80 € le jeu, et les fins de mois ?
 
-**À régénérer** (PO, 05/12/2026) : l'image montre le bout d'un doigt, peau claire, sur le téléphone qui filme (audit du 05/12/2026) : celui d'un client, mais il se lit comme la main du joueur ; aucune main au premier plan. Le prompt ci-dessous est corrigé ; l'image publiée reste en place jusqu'à la validation de la nouvelle.
+**Régénérée et validée par le PO le 05/12/2026**, sans main du candidat (voir « Essais écartés »). Elle sert telle quelle en clair et en sombre.
 
 **Retenue par le PO le 21/11/2026**, au deuxième essai, sans retouche. Elle sert telle quelle en clair et en sombre.
 
@@ -11,11 +11,11 @@
 | Carte | `gamePrice`, catégorie `field` (Rencontre), poids 0,6 à son pic, sans autre condition, datée du 19/11 au 12/12/2026 et décroissante (`fade` : 1, 0,5, 0,25, 0,1 de la semaine du 15/11 à celle du 6/12) : seules les campagnes longues (#218) l'atteignent (Mitchnsun/moi-president, PO, 20/11/2026) |
 | Style | Reportage dessiné |
 | Ton | Observateur avec une pointe de tension, la lumière froide et plate de l'hypermarché, plus chaude sur le visage et les cheveux de la mère |
-| Date | 2026-11-21 |
-| Outil | ChatGPT Images |
-| Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px, WebP de qualité 75, 258 Ko, sans recadrage, fait depuis la copie WebP reçue |
+| Date | 2026-12-05 |
+| Outil | ChatGPT Images, modèle GPT 6.2 Astra, effort Light |
+| Format rendu | 1672 × 941 (16:9), sans recadrage, export en 1290 × 726 px, WebP de qualité 75, 276 Ko, fait depuis la copie WebP de la conversation |
 | Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
-| Première édition | `kit-france-2611-0004` |
+| Première édition | La prochaine édition des illustrations, après `kit-france-2612-0007` |
 
 ## Texte de la carte
 
@@ -56,11 +56,13 @@ Draw every outline with continuous pencil lines (no dashed contours on clothes o
 
 ## Décisions prises sur cette image
 
-Le spectateur est le téléphone qui a filmé la scène, pas le candidat : la carte le fait réagir à une vidéo virale, et la réponse risquée le fait aller voir la mère chez elle ensuite (PO, 21/11/2026). Retenue par le PO le même jour.
+Le spectateur est le téléphone qui a filmé la scène, pas le candidat : on n'en voit plus rien, ni téléphone ni main (PO, 05/12/2026) ; au premier plan, le bout du tapis de caisse et les courses. Le retraité paraît plus songeur que réprobateur : gardé. La scène passe en mars 2027, pendant la campagne.
 
 ## Essais écartés
 
 - 21/11/2026, essai 1, avec la première version du prompt : les courses du candidat sur le tapis le plaçaient dans la file, à la caisse, alors que la carte parle d'une vidéo ; une jeune femme filmait au second plan. Sans texte lisible, mais un grain craquelé couvrait l'image. Remplacé par l'essai 2.
+
+L'image du premier essai (validée alors), écartée le 05/12/2026 : elle montrait une main du candidat, ce qui lui donnait une couleur de peau (audit du 05/12/2026).
 
 ## Retouches
 
@@ -68,15 +70,13 @@ Aucune.
 
 ## Relecture
 
-Faite le 21/11/2026 sur l'image reçue, zoomée sur le texte possible et les mains ; retenue par le PO le même jour.
+Faite le 05/12/2026.
 
-- [x] Aucun texte lisible : boîte de jeu unie, terminal de paiement, panneaux de promotion, sachets et rayons sans inscription ni marque.
-- [x] Rien du vrai jeu : boîte noire unie.
-- [x] Ni le candidat ni le fils dans l'image : le coin du téléphone qui filme, un bout de doigt, au premier plan en bas à gauche, sans interface.
-- [x] Écarts au prompt : la mère est moins corpulente que demandé ; le retraité baisse les yeux vers son panier plutôt qu'un signe de tête vers la boîte ; des courses (légumes, myrtilles, beurre) sur le tapis, celles de la mère.
-- [x] Rendu : un dessin de reportage, sans le grain craquelé de l'essai 1.
-- [x] Aucun sosie d'une personne réelle repéré.
-- [x] Mains sans défaut visible.
-- [x] Aucune couleur, aucun logo ni aucun drapeau de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure ; aucun enfant.
-- [x] En 16:9 : pas de recadrage.
-- [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app, une fois la carte publiée.
+- [x] Aucun texte lisible : boîte du jeu, étiquettes, tickets, terminal, écrans et enseignes compris ; aucune marque de magasin, de console ni de jeu réel.
+- [x] Aucun corps coupé dans le vide.
+- [x] Aucun sosie d'une personne réelle.
+- [x] Ni le candidat ni le fils dans l'image, ni la main de qui filme.
+- [x] Mains et visages sans défaut visible à 343 px de large : la mère sur la boîte, le retraité sur son panier, le caissier sur la douchette.
+- [x] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
+- [x] En 3:2 : sans objet, l'image est en 16:9.
+- [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app.
