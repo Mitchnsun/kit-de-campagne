@@ -1,17 +1,19 @@
 # `guyaneGold` · L'or du fleuve
 
-**À générer** : fiche écrite le 04/12/2026 avec la carte, prompt prêt, image pas encore faite. Les champs « Date », « Format rendu », « Première édition » et la relecture se remplissent à la validation par le PO.
+**Validée par le PO le 05/12/2026**, au premier essai. Elle sert telle quelle en clair et en sombre.
+
+![L'or du fleuve](../../illustrations/field/guyaneGold.webp)
 
 | Champ | Valeur |
 | --- | --- |
-| Carte | `guyaneGold`, catégorie `field` (Terrain), une des dix-sept cartes des outre-mer (branche `claude/hexagone-metropole-search-i0fkm4` de l'app, PR Mitchnsun/moi-president#619) |
+| Carte | `guyaneGold`, catégorie `field` (Terrain), une des seize cartes des outre-mer de la 0.3.x (PR Mitchnsun/moi-president#619 vers `release/0.3.x`) |
 | Style | Reportage dessiné |
 | Ton | Tendu |
-| Date | À remplir |
+| Date | 2026-12-05 |
 | Outil | ChatGPT Images, modèle GPT 6.2 Astra, effort Light |
-| Format rendu | À remplir |
-| Fichier d'origine | À remplir |
-| Première édition | À remplir |
+| Format rendu | 1672 × 941 (16:9), sans recadrage, export en 1290 × 726 px, WebP de qualité 75, 177 Ko, fait depuis la copie WebP de la conversation |
+| Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
+| Première édition | La prochaine édition des illustrations, après `kit-france-2612-0007` |
 
 ## Texte de la carte
 
@@ -51,7 +53,7 @@ Draw every outline with continuous pencil lines (no dashed contours on clothes o
 
 ## Décisions prises sur cette image
 
-Aucune.
+La pirogue des gendarmes n'a ni moteur ni pagaie visibles : invisible à la taille de la carte, gardé. Le capitaine est assis pieds nus à la poupe ; le rendu, contours continus et lavis clairs, est le plus propre de la série.
 
 ## Essais écartés
 
@@ -63,12 +65,13 @@ Aucune.
 
 ## Relecture
 
-À faire.
+Faite le 05/12/2026.
 
-- [ ] Aucun texte lisible : canoes, life jacket, barge, uniforms compris.
-- [ ] Aucun sosie d'une personne réelle.
-- [ ] Le candidat du joueur est hors champ ; toute image de lui n'a ni visage ni genre.
-- [ ] Mains, visages et foules sans défaut visible à 343 px de large.
-- [ ] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
-- [ ] En 3:2 : sans objet si l'image est en 16:9.
-- [ ] Lisible sur la page de l'événement, en clair et en sombre.
+- [x] Aucun texte lisible : pirogues, gilet, moteur, barge et uniformes compris.
+- [x] Les personnages entiers, sans corps coupé par le cadre.
+- [x] Aucun sosie d'une personne réelle.
+- [x] Le candidat du joueur est hors champ : seuls le bord de sa pirogue et le gilet de sauvetage, au premier plan.
+- [x] Mains et visages sans défaut visible à 343 px de large : la main du capitaine sur son genou a ses cinq doigts, l'autre sur la barre ; les gendarmes, des jumelles et le bord de la pirogue.
+- [x] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
+- [x] En 3:2 : sans objet, l'image est en 16:9.
+- [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app, une fois la carte publiée.
