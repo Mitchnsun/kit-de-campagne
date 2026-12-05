@@ -1,6 +1,6 @@
 # `rallyOffer` · Une offre de ralliement
 
-**À générer** : fiche préparée le 05/12/2026, avant la génération. L'image `illustrations/sponsorships/rallyOffer.webp` viendra avec sa validation par le PO.
+**Validée par le PO le 05/12/2026**, au premier essai. Elle sert telle quelle en clair et en sombre.
 
 ![Une offre de ralliement](../../illustrations/sponsorships/rallyOffer.webp)
 
@@ -9,11 +9,11 @@
 | Carte | `rallyOffer`, catégorie `sponsorships` (Parrainages), carte ajoutée par la PR Mitchnsun/moi-president#629 (E10, #248) |
 | Style | Reportage dessiné |
 | Ton | Tendu, feutré |
-| Date | AAAA-MM-JJ |
+| Date | 2026-12-05 |
 | Outil | ChatGPT Images, modèle GPT 6.2 Astra, effort Light |
-| Format rendu | L × H (16:9) : export en 1290 × 726 px depuis l'image partagée dans la conversation avec Claude, WebP de qualité 75, NNN Ko, sans recadrage |
-| Fichier d'origine | Image de ChatGPT, chez le PO |
-| Première édition | `kit-france-AAMM-NNNN` |
+| Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px depuis l'image partagée dans la conversation avec Claude, WebP de qualité 75, 214 Ko, sans recadrage |
+| Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
+| Première édition | La prochaine Release qui suit le merge de la PR #629 de l'app |
 
 ## Texte de la carte
 
@@ -48,7 +48,9 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 ## Décisions prises sur cette image
 
 - **La candidature qui fait l'offre n'est jamais montrée ni nommée** : la carte la nomme à l'écran selon la partie, l'image doit valoir pour toutes. Seule son émissaire est là, sans badge ni couleur.
-- **Lille et sa brique rouge**, une région que les cartes de parrainages n'ont pas encore prise.
+- **Lille et sa brique rouge**, une région que les cartes de parrainages n'ont pas encore prise. Le générateur a mis le beffroi de l'hôtel de ville derrière la vitre : un monument, permis par le gabarit, gardé.
+- **L'émissaire pousse l'enveloppe de toute la main**, quatre doigts posés et le pouce replié dessous, plutôt que du bout de deux doigts : la main est juste, l'écart est gardé.
+- **L'assistant regarde la rue par la vitre** plutôt que la porte : il guette toujours, gardé.
 
 ## Essais écartés
 
@@ -60,10 +62,12 @@ Aucune.
 
 ## Relecture
 
-- [ ] Aucun texte lisible : ni sur l'enveloppe, ni sur les formulaires, ni sur le téléphone.
-- [ ] Aucun sosie d'une personne réelle.
-- [ ] Le candidat du joueur est hors champ.
-- [ ] Mains, visages et foules sans défaut visible à 343 px de large.
-- [ ] Aucune couleur, aucun logo, aucun symbole de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
-- [ ] En 3:2 : rien d'important dans les 80 px du haut et du bas.
-- [ ] Lisible sur la page de l'événement, en clair et en sombre.
+Faite avec le PO le 05/12/2026.
+
+- [x] Aucun texte lisible : ni sur l'enveloppe, ni sur les formulaires, ni sur le téléphone.
+- [x] Aucun sosie d'une personne réelle.
+- [x] Le candidat du joueur est hors champ : sa tasse et sa chemise de formulaires au premier plan.
+- [x] Mains, visages et foules sans défaut visible à 343 px de large : la main de l'émissaire, quatre doigts et le pouce dessous, et celle du serveur sous son plateau.
+- [x] Aucune couleur, aucun logo, aucun symbole de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
+- [x] En 3:2 : rien d'important dans les 80 px du haut et du bas. Sans objet ici : l'image est en 16:9.
+- [ ] Lisible sur la page de l'événement, en clair et en sombre : à voir une fois l'édition publiée.
