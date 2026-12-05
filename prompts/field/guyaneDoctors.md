@@ -1,17 +1,19 @@
 # `guyaneDoctors` · Le désert médical
 
-**À générer** : fiche écrite le 04/12/2026 avec la carte, prompt prêt, image pas encore faite. Les champs « Date », « Format rendu », « Première édition » et la relecture se remplissent à la validation par le PO.
+**Validée par le PO le 05/12/2026**, au premier essai. Elle sert telle quelle en clair et en sombre.
+
+![Le désert médical](../../illustrations/field/guyaneDoctors.webp)
 
 | Champ | Valeur |
 | --- | --- |
-| Carte | `guyaneDoctors`, catégorie `field` (Terrain), une des dix-sept cartes des outre-mer (branche `claude/hexagone-metropole-search-i0fkm4` de l'app, PR Mitchnsun/moi-president#619) |
+| Carte | `guyaneDoctors`, catégorie `field` (Terrain), une des seize cartes des outre-mer de la 0.3.x (PR Mitchnsun/moi-president#619 vers `release/0.3.x`) |
 | Style | Reportage dessiné |
 | Ton | Tendu |
-| Date | À remplir |
+| Date | 2026-12-05 |
 | Outil | ChatGPT Images, modèle GPT 6.2 Astra, effort Light |
-| Format rendu | À remplir |
-| Fichier d'origine | À remplir |
-| Première édition | À remplir |
+| Format rendu | 1672 × 941 (16:9), sans recadrage, export en 1290 × 726 px, WebP de qualité 75, 235 Ko, fait depuis la copie WebP de la conversation |
+| Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
+| Première édition | La prochaine édition des illustrations, après `kit-france-2612-0007` |
 
 ## Texte de la carte
 
@@ -51,7 +53,7 @@ Draw every outline with continuous pencil lines (no dashed contours on clothes o
 
 ## Décisions prises sur cette image
 
-Aucune.
+La scène est plus calme que tendue : l'interpellation de l'infirmière tient à sa posture, mains sur les hanches ; gardé. Le gilet de l'ouvrier porte des bandes réfléchissantes de chantier, sans marque. Le badge du candidat n'est qu'un coin, en bas à droite.
 
 ## Essais écartés
 
@@ -63,12 +65,13 @@ Aucune.
 
 ## Relecture
 
-À faire.
+Faite le 05/12/2026.
 
-- [ ] Aucun texte lisible : badge, posters, tunic, desk compris.
-- [ ] Aucun sosie d'une personne réelle.
-- [ ] Le candidat du joueur est hors champ ; toute image de lui n'a ni visage ni genre.
-- [ ] Mains, visages et foules sans défaut visible à 343 px de large.
-- [ ] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
-- [ ] En 3:2 : sans objet si l'image est en 16:9.
-- [ ] Lisible sur la page de l'événement, en clair et en sombre.
+- [x] Aucun texte lisible : badge, affiches, tunique, comptoir et écran compris.
+- [x] Les personnages en pied ou entiers assis, sans jambes coupées par le cadre.
+- [x] Aucun sosie d'une personne réelle.
+- [x] Le candidat du joueur est hors champ : seul le coin de son badge, au premier plan.
+- [x] Mains et visages sans défaut visible à 343 px de large : la mère et son bébé, le vieil homme sur sa canne, la grand-mère et les deux enfants ; l'infirmière, mains sur les hanches.
+- [x] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
+- [x] En 3:2 : sans objet, l'image est en 16:9.
+- [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app, une fois la carte publiée.
