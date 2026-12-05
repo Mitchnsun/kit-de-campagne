@@ -1,17 +1,19 @@
 # `reunionSharks` · La mer interdite
 
-**À générer** : fiche écrite le 04/12/2026 avec la carte, prompt prêt, image pas encore faite. Les champs « Date », « Format rendu », « Première édition » et la relecture se remplissent à la validation par le PO.
+**Validée par le PO le 05/12/2026**, au second essai, avec des dessins sur les pancartes (voir « Essais écartés »). Elle sert telle quelle en clair et en sombre.
+
+![La mer interdite](../../illustrations/field/reunionSharks.webp)
 
 | Champ | Valeur |
 | --- | --- |
-| Carte | `reunionSharks`, catégorie `field` (Terrain), une des dix-sept cartes des outre-mer (branche `claude/hexagone-metropole-search-i0fkm4` de l'app, PR Mitchnsun/moi-president#619) |
+| Carte | `reunionSharks`, catégorie `field` (Terrain), une des seize cartes des outre-mer de la 0.3.x (PR Mitchnsun/moi-president#619 vers `release/0.3.x`) |
 | Style | Reportage dessiné |
 | Ton | Observateur, tendu |
-| Date | À remplir |
+| Date | 2026-12-05 |
 | Outil | ChatGPT Images, modèle GPT 6.2 Astra, effort Light |
-| Format rendu | À remplir |
-| Fichier d'origine | À remplir |
-| Première édition | À remplir |
+| Format rendu | 1672 × 941 (16:9), sans recadrage, export en 1290 × 726 px, WebP de qualité 75, 238 Ko, fait depuis la copie WebP de la conversation |
+| Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
+| Première édition | La prochaine édition des illustrations, après `kit-france-2612-0007` |
 
 ## Texte de la carte
 
@@ -51,11 +53,11 @@ Draw every outline with continuous pencil lines (no dashed contours on clothes o
 
 ## Décisions prises sur cette image
 
-Aucune.
+Les pancartes portent des dessins sans un mot, à la demande du PO : un requin bleu, un hameçon barré de rouge, un requin dans un cœur. La surfeuse, au premier plan, est coupée par le bord du bas de l'image, ce que la règle du cadrage permet. Le grain marbré revient sur la peau et la combinaison nouée de la surfeuse, moins lourd que sur [`hexagonWord`](hexagonWord.md) : gardé.
 
 ## Essais écartés
 
-Aucun.
+Le premier essai (05/12/2026), aux pancartes vierges : le PO a demandé des dessins sur les pancartes des militants, et l'image a été refaite dans une nouvelle conversation.
 
 ## Retouches
 
@@ -63,12 +65,13 @@ Aucune.
 
 ## Relecture
 
-À faire.
+Faite le 05/12/2026.
 
-- [ ] Aucun texte lisible : placards, board, boat, tower compris.
-- [ ] Aucun sosie d'une personne réelle.
-- [ ] Le candidat du joueur est hors champ ; toute image de lui n'a ni visage ni genre.
-- [ ] Mains, visages et foules sans défaut visible à 343 px de large.
-- [ ] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
-- [ ] En 3:2 : sans objet si l'image est en 16:9.
-- [ ] Lisible sur la page de l'événement, en clair et en sombre.
+- [x] Aucun texte lisible : pancartes (des dessins seulement), planche, bateau, tour et bouée compris.
+- [x] Aucun corps coupé dans le vide : la surfeuse s'arrête au bord du bas de l'image.
+- [x] Aucun sosie d'une personne réelle.
+- [x] Le candidat du joueur est hors champ : seul le drapeau rouge, au bord gauche.
+- [x] Mains et visages sans défaut visible à 343 px de large : la main de la surfeuse sur sa hanche a ses cinq doigts, l'autre sur la planche ; les militants, les mains sur leurs pancartes.
+- [x] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
+- [x] En 3:2 : sans objet, l'image est en 16:9.
+- [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app, une fois la carte publiée.
