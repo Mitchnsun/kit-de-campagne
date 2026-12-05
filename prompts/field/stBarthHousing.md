@@ -1,17 +1,19 @@
 # `stBarthHousing` · L'île sans logement
 
-**À générer** : fiche écrite le 04/12/2026 avec la carte, prompt prêt, image pas encore faite. Les champs « Date », « Format rendu », « Première édition » et la relecture se remplissent à la validation par le PO.
+**Validée par le PO le 05/12/2026**, au premier essai. Elle sert telle quelle en clair et en sombre.
+
+![L'île sans logement](../../illustrations/field/stBarthHousing.webp)
 
 | Champ | Valeur |
 | --- | --- |
-| Carte | `stBarthHousing`, catégorie `field` (Terrain), une des dix-sept cartes des outre-mer (branche `claude/hexagone-metropole-search-i0fkm4` de l'app, PR Mitchnsun/moi-president#619) |
+| Carte | `stBarthHousing`, catégorie `field` (Terrain), une des seize cartes des outre-mer de la 0.3.x (PR Mitchnsun/moi-president#619 vers `release/0.3.x`) |
 | Style | Reportage dessiné |
 | Ton | Ironique, tendu |
-| Date | À remplir |
+| Date | 2026-12-05 |
 | Outil | ChatGPT Images, modèle GPT 6.2 Astra, effort Light |
-| Format rendu | À remplir |
-| Fichier d'origine | À remplir |
-| Première édition | À remplir |
+| Format rendu | 1672 × 941 (16:9), sans recadrage, export en 1290 × 726 px, WebP de qualité 75, 263 Ko, fait depuis la copie WebP de la conversation |
+| Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
+| Première édition | La prochaine édition des illustrations, après `kit-france-2612-0007` |
 
 ## Texte de la carte
 
@@ -51,7 +53,7 @@ Draw every outline with continuous pencil lines (no dashed contours on clothes o
 
 ## Décisions prises sur cette image
 
-Aucune.
+Le gobelet est posé seul sur le toit d'une voiture du premier plan, sans main (PO, 05/12/2026). Le gendarme sourit, presque amusé, plutôt qu'il n'approuve d'un signe de tête : gardé. Son uniforme bleu marine à ceinturon reste générique. Le serveur a les traits d'un homme d'âge mûr d'ascendance européenne, juste pour Saint-Barthélemy.
 
 ## Essais écartés
 
@@ -63,12 +65,13 @@ Aucune.
 
 ## Relecture
 
-À faire.
+Faite le 05/12/2026.
 
-- [ ] Aucun texte lisible : car, yachts, scrubs, uniform compris.
-- [ ] Aucun sosie d'une personne réelle.
-- [ ] Le candidat du joueur est hors champ ; toute image de lui n'a ni visage ni genre.
-- [ ] Mains, visages et foules sans défaut visible à 343 px de large.
-- [ ] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
-- [ ] En 3:2 : sans objet si l'image est en 16:9.
-- [ ] Lisible sur la page de l'événement, en clair et en sombre.
+- [x] Aucun texte lisible : voiture, gobelet, badge, talkie, yachts, tenue et uniforme compris.
+- [x] Aucun corps coupé dans le vide : les personnages s'arrêtent derrière le toit de la voiture du premier plan.
+- [x] Aucun sosie d'une personne réelle.
+- [x] Le candidat du joueur est hors champ : seul son gobelet, posé sur le toit, sans main.
+- [x] Mains et visages sans défaut visible à 343 px de large : l'infirmière, une main sur le hayon et l'autre dans la poche ; le gendarme, les mains dans le dos ; le serveur, bras croisés.
+- [x] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
+- [x] En 3:2 : sans objet, l'image est en 16:9.
+- [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app, une fois la carte publiée.
