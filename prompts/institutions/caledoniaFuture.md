@@ -1,0 +1,77 @@
+# `caledoniaFuture` · L'avenir de la Nouvelle-Calédonie
+
+**Validée par le PO le 05/12/2026**, au premier essai. Elle sert telle quelle en clair et en sombre.
+
+![L'avenir de la Nouvelle-Calédonie](../../illustrations/institutions/caledoniaFuture.webp)
+
+| Champ | Valeur |
+| --- | --- |
+| Carte | `caledoniaFuture`, catégorie `institutions` (Institutions), une des seize cartes des outre-mer de la 0.3.x (PR Mitchnsun/moi-president#619 vers `release/0.3.x`) |
+| Style | Reportage dessiné |
+| Ton | Tendu, solennel |
+| Date | 2026-12-05 |
+| Outil | ChatGPT Images, modèle GPT 6.2 Astra, effort Light |
+| Format rendu | 1672 × 941 (16:9), sans recadrage, export en 1290 × 726 px, WebP de qualité 75, 227 Ko, fait depuis la copie WebP de la conversation |
+| Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
+| Première édition | La prochaine édition des illustrations, après `kit-france-2612-0007` |
+
+## Texte de la carte
+
+> **L'avenir de la Nouvelle-Calédonie**
+>
+> Deux ans et demi après les émeutes, un accord signé puis rejeté par l'Assemblée, des élections provinciales sans majorité, et des partis qui ne veulent plus discuter de l'avenir institutionnel avant la fin du quinquennat. En duplex depuis Nouméa, un journaliste vous demande : « Indépendantistes et loyalistes vous écoutent. Que leur proposez-vous ? »
+
+## Le moment choisi
+
+Un plateau de télévision à Paris, un duplex avec Nouméa : au premier plan, le bord du pupitre du candidat (hors champ) et son verre d'eau. Sur le grand écran, un journaliste kanak dans un studio de Nouméa, une baie et des pins colonnaires derrière lui ; sur le plateau, une présentatrice attend la réponse.
+
+## Prompt complet
+
+Dans une nouvelle conversation, avec [`primeTime.webp`](../../illustrations/media/primeTime.webp) comme seule image de référence :
+
+```
+Use the attached image as the style reference and copy its drawing: a realistic reportage drawing made on the spot for a newspaper, with quick, nervous pencil lines, often drawn twice, ink hatching in the shadows, transparent watercolour washes that spill a little over the lines, and the warm paper showing through. Take from the reference its line, its washes and its paper, not the finish of the presenter's face, which is the most finished and almost photographic part of it: every face here stays a drawing. Not the same scene and not the same people: never reuse the face or the hair of the woman in the reference.
+Like in the reference, the setting can be full when the story needs it, with the things that say where we are and what is happening, but each one is sketched with a few pencil lines and a light wash, never rendered or finished, and the drawing gets looser and paler towards the edges until it fades into the bare paper.
+This must look like a drawing made by hand on paper by a press illustrator, halfway between a quick sketch and a realistic picture: never a photograph, a film poster or a digital painting, and never a cartoon, a comic strip, a caricature or a children's book illustration. Continuous lines, never dotted or dashed outlines; the fine mottled grain of the reference is welcome, as long as the pencil lines and the washes stay clearly visible under it, but never a heavy texture, an oil-paint look or a hatching filter laid over a finished picture; no glossy highlights, no smooth gradients, in the sky and on the walls too. Colour can be rich in places, on a piece of clothing, a light or a flag, but it stays transparent and within the palette below. The fade into the paper at the edges stays narrow, without a wide white margin. No blur and no depth-of-field effect: everything, the foreground included, is drawn sharp, like a sketch made on the spot.
+People are drawn from life with realistic anatomy and proportions: each face is drawn with the same visible pencil and ink lines, hatching and transparent washes as the clothes and the room, looser and sketchier than the presenter's face in the reference, with realistic features but never photographic (no photographic skin, no smooth shading, no airbrushed or digital-painting look). Expressions stay natural and restrained, even in laughter or tears: no exaggerated grins, no wide-open mouths full of teeth, no rubbery or cartoonish faces.
+
+Editorial illustration, landscape 16:9 (1536 × 864 px), the scene filling the frame, with only a light fade into the paper at the edges. A television studio in Paris, in 2027, with a live link to Nouméa, New Caledonia: two and a half years after the riots, an agreement signed then dropped, provincial elections without a majority. A journalist in Nouméa asks the player's candidate: independentists and loyalists are listening, what do you propose? The scene is seen from the place of the candidate, who stays off-camera: in the foreground, only the edge of the candidate's desk and a glass of water standing on it; no hand, arm or body of the candidate is visible anywhere. In the right third, on a large studio screen, a Kanak journalist in his forties, broad-shouldered, with short curly black hair, a trimmed beard and an open-collared shirt with a subtle floral pattern, looks straight out of the screen at the viewer, serious and patient, his face above mid-height; behind him in his Nouméa studio, a window on a turquoise bay and tall columnar pines. In the Paris studio, sketched in pencil and light washes: a presenter in her fifties of Caldoche (European New Caledonian) descent, slim, with short silver hair and a dark blazer, looking at the viewer and waiting; studio lights, cameras on pedestals, a floor manager with headphones. Each person's body ends only at the edge of the picture or behind an object or another person: never in the middle of the drawing, no body fading into blank paper or stopping on nothing. Nothing on the screen, the desk, the cameras or the clothes is readable, and no flag of either camp is shown.
+
+Style: Reportage drawing made on the spot, like a press illustrator or courtroom sketch artist: pencil and ink with loose watercolour washes, lively unfinished lines, white paper showing through.
+
+Palette: navy #13203F, vellum #F5EFE1, gold #A9802A, brick #B5523B, ochre #D9A441, sage #8FA58A, slate #5E7186, sand #DCC8A4, warm grey #8C8279; use 4 to 6 of them, subtle warm paper grain.
+
+Tone: tense and solemn, the cold light of a television studio.
+
+Constraints: realistic proportions, natural expressions, never cartoonish or caricatured faces, drawn like the rest of the illustration and never photographic; people of varied ages, genders, origins and body types (heavy, stocky, round, tall, short, wiry, not only slim), each with a distinct face and haircut (no two people alike), drawn with respect and never as a joke; each person's age, build and look plausible for their job and the scene (working people of working age), no stereotype tying an origin or a gender to a role, and no person of colour shown alone in a featured service or deferential role; anatomically correct hands with exactly five fingers, few hands visible, the others in pockets, behind objects or out of frame; no readable text anywhere (the screen, the desk, the cameras and the clothes stay unreadable); no captions or speech bubbles; no logos or political party colours; no recognisable real person, no lookalike of a real politician or of a real New Caledonian leader; no explicit violence; no photographic rendering, no blur or bokeh, no dotted outlines, no heavy texture or hatching filter over a finished picture (the fine grain of the reference is fine), no oil-paint texture, no wide white margin or frame (a light fade into the paper at the edges is fine).
+
+Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and the bottom 80 px free of anything important (faces, hands, the main action): they will be cropped.
+
+Draw every outline with continuous pencil lines (no dashed contours on clothes or objects), and keep the faces, the skin and the sky free of heavy cross-hatched texture: light washes on the warm paper, like the reference. No brand logos or stripes on any clothing.
+
+```
+
+## Décisions prises sur cette image
+
+Gardée par le PO malgré un rendu plus chargé que la référence (05/12/2026) : un grain marbré épais sur les fonds, le pupitre, le blazer et le visage de la présentatrice, presque peint, et des contours repassés en traits hachés sur le verre et le pupitre. Une régénération du seul rendu avait été proposée. La présentatrice, au centre, partage l'image avec le journaliste de Nouméa, sur l'écran. La tour Eiffel et la Seine, par la baie vitrée, disent Paris.
+
+## Essais écartés
+
+Aucun.
+
+## Retouches
+
+Aucune.
+
+## Relecture
+
+Faite le 05/12/2026.
+
+- [x] Aucun texte lisible : écran, pupitre, caméras et vêtements compris ; aucun drapeau.
+- [x] Aucun corps coupé dans le vide : la présentatrice s'arrête derrière son pupitre, le journaliste au bord de l'écran.
+- [x] Aucun sosie d'une personne réelle.
+- [x] Le candidat du joueur est hors champ : seul le verre d'eau sur son pupitre, sans main.
+- [x] Mains et visages sans défaut visible à 343 px de large : peu de mains visibles.
+- [x] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
+- [x] En 3:2 : sans objet, l'image est en 16:9.
+- [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app, une fois la carte publiée.
