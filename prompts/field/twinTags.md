@@ -1,8 +1,6 @@
 # `twinTags` · Une synagogue et une mosquée taguées
 
-**À régénérer** (PO, 05/12/2026) : l'image montre la main du candidat, peau claire, et sa manche bleue, qui tiennent le bouquet de fleurs (audit du 05/12/2026) ; aucune main au premier plan. Le prompt ci-dessous est corrigé ; l'image publiée reste en place jusqu'à la validation de la nouvelle.
-
-**Validée par le PO le 27/11/2026**, au premier essai. Elle sert telle quelle en clair et en sombre.
+**Régénérée et validée par le PO le 05/12/2026**, sans main du candidat (voir « Essais écartés »). Elle sert telle quelle en clair et en sombre.
 
 ![Une synagogue et une mosquée taguées](../../illustrations/field/twinTags.webp)
 
@@ -11,11 +9,11 @@
 | Carte | `twinTags`, catégorie `field` (Rencontre), poids 0,15 ; carte ajoutée avec Gaza dans la campagne (Mitchnsun/moi-president#563) |
 | Style | Reportage dessiné, trait et texture de `primeTime` |
 | Ton | Grave et chaleureux, matin d'hiver |
-| Date | 2026-11-27 |
-| Outil | ChatGPT Images |
-| Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px, WebP de qualité 75, 203 Ko, sans recadrage |
+| Date | 2026-12-05 |
+| Outil | ChatGPT Images, modèle GPT 6.2 Astra, effort Light |
+| Format rendu | 1672 × 941 (16:9), sans recadrage, export en 1290 × 726 px, WebP de qualité 75, 228 Ko, fait depuis la copie WebP de la conversation |
 | Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
-| Première édition | `kit-france-2612-0005` |
+| Première édition | La prochaine édition des illustrations, après `kit-france-2612-0007` |
 
 ## Texte de la carte
 
@@ -56,12 +54,11 @@ Draw every outline with continuous pencil lines (no dashed contours on clothes o
 
 ## Décisions prises sur cette image
 
-- La main du candidat est visible, qui tient le bouquet (le prompt ne demandait que le bouquet) : une main sans bijou dans une manche sombre, sans indice de genre, comme dans [`gazaMarch`](../polemic/gazaMarch.md) et [`carSleeper`](carSleeper.md). Gardée.
-- Le mur nettoyé ne garde aucune trace visible des inscriptions : gardé, c'est plus sûr que la tache délavée que demandait le prompt.
+Le bouquet est posé sur le muret, sans main (PO, 05/12/2026). Le nettoyeur haute pression porte une petite marque jaune et noire qui évoque une marque réelle, illisible à la taille de la carte : gardé. Aucune inscription, aucun symbole sur le mur.
 
 ## Essais écartés
 
-Aucun.
+L'image du premier essai (validée alors), écartée le 05/12/2026 : elle montrait une main du candidat, ce qui lui donnait une couleur de peau (audit du 05/12/2026).
 
 ## Retouches
 
@@ -69,14 +66,13 @@ Aucune.
 
 ## Relecture
 
-Faite par Claude le 27/11/2026 et validée par le PO le même jour.
+Faite le 05/12/2026.
 
-- [x] Aucun texte lisible, aucune inscription : le mur est nettoyé, les vitrines et les panneaux sont illisibles.
-- [x] Aucun symbole ni geste haineux ; aucun symbole religieux sur les bâtiments : seuls la kippa et le foulard disent qui sont les deux personnages.
-- [x] Aucun trait caricatural ou stéréotypé : chaque personne dessinée avec le même respect.
-- [x] Aucun sosie d'une personne réelle relevé.
-- [x] Le candidat du joueur est hors champ ; seule sa main tient le bouquet, sans indice de genre.
-- [x] Mains sans défaut visible (les mains jointes, le déambulateur, le bouquet, la lance).
-- [x] Aucune couleur ni aucun logo de parti, aucun drapeau. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
-- [x] En 16:9 : pas de recadrage.
-- [ ] Lisible sur la page de l'événement, en clair et en sombre : à voir dans l'app.
+- [x] Aucun texte lisible : mur, magasins et panneaux compris ; aucune inscription haineuse, aucun symbole religieux en grand, aucun drapeau.
+- [x] Aucun corps coupé dans le vide.
+- [x] Aucun sosie d'une personne réelle.
+- [x] Le candidat du joueur est hors champ : seul le bouquet posé sur le muret, sans main.
+- [x] Mains et visages sans défaut visible à 343 px de large : les mains jointes de la présidente, celles de la dame sur son déambulateur.
+- [x] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure, sans trait caricatural.
+- [x] En 3:2 : sans objet, l'image est en 16:9.
+- [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app.
