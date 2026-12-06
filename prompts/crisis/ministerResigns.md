@@ -52,6 +52,8 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 - **Le secrétaire d'État reprend les traits d'une photo de famille fournie par le PO**, avec l'accord de la famille (31/10/2026). La photo n'est pas dans ce dépôt.
 - **Les visages** : ils ont souvent un rendu presque photographique à côté du reste du dessin. Les prompts suivants le corrigent.
 
+Audit du 05/12/2026 sur la peau du candidat : la main qui tient un micro, en bas à droite, est celle d'un reporter de la foule des journalistes, pas du candidat ; le PO garde l'image telle quelle (06/12/2026).
+
 ## Essais écartés
 
 Aucun.
