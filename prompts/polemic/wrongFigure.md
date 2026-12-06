@@ -1,6 +1,6 @@
 # `wrongFigure` · Un chiffre faux en meeting
 
-**Régénérée et validée par le PO le 06/12/2026**, sans main du candidat (voir « Essais écartés »). **Le fichier reste à déposer** : l'image a été montrée dans la conversation avec Claude sans y être enregistrée ; l'ancienne image reste en place jusque-là.
+**Régénérée et validée par le PO le 06/12/2026**, sans main du candidat (voir « Essais écartés »). Elle sert telle quelle en clair et en sombre.
 
 ![Un chiffre faux en meeting](../../illustrations/polemic/wrongFigure.webp)
 
@@ -9,11 +9,11 @@
 | Carte | `wrongFigure`, catégorie `polemic` (Polémique), carte ajoutée par la PR #297 de l'app |
 | Style | Reportage dessiné, trait de `primeTime` |
 | Ton | Ironique, gêné |
-| Date | 2026-11-05 |
-| Outil | ChatGPT Images |
-| Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px, WebP de qualité 75, 193 Ko, sans recadrage |
+| Date | 2026-12-06 |
+| Outil | ChatGPT Images, modèle GPT 6.2 Astra, effort Light |
+| Format rendu | 1672 × 941 (16:9), sans recadrage, export en 1290 × 726 px, WebP de qualité 75, 201 Ko, fait depuis la copie WebP de la conversation |
 | Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
-| Première édition | La prochaine Release qui suit le merge de la PR #297 de l'app |
+| Première édition | La prochaine édition des illustrations, après `kit-france-2612-0007` |
 
 ## Texte de la carte
 
@@ -64,14 +64,13 @@ Aucune.
 
 ## Relecture
 
-Faite et validée par le PO le 05/11/2026.
+Faite le 06/12/2026.
 
-- [x] Aucun texte lisible : la fiche de discours et le badge sont vierges, le téléphone n'affiche que des lignes grises et une courbe rouge qui descend, les drapeaux de la salle n'ont aucune inscription ; un petit gribouillis en forme de signature en bas à gauche ne forme aucun mot.
+- [x] Aucun texte lisible : fiche, téléphone (des lignes grises et une courbe rouge), drapeaux, caisses et murs compris.
+- [x] Aucun corps coupé dans le vide.
 - [x] Aucun sosie d'une personne réelle.
-- [x] Le candidat du joueur est hors champ.
-- [x] Mains, visages et foules sans défaut visible à 343 px de large.
+- [x] Le candidat du joueur est hors champ : seule sa fiche posée sur une caisse, sans main.
+- [x] Mains et visages sans défaut visible à 343 px de large : la main du conseiller sur le téléphone, celles de la collaboratrice sur sa tête, le bras levé de la régisseuse.
 - [x] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
-- [x] En 3:2 : sans objet, l'image est en 16:9.
-- [x] Lisible sur la page de l'événement, en clair et en sombre.
-
-Ce que la relecture a accepté : la main du candidat apparaît au premier plan avec la fiche, sans indice de genre ; le gribouillis du coin, illisible à la taille de l'app, gardé sans retouche.
+- [x] En 3:2 : sans objet, l'image est en 16:9.
+- [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app.
