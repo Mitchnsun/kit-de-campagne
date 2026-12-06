@@ -21,11 +21,11 @@
 
 > **Un chiffre faux en meeting**
 >
-> En meeting, vous annoncez que le déficit du pays a doublé en cinq ans. Des vérificateurs de faits publient le chiffre exact avant la fin de la soirée : il a baissé. La salle a applaudi, la presse non.
+> En meeting, vous lancez un chiffre choc sur les comptes du pays. Des vérificateurs de faits publient le chiffre exact avant la fin de la soirée : le vôtre était faux. La salle a applaudi, la presse non.
 
 ## Le moment choisi
 
-Les coulisses d'un meeting à Dijon, un soir de mars, à l'instant où le candidat (hors champ) quitte la scène sous les applaudissements : au premier plan, la fiche du discours vierge qu'il vient de poser sur une caisse de matériel, sans aucune main (PO, 05/12/2026). Le conseiller économique de la campagne, livide, lui tend son téléphone qui affiche l'article des vérificateurs, sans texte lisible. Derrière lui, une collaboratrice se prend la tête dans les mains, une régisseuse au casque fait signe de remonter saluer. Par l'entrebâillement du rideau, la salle debout qui applaudit encore, les drapeaux sans inscription. Par une fenêtre du couloir, les toits de tuiles vernissées multicolores de Bourgogne dans la nuit.
+Les coulisses d'un meeting à Dijon, un soir de mars, à l'instant où le candidat (hors champ) quitte la scène sous les applaudissements : au premier plan, la fiche du discours vierge qu'il vient de poser sur une caisse de matériel, sans aucune main (PO, 05/12/2026). Le conseiller économique de la campagne, livide, lui tend son téléphone qui affiche l'article des vérificateurs, sans texte lisible ni chiffre (la carte ne nomme plus le chiffre, PO, 06/12/2026). Derrière lui, une collaboratrice se prend la tête dans les mains, une régisseuse au casque fait signe de remonter saluer. Par l'entrebâillement du rideau, la salle debout qui applaudit encore, les drapeaux sans inscription. Par une fenêtre du couloir, les toits de tuiles vernissées multicolores de Bourgogne dans la nuit.
 
 ## Prompt complet
 
