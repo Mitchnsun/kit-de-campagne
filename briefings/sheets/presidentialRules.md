@@ -28,6 +28,7 @@
 | `sponsorsPublished` | Art. 3, I | au plus tard le 10/04/2027 (18/04 − 8 jours) | Légifrance (16/11/2026) |
 | `candidatesList` | Art. 3, I | au plus tard le 26/03/2027 (quatrième vendredi) | Légifrance (16/11/2026) |
 | `fundingPeriod` | Art. 3, II | 01/04/2026 (l'année qui précède le 01/04/2027) | Légifrance ; guide de la CNCCFP, 1.1 (« débute le 1er avril 2026 ») |
+| `donationCap` | Code électoral, art. L. 52-8 | 4 600 € par personne physique, pour une même élection | Légifrance, version en vigueur depuis le 30/06/2020, lue au navigateur le 05/12/2026 (Mitchnsun/moi-president, `research/chiffres-cartes-2026-12/releve-navigateur-2026-12-05.md`, fiche 1) ; à doubler par le guide de la CNCCFP |
 | `firstRoundCap` | Art. 3, II | 16 851 000 € (CNCCFP, guide, p. 5 du PDF), 13,7 M€ dans la loi | Légifrance ; guide ; 13,7 × 1,23 = 16,851 (coefficient du décret n° 2009-1730, réponse ministérielle de 2010) |
 | `finalistCap` | Art. 3, II | 22 509 000 € (CNCCFP), 18,3 M€ dans la loi | idem ; 18,3 × 1,23 = 22,509 |
 | `capFreeze` | Code électoral, art. L. 52-11 | — | codes.droit.org, mise à jour du 2026-07-01 |

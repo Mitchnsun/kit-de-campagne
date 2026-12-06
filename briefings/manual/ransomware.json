@@ -1,0 +1,118 @@
+{
+  "id": "ransomware",
+  "retrievedOn": "2026-12-05",
+  "sources": [
+    {
+      "producer": "ANSSI",
+      "publication": "Panorama de la cybermenace 2025",
+      "publishedOn": "2026-03-11"
+    }
+  ],
+  "headline": {
+    "series": "compromises",
+    "period": "2025",
+    "value": 128,
+    "trend": "down"
+  },
+  "series": [
+    {
+      "id": "compromises",
+      "frequency": "annual",
+      "unit": "count",
+      "points": [
+        [
+          "2024",
+          141
+        ],
+        [
+          "2025",
+          128
+        ]
+      ]
+    }
+  ],
+  "breakdowns": [
+    {
+      "id": "victims2025",
+      "unit": "percent",
+      "period": "2025",
+      "values": [
+        [
+          "smes",
+          48
+        ],
+        [
+          "localAuthorities",
+          11
+        ],
+        [
+          "healthFacilities",
+          8
+        ],
+        [
+          "strategicCompanies",
+          11
+        ],
+        [
+          "associations",
+          6
+        ],
+        [
+          "higherEducation",
+          6
+        ],
+        [
+          "publicBodies",
+          2
+        ],
+        [
+          "other",
+          8
+        ]
+      ]
+    },
+    {
+      "id": "victims2024",
+      "unit": "percent",
+      "period": "2024",
+      "values": [
+        [
+          "smes",
+          37
+        ],
+        [
+          "localAuthorities",
+          17
+        ],
+        [
+          "healthFacilities",
+          4
+        ],
+        [
+          "strategicCompanies",
+          12
+        ],
+        [
+          "associations",
+          3
+        ],
+        [
+          "higherEducation",
+          12
+        ],
+        [
+          "publicBodies",
+          5
+        ],
+        [
+          "other",
+          6
+        ],
+        [
+          "ministries",
+          4
+        ]
+      ]
+    }
+  ]
+}
