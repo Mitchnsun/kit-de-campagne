@@ -52,6 +52,8 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 
 Le conseiller du premier plan est vu de dos, sans visage ni cheveux visibles : ce n'est pas le candidat. Le grain hachuré couvre l'image, comme sur [`hexagonWord`](hexagonWord.md), gardé. La foule est faite de Mahoraises et de Mahorais, comme la scène le demande ; le vieil homme s'appuie sur une canne ; le gendarme, en gilet, impassible derrière la foule ; les drapeaux français et européen sur une mairie au toit encore arraché.
 
+Audit du 05/12/2026 sur la peau du candidat : le conseiller du premier plan, vu de dos, n'est pas le candidat ; le PO garde l'image telle quelle (06/12/2026).
+
 ## Essais écartés
 
 Le premier essai (04/12/2026) : le maillot du jeune homme qui crie portait le logo à trois bandes d'une marque de sport et ses bandes sur l'épaule. Claude l'avait retouché par script à la demande du PO (logo couvert, bandes recolorées en bleu), puis le PO a préféré un second essai, sans logo. Le conseiller y montrait aussi des cheveux longs et roux.
