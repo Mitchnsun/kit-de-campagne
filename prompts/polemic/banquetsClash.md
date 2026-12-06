@@ -1,6 +1,6 @@
 # `banquetsClash` · Banquets sous tension
 
-**En attente de la validation du PO** (premier essai, 06/12/2026). Elle sert telle quelle en clair et en sombre.
+**Validée par le PO le 06/12/2026**, au premier essai. Elle sert telle quelle en clair et en sombre.
 
 ![Banquets sous tension](../../illustrations/polemic/banquetsClash.webp)
 
@@ -54,7 +54,7 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 
 - Le cameraman tient sa caméra à hauteur d'œil, à deux mains, et non sur l'épaule : gardé.
 - Le cameraman porte un bonnet noir, comme le prompt le demandait ; on ne voit donc pas s'il a le crâne rasé : gardé.
-- Le clocher d'une église, une petite croix au sommet, apparaît au loin dans la ville : un élément du paysage, pas un symbole mis en avant. Gardé.
+- Le clocher d'une église, une petite croix au sommet, apparaît au loin dans la ville : un élément du paysage, pas un symbole mis en avant. Gardé, validé par le PO (06/12/2026).
 - Les gendarmes sont de dos ou de profil, et l'un d'eux est une femme : gardé.
 
 ## Essais écartés
@@ -67,7 +67,7 @@ Aucune.
 
 ## Relecture
 
-Faite par Claude le 06/12/2026, à valider par le PO.
+Faite par Claude le 06/12/2026 et validée par le PO le même jour.
 
 - [x] Aucun texte lisible : les banderoles et les pancartes sont vierges, le micro et la caméra sans marque, l'équipement des gendarmes sans inscription.
 - [x] Aucun sosie d'une personne réelle relevé ; aucun drapeau, aucun logo ni aucune couleur de parti.
