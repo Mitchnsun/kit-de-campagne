@@ -1,8 +1,6 @@
 # `overcrowdedPrison` · Une maison d'arrêt à bout de souffle
 
-**À régénérer** (PO, 05/12/2026) : l'image montre la main du candidat, peau claire, qui tient le badge de visiteur (audit du 05/12/2026) ; aucune main au premier plan. Le prompt ci-dessous est corrigé ; l'image publiée reste en place jusqu'à la validation de la nouvelle.
-
-**Validée par le PO le 20/11/2026**, au premier essai, avec `primeTime.webp` comme référence. Elle sert telle quelle en clair et en sombre.
+**Régénérée et validée par le PO le 05/12/2026**, sans main du candidat (voir « Essais écartés »). Elle sert telle quelle en clair et en sombre.
 
 ![Une maison d'arrêt à bout de souffle](../../illustrations/field/overcrowdedPrison.webp)
 
@@ -11,11 +9,11 @@
 | Carte | `overcrowdedPrison`, catégorie `field` (Rencontre), poids 0,2, à partir de l'officialisation, une carte du programme : tirée si le programme tient une mesure pénale (`prisonPlaces`, `minimumSentences`, `shortSentences`, `endAutomaticRemission`) (Mitchnsun/moi-president, PO, 17/11/2026) |
 | Style | Reportage dessiné, trait de `primeTime` |
 | Ton | Tendu et retenu, lumière grise d'une petite fenêtre |
-| Date | 2026-11-20 (prompt écrit le 2026-11-18) |
-| Outil | GPT 6.2 Astra |
-| Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px, WebP de qualité 75, 175 Ko, sans recadrage |
+| Date | 2026-12-05 |
+| Outil | ChatGPT Images, modèle GPT 6.2 Astra, effort Light |
+| Format rendu | 1672 × 941 (16:9), sans recadrage, export en 1290 × 726 px, WebP de qualité 75, 210 Ko, fait depuis la copie WebP de la conversation |
 | Fichier d'origine | Image chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
-| Première édition | `kit-france-2611-0004` |
+| Première édition | La prochaine édition des illustrations, après `kit-france-2612-0007` |
 
 ## Texte de la carte
 
@@ -54,11 +52,11 @@ Draw every outline with continuous pencil lines (no dashed contours on clothes o
 
 ## Décisions prises sur cette image
 
-- **La main du candidat reste dans l'image** (PO, 20/11/2026) : elle tient le badge de visiteur en bas à droite, au lieu du badge seul dans l'embrasure. C'est la seule partie du candidat visible dans le kit ; elle ne dit rien de son genre.
+Le badge vierge pend par son cordon à la poignée de la porte, sans main (PO, 05/12/2026). La surveillante s'arrête au bord du bas de l'image. Le muret des toilettes cache une partie du matelas ; le dormeur reste lisible. Les détenus sont dessinés avec dignité, sans menace.
 
 ## Essais écartés
 
-Aucun.
+L'image du premier essai (validée alors), écartée le 05/12/2026 : elle montrait une main du candidat, ce qui lui donnait une couleur de peau (audit du 05/12/2026).
 
 ## Retouches
 
@@ -66,14 +64,13 @@ Aucune.
 
 ## Relecture
 
-Faite et validée par le PO le 20/11/2026.
+Faite le 05/12/2026.
 
-- [x] Aucun texte lisible : les uniformes, la porte, le badge, le livre et la télévision ; aucun numéro sur la porte.
+- [x] Aucun texte lisible : uniformes, porte (aucun numéro), badge, livre et télévision compris.
+- [x] Aucun corps coupé dans le vide : la surveillante s'arrête au bord du bas de l'image.
 - [x] Aucun sosie d'une personne réelle.
-- [x] Le candidat du joueur est hors champ, sauf sa main qui tient le badge en bas à droite : une exception acceptée par le PO (20/11/2026), la première du kit.
-- [x] Mains, visages et foules sans défaut visible à 343 px de large.
-- [x] Aucune couleur ni aucun logo de parti. Aucun écusson lisible. Des personnes variées par l'âge, le corps, l'origine et la coiffure ; les détenus dessinés avec dignité.
+- [x] Le candidat du joueur est hors champ : seul son badge accroché à la poignée, sans main.
+- [x] Mains et visages sans défaut visible à 343 px de large : la surveillante, une main dans la poche ; le vieil homme, les mains sur son livre ; l'homme du lit du haut, les mains sur les genoux.
+- [x] Aucune couleur ni aucun logo de parti, aucun emblème de l'administration pénitentiaire.
 - [x] En 3:2 : sans objet, l'image est en 16:9.
-- [x] Lisible sur la page de l'événement, en clair et en sombre.
-
-Ce que la relecture a accepté : le détenu âgé porte une barbe grise et non une moustache, et son origine ne se lit pas ; le second surveillant manque dans le couloir ; la cellule est peinte plutôt qu'en pierre. Le trait, plus libre, est plus proche de primeTime que celui des deux cartes précédentes.
+- [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app.
