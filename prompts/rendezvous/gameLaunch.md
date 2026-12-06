@@ -1,6 +1,6 @@
 # `gameLaunch` · La sortie du jeu vidéo de la décennie
 
-**À régénérer** (PO, 05/12/2026) : l'image montre la main du candidat, peau claire, et sa manche, qui tiennent les rouleaux de tracts (audit du 05/12/2026) ; aucune main au premier plan. La scène passe de novembre à mars 2027, pendant la campagne. Le prompt ci-dessous est corrigé ; l'image publiée reste en place jusqu'à la validation de la nouvelle.
+**Régénérée et validée par le PO le 05/12/2026**, sans main du candidat (voir « Essais écartés »). Elle sert telle quelle en clair et en sombre.
 
 **Retenue par le PO le 21/11/2026**, au premier essai, sans retouche. Elle sert telle quelle en clair et en sombre.
 
@@ -11,11 +11,11 @@
 | Carte | `gameLaunch`, catégorie `rendezvous` (Rendez-vous), poids 1 à son pic, datée du 19/11 au 12/12/2026 et décroissante (`fade` : 1, 0,5, 0,25, 0,1 de la semaine du 15/11 à celle du 6/12) : seules les campagnes longues (#218) l'atteignent (Mitchnsun/moi-president, PO, 20/11/2026) |
 | Style | Reportage dessiné |
 | Ton | Chaleureux et légèrement ironique, minuit : le bleu froid de la rue, la lueur dorée de la vitrine sur les visages |
-| Date | 2026-11-21 |
-| Outil | ChatGPT Images |
-| Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px, WebP de qualité 75, 276 Ko, sans recadrage, fait depuis la copie WebP reçue |
+| Date | 2026-12-05 |
+| Outil | ChatGPT Images, modèle GPT 6.2 Astra, effort Light |
+| Format rendu | 1672 × 941 (16:9), sans recadrage, export en 1290 × 726 px, WebP de qualité 75, 221 Ko, fait depuis la copie WebP de la conversation |
 | Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
-| Première édition | `kit-france-2611-0004` |
+| Première édition | La prochaine édition des illustrations, après `kit-france-2612-0007` |
 
 ## Texte de la carte
 
@@ -56,11 +56,11 @@ Draw every outline with continuous pencil lines (no dashed contours on clothes o
 
 ## Décisions prises sur cette image
 
-Retenue par le PO (21/11/2026).
+Les tracts roulés, liés d'une ficelle, sont posés sur le rebord de la vitrine, sans main (PO, 05/12/2026). La seule affiche de la vitrine montre un palmier et un coucher de soleil, sans titre. Un léger grain marbré sur les doudounes et les manteaux, discret à la taille de la carte.
 
 ## Essais écartés
 
-Aucun.
+L'image du premier essai (validée alors), écartée le 05/12/2026 : elle montrait une main du candidat, ce qui lui donnait une couleur de peau (audit du 05/12/2026).
 
 ## Retouches
 
@@ -68,15 +68,13 @@ Aucune.
 
 ## Relecture
 
-Faite le 21/11/2026 sur l'image reçue, zoomée sur le texte possible et les mains ; retenue par le PO le même jour.
+Faite le 05/12/2026.
 
-- [x] Aucun texte lisible : boîte, vitrine, affiches, téléphone et tracts sans inscription.
-- [x] Rien du vrai jeu : boîte unie, affiches de palmiers au couchant en ocre et violet, ni néon rose et turquoise, ni personnage, ni logo.
-- [x] Le candidat du joueur est hors champ : sa main tient les tracts au premier plan, dans une manche sombre, sans bijou ni indice de genre.
-- [x] Écarts au prompt : la main du candidat est visible (le prompt ne demandait que les tracts) ; la vitrine tient de la boutique de jeux de société (figurines de joueurs, dé) ; le jeune homme porte des dreadlocks courtes plutôt que des twists ; un couple âgé au balcon et le clocher d'une église du Vieux-Nice au fond.
-- [x] Rendu : un grain craquelé couvre l'image, surtout sur les vestes et les façades, la dérive que le gabarit signale ; le PO l'a gardée telle quelle.
-- [x] Aucun sosie d'une personne réelle repéré.
-- [x] Mains sans défaut visible.
-- [x] Aucune couleur, aucun logo ni aucun drapeau de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure ; toutes adultes.
-- [x] En 16:9 : pas de recadrage.
-- [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app, une fois la carte publiée.
+- [x] Aucun texte lisible : boîte du jeu, vitrine, affiches, téléphones et tracts compris ; aucun titre, logo ni personnage d'un vrai jeu.
+- [x] Aucun corps coupé dans le vide.
+- [x] Aucun sosie d'une personne réelle.
+- [x] Le candidat du joueur est hors champ : seuls ses tracts posés sur le rebord de la vitrine, sans main.
+- [x] Mains et visages sans défaut visible à 343 px de large : le jeune homme, une main sur la boîte, l'autre dans la poche ; la gérante sur la porte ; l'infirmier sur son téléphone.
+- [x] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure, toutes adultes.
+- [x] En 3:2 : sans objet, l'image est en 16:9.
+- [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app.
