@@ -1,8 +1,6 @@
 # `wrongFigure` · Un chiffre faux en meeting
 
-**À régénérer** (PO, 05/12/2026) : l'image montre la main du candidat, peau claire, qui tient la fiche du discours (audit du 05/12/2026) ; aucune main au premier plan. Le prompt ci-dessous est corrigé ; l'image publiée reste en place jusqu'à la validation de la nouvelle.
-
-**Validée par le PO le 05/11/2026**, au premier essai, avec `primeTime.webp` comme référence. Elle sert telle quelle en clair et en sombre.
+**Régénérée et validée par le PO le 06/12/2026**, sans main du candidat (voir « Essais écartés »). **Le fichier reste à déposer** : l'image a été montrée dans la conversation avec Claude sans y être enregistrée ; l'ancienne image reste en place jusque-là.
 
 ![Un chiffre faux en meeting](../../illustrations/polemic/wrongFigure.webp)
 
@@ -21,7 +19,7 @@
 
 > **Un chiffre faux en meeting**
 >
-> En meeting, vous lancez un chiffre choc sur les comptes du pays. Des vérificateurs de faits publient le chiffre exact avant la fin de la soirée : le vôtre était faux. La salle a applaudi, la presse non.
+> En meeting, vous lancez un chiffre choc sur les comptes du pays. Des vérificateurs de faits publient la courbe exacte avant la fin de la soirée : elle dit le contraire. La salle a applaudi, la presse non.
 
 ## Le moment choisi
 
@@ -54,11 +52,11 @@ Draw every outline with continuous pencil lines (no dashed contours on clothes o
 
 ## Décisions prises sur cette image
 
-Aucune.
+La fiche est posée sur une caisse de matériel, sans main (PO, 05/12/2026). L'image a été faite avec l'ancien texte de la carte (un déficit qui aurait baissé) : le téléphone montre une courbe rouge qui descend. Le PO l'a gardée et a adapté le texte de la carte à l'image : les vérificateurs publient « la courbe exacte », qui « dit le contraire », sans nommer le chiffre (06/12/2026).
 
 ## Essais écartés
 
-Aucun.
+L'image du 04/11/2026, écartée le 05/12/2026 : elle montrait la main du candidat, ce qui lui donnait une couleur de peau (audit du 05/12/2026).
 
 ## Retouches
 
