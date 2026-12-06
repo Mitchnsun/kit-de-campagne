@@ -1,8 +1,6 @@
 # `heckler` · Un électeur vous interpelle
 
-**À régénérer** (PO, 05/12/2026) : l'image montre une main, peau claire, qui tient les tracts au premier plan (audit du 05/12/2026) : celle d'un militant selon la fiche, mais elle se lit comme la main du candidat ; aucune main au premier plan. Le prompt ci-dessous est corrigé ; l'image publiée reste en place jusqu'à la validation de la nouvelle.
-
-**Validée par le PO le 05/11/2026**, au premier essai, avec `primeTime.webp` comme référence. Elle sert telle quelle en clair et en sombre.
+**Régénérée et validée par le PO le 05/12/2026**, sans main du candidat (voir « Essais écartés »). Elle sert telle quelle en clair et en sombre.
 
 ![Un électeur vous interpelle](../../illustrations/field/heckler.webp)
 
@@ -11,11 +9,11 @@
 | Carte | `heckler`, catégorie `field` (Rencontre), carte ajoutée par la PR #297 de l'app |
 | Style | Reportage dessiné, trait de `primeTime` |
 | Ton | Tendu |
-| Date | 2026-11-05 |
-| Outil | ChatGPT Images |
-| Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px, WebP de qualité 75, 153 Ko, sans recadrage |
+| Date | 2026-12-05 |
+| Outil | ChatGPT Images, modèle GPT 6.2 Astra, effort Light |
+| Format rendu | 1672 × 941 (16:9), sans recadrage, export en 1290 × 726 px, WebP de qualité 75, 173 Ko, fait depuis la copie WebP de la conversation |
 | Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
-| Première édition | La prochaine Release qui suit le merge de la PR #297 de l'app |
+| Première édition | La prochaine édition des illustrations, après `kit-france-2612-0007` |
 
 ## Texte de la carte
 
@@ -54,11 +52,11 @@ Draw every outline with continuous pencil lines (no dashed contours on clothes o
 
 ## Décisions prises sur cette image
 
-Aucune.
+Les tracts sont posés sur le coin d'un étal, tenus par une pomme, sans aucune main (PO, 05/12/2026). Le docker pointe le doigt vers le spectateur, la main vue de face en raccourci. Le militant regarde le docker d'un air soucieux plutôt qu'il ne grimace : gardé.
 
 ## Essais écartés
 
-Aucun.
+L'image du premier essai (validée alors), écartée le 05/12/2026 : elle montrait une main du candidat, ce qui lui donnait une couleur de peau (audit du 05/12/2026).
 
 ## Retouches
 
@@ -66,14 +64,13 @@ Aucune.
 
 ## Relecture
 
-Faite et validée par le PO le 05/11/2026.
+Faite le 05/12/2026.
 
-- [x] Aucun texte lisible : les tracts, les téléphones, les bâches et les étals n'ont rien d'écrit, aucune étiquette de prix lisible.
+- [x] Aucun texte lisible : tracts, téléphones, bâches, étals et étiquettes compris.
+- [x] Aucun corps coupé dans le vide.
 - [x] Aucun sosie d'une personne réelle.
-- [x] Le candidat du joueur est hors champ.
-- [x] Mains, visages et foules sans défaut visible à 343 px de large.
+- [x] Le candidat du joueur est hors champ : seuls les tracts posés sur l'étal, sans main.
+- [x] Mains et visages sans défaut visible à 343 px de large : l'index tendu du docker, ses doigts sur le cabas ; les téléphones des passants ; la poissonnière, bras croisés.
 - [x] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
-- [x] En 3:2 : sans objet, l'image est en 16:9.
-- [x] Lisible sur la page de l'événement, en clair et en sombre.
-
-Ce que la relecture a accepté : une main au premier plan tient les tracts, sans indice de genre ; la poissonnière en tablier ocre plutôt qu'en tablier de caoutchouc.
+- [x] En 3:2 : sans objet, l'image est en 16:9.
+- [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app.
