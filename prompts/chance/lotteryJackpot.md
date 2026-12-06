@@ -1,8 +1,6 @@
 # `lotteryJackpot` · Le gros lot de la rue d'à côté
 
-**À régénérer** (PO, 05/12/2026) : deux bouts de doigts du candidat, peau claire, dépassaient sous la pile de tracts (audit du 05/12/2026) ; une retouche a été montrée, le PO a préféré une régénération, les tracts gardés au premier plan mais posés sur un carton. Le prompt ci-dessous est corrigé ; l'image publiée reste en place jusqu'à la validation de la nouvelle.
-
-**Validée par le PO le 05/11/2026**, au premier essai, avec `primeTime.webp` comme référence. Elle sert telle quelle en clair et en sombre.
+**Régénérée et validée par le PO le 05/12/2026**, sans main du candidat (voir « Essais écartés »). Elle sert telle quelle en clair et en sombre.
 
 ![Le gros lot de la rue d'à côté](../../illustrations/chance/lotteryJackpot.webp)
 
@@ -11,11 +9,11 @@
 | Carte | `lotteryJackpot`, catégorie `chance` (Coup de chance), carte ajoutée par la PR #297 de l'app |
 | Style | Reportage dessiné, trait de `primeTime` |
 | Ton | Ironique, animé |
-| Date | 2026-11-05 |
-| Outil | ChatGPT Images |
-| Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px, WebP de qualité 75, 287 Ko, sans recadrage |
+| Date | 2026-12-05 |
+| Outil | ChatGPT Images, modèle GPT 6.2 Astra, effort Light |
+| Format rendu | 1672 × 941 (16:9), sans recadrage, export en 1290 × 726 px, WebP de qualité 75, 225 Ko, fait depuis la copie WebP de la conversation |
 | Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
-| Première édition | La prochaine Release qui suit le merge de la PR #297 de l'app |
+| Première édition | La prochaine édition des illustrations, après `kit-france-2612-0007` |
 
 ## Texte de la carte
 
@@ -54,11 +52,11 @@ Draw every outline with continuous pencil lines (no dashed contours on clothes o
 
 ## Décisions prises sur cette image
 
-Aucune.
+Les tracts sont posés en pile sur un carton, sans main (PO, 06/12/2026). La militante tient la bandoulière de son sac à deux mains, sans le geste du pouce, que le générateur rend mal. Le livreur regarde la caméra de télé plutôt que la foule : gardé.
 
 ## Essais écartés
 
-Aucun.
+L'image du premier essai (validée alors), écartée le 05/12/2026 : elle montrait une main du candidat, ce qui lui donnait une couleur de peau (audit du 05/12/2026).
 
 ## Retouches
 
@@ -66,14 +64,13 @@ Aucune.
 
 ## Relecture
 
-Faite et validée par le PO le 05/11/2026.
+Faite le 05/12/2026.
 
-- [x] Aucun texte lisible : la carotte du tabac est un losange rouge vierge, les tracts, le store, la camionnette et le carnet de la journaliste n'ont rien d'écrit, aucun logo de la loterie.
+- [x] Aucun texte lisible : tracts, devanture, carotte, camionnette et carnet compris ; aucun logo de la loterie.
+- [x] Aucun corps coupé dans le vide.
 - [x] Aucun sosie d'une personne réelle.
-- [x] Le candidat du joueur est hors champ.
-- [x] Mains, visages et foules sans défaut visible à 343 px de large.
+- [x] Le candidat du joueur est hors champ : seuls les tracts posés sur le carton, sans main.
+- [x] Mains et visages sans défaut visible à 343 px de large : les mains de la militante sur la bandoulière, la journaliste et son carnet, le patron bras croisés.
 - [x] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
-- [x] En 3:2 : sans objet, l'image est en 16:9.
-- [x] Lisible sur la page de l'événement, en clair et en sombre.
-
-Ce que la relecture a accepté : le second militant regarde en l'air, ses tracts à la main, plutôt que de les tendre à des passants absents ; le store du bar-tabac porte un motif bleu et or sans lettres.
+- [x] En 3:2 : sans objet, l'image est en 16:9.
+- [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app.
