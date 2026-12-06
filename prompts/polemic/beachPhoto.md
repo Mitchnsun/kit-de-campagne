@@ -1,8 +1,6 @@
 # `beachPhoto` · Une photo à la plage
 
-**À régénérer** (PO, 05/12/2026) : la photo de la plage, sur l'écran du téléphone, montre les pieds nus du candidat, peau claire (audit du 05/12/2026) : c'est la photo elle-même qui lui donne une couleur de peau ; la photo ne montre plus que ses affaires, sans personne. Le prompt ci-dessous est corrigé ; l'image publiée reste en place jusqu'à la validation de la nouvelle.
-
-**Validée par le PO le 05/11/2026**, au premier essai, avec `primeTime.webp` comme référence. Elle sert telle quelle en clair et en sombre.
+**Régénérée et validée par le PO le 05/12/2026**, sans main du candidat (voir « Essais écartés »). Elle sert telle quelle en clair et en sombre.
 
 ![Une photo à la plage](../../illustrations/polemic/beachPhoto.webp)
 
@@ -11,11 +9,11 @@
 | Carte | `beachPhoto`, catégorie `polemic` (Polémique), carte ajoutée par la PR #297 de l'app |
 | Style | Reportage dessiné, trait de `primeTime` |
 | Ton | Ironique, mordant |
-| Date | 2026-11-05 |
-| Outil | ChatGPT Images |
-| Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px, WebP de qualité 75, 247 Ko, sans recadrage |
+| Date | 2026-12-05 |
+| Outil | ChatGPT Images, modèle GPT 6.2 Astra, effort Light |
+| Format rendu | 1672 × 941 (16:9), sans recadrage, export en 1290 × 726 px, WebP de qualité 75, 219 Ko, fait depuis la copie WebP de la conversation |
 | Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
-| Première édition | La prochaine Release qui suit le merge de la PR #297 de l'app |
+| Première édition | La prochaine édition des illustrations, après `kit-france-2612-0007` |
 
 ## Texte de la carte
 
@@ -54,11 +52,11 @@ Draw every outline with continuous pencil lines (no dashed contours on clothes o
 
 ## Décisions prises sur cette image
 
-Aucune.
+La photo de plage, sur le téléphone, ne montre plus personne : le parasol, la serviette, le sac, le livre et les sandales sur le sable, sans pieds ni peau (PO, 05/12/2026). Les compagnons regardent la conductrice ou au loin plutôt que le spectateur : gardé.
 
 ## Essais écartés
 
-Aucun.
+L'image du premier essai (validée alors), écartée le 05/12/2026 : elle montrait une main du candidat, ce qui lui donnait une couleur de peau (audit du 05/12/2026).
 
 ## Retouches
 
@@ -66,14 +64,13 @@ Aucune.
 
 ## Relecture
 
-Faite et validée par le PO le 05/11/2026.
+Faite le 05/12/2026.
 
-- [x] Aucun texte lisible : le site people n'a qu'un rond et une barre grise, un menu en trois traits ; rien n'est lisible sur les plans, les gilets, les casques, la baraque ni les grilles du chantier.
+- [x] Aucun texte lisible : téléphone, site, plans, gilets, casques, cabane et palissade compris ; aucun logo de société ni de site.
+- [x] Aucun corps coupé dans le vide.
 - [x] Aucun sosie d'une personne réelle.
-- [x] Le candidat du joueur est hors champ.
-- [x] Mains, visages et foules sans défaut visible à 343 px de large.
+- [x] Le candidat du joueur est hors champ, et absent de la photo de plage : ni pieds, ni mains, ni peau.
+- [x] Mains et visages sans défaut visible à 343 px de large : la main de la conductrice sur le téléphone, en raccourci, et sur ses plans ; le maçon et sa gamelle ; la grutière et son sandwich.
 - [x] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
-- [x] En 3:2 : sans objet, l'image est en 16:9.
-- [x] Lisible sur la page de l'événement, en clair et en sombre.
-
-Ce que la relecture a accepté : les deux pieds nus de la photo, vus du point de vue de la personne allongée, sans indice de genre ; la main gauche de la conductrice de travaux, qui serre les plans au bord droit du cadre, se lit mal mais reste minuscule à la taille de l'app.
+- [x] En 3:2 : sans objet, l'image est en 16:9.
+- [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app.
