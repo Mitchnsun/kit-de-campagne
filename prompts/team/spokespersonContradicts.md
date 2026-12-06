@@ -1,8 +1,6 @@
 # `spokespersonContradicts` · Votre porte-parole vous contredit en direct
 
-**À régénérer** (PO, 05/12/2026, scène changée le 06/12/2026) : l'image montre une main qui sort du bas du cadre pour tenir la tablette, et des doigts sur un carnet rouge, peau claire (audit du 05/12/2026) : elles se lisent comme les mains du candidat ; aucune main au premier plan, la tablette tenue par le directeur de cabinet entre les sièges avant. Le prompt ci-dessous est corrigé ; l'image publiée reste en place jusqu'à la validation de la nouvelle.
-
-**Validée par le PO le 05/11/2026**, au premier essai, avec `primeTime.webp` comme référence. Elle sert telle quelle en clair et en sombre.
+**Régénérée et validée par le PO le 05/12/2026**, sans main du candidat (voir « Essais écartés »). Elle sert telle quelle en clair et en sombre.
 
 ![Votre porte-parole vous contredit en direct](../../illustrations/team/spokespersonContradicts.webp)
 
@@ -11,11 +9,11 @@
 | Carte | `spokespersonContradicts`, catégorie `team` (Crise d'équipe), carte ajoutée par la PR #297 de l'app |
 | Style | Reportage dessiné, trait de `primeTime` |
 | Ton | Tendu et ironique |
-| Date | 2026-11-05 |
-| Outil | ChatGPT Images |
-| Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px, WebP de qualité 75, 157 Ko, sans recadrage |
+| Date | 2026-12-05 |
+| Outil | ChatGPT Images, modèle GPT 6.2 Astra, effort Light |
+| Format rendu | 1672 × 941 (16:9), sans recadrage, export en 1290 × 726 px, WebP de qualité 75, 212 Ko, fait depuis la copie WebP de la conversation |
 | Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
-| Première édition | La prochaine Release qui suit le merge de la PR #297 de l'app |
+| Première édition | La prochaine édition des illustrations, après `kit-france-2612-0007` |
 
 ## Texte de la carte
 
@@ -54,11 +52,11 @@ Draw every outline with continuous pencil lines (no dashed contours on clothes o
 
 ## Décisions prises sur cette image
 
-Aucune.
+La scène passe de l'arrière d'une voiture au salon d'un hôtel de Limoges, la voiture rendant mal (PO, 06/12/2026) ; aucune main du candidat, le dossier, le thé et le téléphone sur la table basse. Le directeur de cabinet paraît plus las qu'exaspéré, et la conseillère est assise dans un fauteuil plutôt que sur l'accoudoir du canapé : gardé.
 
 ## Essais écartés
 
-Aucun.
+L'image du premier essai (validée alors), écartée le 05/12/2026 : elle montrait une main du candidat, ce qui lui donnait une couleur de peau (audit du 05/12/2026).
 
 ## Retouches
 
@@ -66,14 +64,13 @@ Aucune.
 
 ## Relecture
 
-Faite et validée par le PO le 05/11/2026.
+Faite le 05/12/2026.
 
-- [x] Aucun texte lisible : le bandeau de la tablette est vide, le téléphone n'a qu'une icône d'appel ; les plaques des voitures portent quelques pseudo-lettres floues, illisibles à la taille de l'app ; rien n'est lisible sur le dossier ni sur les vitrines.
+- [x] Aucun texte lisible : télévision, bandeau, téléphones, ordinateur, dossier et journaux compris ; aucun logo de chaîne ni d'hôtel.
+- [x] Aucun corps coupé dans le vide.
 - [x] Aucun sosie d'une personne réelle.
-- [x] Le candidat du joueur est hors champ.
-- [x] Mains, visages et foules sans défaut visible à 343 px de large.
+- [x] Le candidat du joueur est hors champ : seuls le dossier, la tasse et le téléphone sur la table basse, et le trench sur le fauteuil vide, sans main.
+- [x] Mains et visages sans défaut visible à 343 px de large : le directeur de cabinet, une main sur son téléphone et l'autre dans la poche ; la conseillère sur son clavier.
 - [x] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
-- [x] En 3:2 : sans objet, l'image est en 16:9.
-- [x] Lisible sur la page de l'événement, en clair et en sombre.
-
-Ce que la relecture a accepté : c'est le candidat qui tient la tablette et le dossier : ses mains apparaissent au bas de l'image, sans manche ni indice de genre, comme dans `parisMarathon` et `wrongFigure` ; le directeur de cabinet se retourne sans rien tenir ; deux chroniqueurs entourent le porte-parole sur le plateau.
+- [x] En 3:2 : sans objet, l'image est en 16:9.
+- [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app.
