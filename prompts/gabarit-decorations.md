@@ -23,7 +23,7 @@ Le générateur est celui des cartes : ChatGPT Images, avec le modèle en usage 
   | Moments de campagne | médaille ovale, bordée de feuilles de chêne | ocre, deux fines rayures or |
   | Incroyable | étoile à huit pointes rayonnantes, émail ocre, médaillon central | ardoise, deux fines rayures or |
 
-- **Le métal dit le rang** : bronze pour 5 %, argent pour 10 %, or pour tout le reste.
+- **Le métal dit le rang** : bronze pour 5 %, argent pour 10 %, or pour tout le reste. Le mot « bronze » dans la forme ne suffit pas : le premier essai de [`score5`](decorations/score5.md) est sorti tout en or (07/12/2026). Une médaille en bronze ou en argent porte donc une phrase de plus, qui nomme chaque pièce de métal, sa couleur et ses ombres, et interdit l'or.
 - **Un large ruban bordé d'or** pour les deux sommets : l'Élysée (la marche `elected`) et le Raz-de-marée (`landslide`).
 - **La scène gravée dans le médaillon dit la décoration** : un bas-relief du métal de la médaille, en quelques grandes formes.
 - Le palier de « Deux fois à l'Élysée » (×2, ×5, ×10) n'est jamais dans l'image : l'app l'écrit sur son propre ruban.
