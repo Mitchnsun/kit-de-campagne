@@ -1,0 +1,73 @@
+{
+  "id": "antireligiousActs",
+  "retrievedOn": "2026-12-05",
+  "sources": [
+    {
+      "producer": "Ministère de l’Intérieur",
+      "publication": "Actes antireligieux : tendances 2025",
+      "publishedOn": "2026-02-12"
+    }
+  ],
+  "headline": {
+    "series": "antisemitic",
+    "period": "2025",
+    "value": 1320,
+    "trend": null
+  },
+  "series": [
+    {
+      "id": "antisemitic",
+      "frequency": "annual",
+      "unit": "count",
+      "points": [
+        [
+          "2025",
+          1320
+        ]
+      ]
+    },
+    {
+      "id": "antiMuslim",
+      "frequency": "annual",
+      "unit": "count",
+      "points": [
+        [
+          "2025",
+          326
+        ]
+      ]
+    },
+    {
+      "id": "antiChristian",
+      "frequency": "annual",
+      "unit": "count",
+      "points": [
+        [
+          "2025",
+          843
+        ]
+      ]
+    }
+  ],
+  "breakdowns": [
+    {
+      "id": "byTarget",
+      "unit": "count",
+      "period": "2025",
+      "values": [
+        [
+          "antisemitic",
+          1320
+        ],
+        [
+          "antiMuslim",
+          326
+        ],
+        [
+          "antiChristian",
+          843
+        ]
+      ]
+    }
+  ]
+}

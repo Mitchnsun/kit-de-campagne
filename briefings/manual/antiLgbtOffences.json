@@ -1,0 +1,47 @@
+{
+  "id": "antiLgbtOffences",
+  "retrievedOn": "2026-12-05",
+  "sources": [
+    {
+      "producer": "SSMSI",
+      "publication": "Info rapide n° 65",
+      "publishedOn": "2026-05-13"
+    }
+  ],
+  "headline": {
+    "series": "crimesOffences",
+    "period": "2025",
+    "value": 3200,
+    "trend": null
+  },
+  "series": [
+    {
+      "id": "crimesOffences",
+      "frequency": "annual",
+      "unit": "count",
+      "points": [
+        [
+          "2025",
+          3200
+        ]
+      ]
+    }
+  ],
+  "breakdowns": [
+    {
+      "id": "byKind",
+      "unit": "count",
+      "period": "2025",
+      "values": [
+        [
+          "crimesOffences",
+          3200
+        ],
+        [
+          "pettyOffences",
+          1800
+        ]
+      ]
+    }
+  ]
+}

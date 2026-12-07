@@ -1,0 +1,101 @@
+{
+  "id": "foreignDiplomaDoctors",
+  "retrievedOn": "2026-12-05",
+  "sources": [
+    {
+      "producer": "Conseil national de l'Ordre des médecins",
+      "publication": "Atlas de la démographie médicale en France, situation au 1er janvier 2026, tome 1",
+      "publishedOn": "2026-03-31"
+    }
+  ],
+  "headline": {
+    "series": "foreignShare",
+    "period": "2026",
+    "value": 15.2,
+    "trend": "up"
+  },
+  "series": [
+    {
+      "id": "foreignShare",
+      "frequency": "annual",
+      "unit": "percent",
+      "points": [
+        [
+          "2010",
+          7.2
+        ],
+        [
+          "2025",
+          14.6
+        ],
+        [
+          "2026",
+          15.2
+        ]
+      ]
+    },
+    {
+      "id": "euShare",
+      "frequency": "annual",
+      "unit": "percent",
+      "points": [
+        [
+          "2010",
+          3.1
+        ],
+        [
+          "2025",
+          6.0
+        ],
+        [
+          "2026",
+          6.0
+        ]
+      ]
+    },
+    {
+      "id": "nonEuShare",
+      "frequency": "annual",
+      "unit": "percent",
+      "points": [
+        [
+          "2010",
+          4.1
+        ],
+        [
+          "2025",
+          8.6
+        ],
+        [
+          "2026",
+          9.2
+        ]
+      ]
+    }
+  ],
+  "breakdowns": [
+    {
+      "id": "bySpecialty",
+      "unit": "percent",
+      "period": "2026",
+      "values": [
+        [
+          "surgical",
+          23.9
+        ],
+        [
+          "medical",
+          19.6
+        ],
+        [
+          "general",
+          7.5
+        ],
+        [
+          "all",
+          15.2
+        ]
+      ]
+    }
+  ]
+}

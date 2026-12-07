@@ -169,6 +169,14 @@
       "milestone": "fundingPeriod"
     },
     {
+      "id": "donationCap",
+      "article": "Code électoral, art. L. 52-8",
+      "quote": "Les dons consentis par une personne physique dûment identifiée pour le financement de la campagne d'un ou plusieurs candidats lors des mêmes élections ne peuvent excéder 4 600 euros.",
+      "source": 1,
+      "value": 4600,
+      "unit": "euro"
+    },
+    {
       "id": "firstRoundCap",
       "article": "Loi n° 62-1292, art. 3, II",
       "quote": "Le plafond des dépenses électorales prévu par l'article L. 52-11 du code électoral est fixé à 13,7 millions d'euros pour un candidat à l'élection du Président de la République.",
