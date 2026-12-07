@@ -1,6 +1,6 @@
 # `grandparentsCall` · Convaincre papi et mamie
 
-**À générer** : prompt prêt, image pas encore faite.
+**Générée le 07/12/2026**, au premier essai ; relue par Claude, validation du PO à venir. Elle sert telle quelle en clair et en sombre.
 
 ![Convaincre papi et mamie](../../illustrations/polemic/grandparentsCall.webp)
 
@@ -9,10 +9,10 @@
 | Carte | `grandparentsCall`, catégorie `polemic` (Polémique), poids 0,25, non datée ; carte ajoutée avec le vote des grands-parents (branche `claude/serene-lamport-qov3ls` du dépôt de l'app, sur `release/0.3.x`) |
 | Style | Reportage dessiné, trait et texture de `primeTime` |
 | Ton | Observateur, une pointe d'ironie, matin d'hiver |
-| Date | |
+| Date | 2026-12-07 |
 | Outil | ChatGPT Images, modèle GPT 6.2 Astra, effort Light |
-| Format rendu | |
-| Fichier d'origine | |
+| Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px depuis l'image partagée dans la conversation avec Claude, WebP de qualité 75, 243 Ko, sans recadrage |
+| Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
 | Première édition | |
 
 ## Texte de la carte
@@ -52,7 +52,10 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 
 ## Décisions prises sur cette image
 
-Aucune pour l'instant.
+- La journaliste paraît plutôt la quarantaine que la trentaine demandée, et quelques tresses retombent de son chignon : gardé, sous réserve du PO.
+- La canne de la grand-mère est posée contre l'étal plutôt qu'accrochée à son bras : gardé.
+- L'objet du candidat au premier plan est un papier roulé au coin bas gauche ; aucune main ni aucun bras du candidat n'est visible.
+- L'étal du fond vend des bonshommes en pain d'épices, en plus du fromage et des volailles : gardé.
 
 ## Essais écartés
 
@@ -64,12 +67,12 @@ Aucune.
 
 ## Relecture
 
-À faire.
+Faite par Claude le 07/12/2026, à valider par le PO.
 
-- [ ] Aucun texte lisible : journaux, pancartes, enseignes, plans, tampons, écrans.
-- [ ] Aucun sosie d'une personne réelle, hors une ressemblance voulue notée plus haut.
-- [ ] Le candidat du joueur est hors champ ; toute image de lui (affiche, tract, double) n'a ni visage ni genre.
-- [ ] Mains, visages et foules sans défaut visible à 343 px de large.
-- [ ] Aucune couleur ni aucun logo de parti. Drapeaux, écharpes et Marianne seulement pour signaler un lieu ou un élu officiel. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
-- [ ] En 3:2 : rien d'important dans les 80 px du haut et du bas.
-- [ ] Lisible sur la page de l'événement, en clair et en sombre.
+- [x] Aucun texte lisible : le micro, la caméra, le téléphone, le papier roulé, les étals et les auvents sont sans inscription.
+- [x] Aucun sosie d'une personne réelle relevé ; la responsable adverse n'est pas montrée.
+- [x] Le candidat du joueur est hors champ ; la journaliste et le cadreur se tournent vers lui.
+- [x] Mains, visages et foules sans défaut visible à 343 px de large (le micro, le couteau, la main ouverte du petit-fils, le téléphone, la caméra).
+- [x] Aucune couleur ni aucun logo de parti, aucun drapeau. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
+- [x] En 3:2 : sans objet, l'image est en 16:9.
+- [ ] Lisible sur la page de l'événement, en clair et en sombre : à voir dans l'app.
