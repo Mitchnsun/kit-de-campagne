@@ -1,6 +1,6 @@
 # `grandparentsCall` · Convaincre papi et mamie
 
-**Générée le 07/12/2026**, au premier essai ; relue par Claude, validation du PO à venir. Elle sert telle quelle en clair et en sombre.
+**Validée par le PO le 07/12/2026**, au premier essai. Elle sert telle quelle en clair et en sombre.
 
 ![Convaincre papi et mamie](../../illustrations/polemic/grandparentsCall.webp)
 
@@ -52,7 +52,7 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 
 ## Décisions prises sur cette image
 
-- La journaliste paraît plutôt la quarantaine que la trentaine demandée, et quelques tresses retombent de son chignon : gardé, sous réserve du PO.
+- La journaliste paraît plutôt la quarantaine que la trentaine demandée, et quelques tresses retombent de son chignon : gardé, validé par le PO (07/12/2026).
 - La canne de la grand-mère est posée contre l'étal plutôt qu'accrochée à son bras : gardé.
 - L'objet du candidat au premier plan est un papier roulé au coin bas gauche ; aucune main ni aucun bras du candidat n'est visible.
 - L'étal du fond vend des bonshommes en pain d'épices, en plus du fromage et des volailles : gardé.
@@ -67,7 +67,7 @@ Aucune.
 
 ## Relecture
 
-Faite par Claude le 07/12/2026, à valider par le PO.
+Faite par Claude le 07/12/2026 et validée par le PO le même jour.
 
 - [x] Aucun texte lisible : le micro, la caméra, le téléphone, le papier roulé, les étals et les auvents sont sans inscription.
 - [x] Aucun sosie d'une personne réelle relevé ; la responsable adverse n'est pas montrée.
