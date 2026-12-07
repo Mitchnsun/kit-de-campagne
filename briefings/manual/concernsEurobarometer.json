@@ -22,7 +22,8 @@
         "questions": [
           {
             "id": "QA3",
-            "text": "A votre avis, quels sont les deux problèmes les plus importants auxquels doit faire face (NOTRE PAYS) actuellement ? (2 RÉPONSES MAXIMUM)"
+            "text": "A votre avis, quels sont les deux problèmes les plus importants auxquels doit faire face (NOTRE PAYS) actuellement ? (2 RÉPONSES MAXIMUM)",
+            "nonResponse": { "dontKnow": 1, "none": 0 }
           }
         ],
         "notice": {
