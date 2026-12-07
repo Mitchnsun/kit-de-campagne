@@ -19,10 +19,11 @@ Une salle de réunion publique à moitié pleine : des rangées de silhouettes a
 
 ## Prompt complet
 
-Dans une nouvelle conversation, avec [`primeTime.webp`](../../illustrations/media/primeTime.webp) comme seule image de référence :
+Dans une nouvelle conversation, avec deux images jointes, dans cet ordre : [`primeTime.webp`](../../illustrations/media/primeTime.webp), la référence de style, puis [`score5.webp`](../../illustrations/decorations/score5.webp), la forme de la médaille (PO, 07/12/2026) :
 
 ```
-Use the attached image as the style reference and copy its drawing only: a realistic reportage drawing made by hand for a newspaper, with quick pencil lines, ink hatching in the shadows, transparent watercolour washes that spill a little over the lines, and the warm paper showing through. Not its scene, not its people, not its setting: here there is one object only.
+Two images are attached. The first one is the style reference: copy its drawing only. The second one is a decoration of the same series, already validated: copy its shape exactly (the five-pointed star with double points, its proportions, the cream enamel with its thin navy border, the laurel wreath of the medallion, the oak-leaf suspension ring, the ribbon's cut and its two thin gold stripes, the framing on the paper and the size of the medal in the square), but not its metal and not the scene engraved in its medallion: both change below.
+Use the first attached image as the style reference and copy its drawing only: a realistic reportage drawing made by hand for a newspaper, with quick pencil lines, ink hatching in the shadows, transparent watercolour washes that spill a little over the lines, and the warm paper showing through. Not its scene, not its people, not its setting: here there is one object only.
 This must look like a drawing made by hand on paper by a press illustrator: never a photograph of an object, a 3D render, glossy computer-generated metal or a digital painting, and never a cartoon, an icon, a logo or a flat vector badge. Continuous pencil and ink lines, never dotted or dashed outlines. The metal is drawn with washes and a few white paper highlights, not with smooth gradients. The fine mottled grain of the reference is welcome, as long as the lines and the washes stay visible.
 One imaginary French civic decoration, seen straight from the front, centred, alone on bare warm paper, square 1:1 (1024 × 1024 px), the medal and its ribbon filling about 85 % of the height, with only a light fade into the paper at the edges: no table, no box, no cushion, no hand, no background scene, no shadow cast on a surface.
 

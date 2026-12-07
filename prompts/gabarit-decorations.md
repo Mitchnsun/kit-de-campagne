@@ -40,7 +40,7 @@ Le générateur est celui des cartes : ChatGPT Images, avec le modèle en usage 
 
 ## Le prompt
 
-Avec [`primeTime.webp`](../illustrations/media/primeTime.webp) comme seule image de référence, dans une nouvelle conversation. Les trois premiers paragraphes sont communs à toutes les fiches ; la fiche remplit la médaille, son ruban et la scène.
+Avec [`primeTime.webp`](../illustrations/media/primeTime.webp) comme seule image de référence, dans une nouvelle conversation. Pour les marches de l'échelle qui suivent `score5`, une seconde image est jointe après elle, [`score5.webp`](../illustrations/decorations/score5.webp), qui donne la forme de la médaille mais ni son métal ni sa scène : les cinq marches restent la même étoile (PO, 07/12/2026). Les trois premiers paragraphes sont communs à toutes les fiches ; la fiche remplit la médaille, son ruban et la scène.
 
 ```
 Use the attached image as the style reference and copy its drawing only: a realistic reportage drawing made by hand for a newspaper, with quick pencil lines, ink hatching in the shadows, transparent watercolour washes that spill a little over the lines, and the warm paper showing through. Not its scene, not its people, not its setting: here there is one object only.
