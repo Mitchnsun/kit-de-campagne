@@ -1,6 +1,6 @@
 {
   "id": "criminalJustice",
-  "retrievedOn": "2026-12-01",
+  "retrievedOn": "2026-12-07",
   "sources": [
     {
       "producer": "Ministère de la Justice",
@@ -39,8 +39,8 @@
     },
     {
       "producer": "Gouvernement",
-      "publication": "Projet annuel de performances 2026, mission Sécurités",
-      "publishedOn": "2025-10-10"
+      "publication": "Projet annuel de performances 2027, mission Sécurités",
+      "publishedOn": "2026-10-01"
     }
   ],
   "headline": {
@@ -157,10 +157,10 @@
       "frequency": "annual",
       "unit": "count",
       "sourceId": "Programme 176",
-      "status": { "2026": "projection" },
+      "status": { "2027": "projection" },
       "points": [
-        ["2025", 152690],
-        ["2026", 153286]
+        ["2026", 153286],
+        ["2027", 154809]
       ]
     },
     {
@@ -168,10 +168,10 @@
       "frequency": "annual",
       "unit": "count",
       "sourceId": "Programme 152",
-      "status": { "2026": "projection" },
+      "status": { "2027": "projection" },
       "points": [
-        ["2025", 103077],
-        ["2026", 103079]
+        ["2026", 103079],
+        ["2027", 103983]
       ]
     },
     {
