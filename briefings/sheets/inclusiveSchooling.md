@@ -2,6 +2,8 @@
 
 **Vérifiée le 30/11/2026** : chaque valeur lue dans le document du producteur, et recoupée (section « Double vérification »).
 
+**Réutilisation confirmée par la DEPP** (09/12/2026) : les conditions d'utilisation du site du ministère soumettent tout usage commercial ou promotionnel à une autorisation expresse. Le PO l'a demandée le 07/12/2026 pour les chiffres de la DEPP repris par le jeu ; la DEPP a répondu par écrit le 09/12/2026 que, service statistique ministériel, elle ouvre ses données statistiques à la libre réutilisation, à des fins commerciales ou non, et que cette restriction n'y fait pas obstacle, à quatre conditions (Code des relations entre le public et l'administration) : mentionner la source et la date de dernière mise à jour ; ne pas altérer les informations ni en dénaturer le sens ; signaler les retraitements effectués ; ne pas laisser entendre que la DEPP soutient ou cautionne le jeu. Ce sont celles de la licence `etalab-2.0` que le registre de l'app donne déjà à ses sources.
+
 | Champ | Valeur |
 | --- | --- |
 | Indicateur | `inclusiveSchooling`, dossier « Éducation » (`education`), page de type série, ticket Mitchnsun/moi-president#572 (recherche du 30/11/2026) |
@@ -28,3 +30,4 @@ Effectifs relus le 30/11/2026 dans le PDF du RERS 2026 (fiche 1.07, tableau dét
 ## Mises à jour
 
 - **01/12/2026** : passe de vérification ; valeurs du RERS 2026 relues, aucun écart.
+- **09/12/2026** : la DEPP confirme par écrit la libre réutilisation de ses chiffres par le jeu (voir « Réutilisation confirmée par la DEPP »).
