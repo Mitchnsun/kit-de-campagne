@@ -2,6 +2,8 @@
 
 **Vérifiée le 02/11/2026** : 199,2 Md€, +2,4 Md€ courants, +0,3 Md€ constants, 6,7 % du PIB, conformes à la NI 26.42 ; la note sur le financement précisée (« financement initial »). Double vérification commune aux trois parties de la page « Éducation » : voir `schools.md`.
 
+**Réutilisation confirmée par la DEPP** (09/12/2026) : les conditions d'utilisation du site du ministère soumettent tout usage commercial ou promotionnel à une autorisation expresse. Le PO l'a demandée le 07/12/2026 pour les chiffres de la DEPP repris par le jeu ; la DEPP a répondu par écrit le 09/12/2026 que, service statistique ministériel, elle ouvre ses données statistiques à la libre réutilisation, à des fins commerciales ou non, et que cette restriction n'y fait pas obstacle, à quatre conditions (Code des relations entre le public et l'administration) : mentionner la source et la date de dernière mise à jour ; ne pas altérer les informations ni en dénaturer le sens ; signaler les retraitements effectués ; ne pas laisser entendre que la DEPP soutient ou cautionne le jeu. Ce sont celles de la licence `etalab-2.0` que le registre de l'app donne déjà à ses sources.
+
 | Champ | Valeur |
 | --- | --- |
 | Indicateur | `educationSpending`, partie de la page composite `schools`, dossier « Éducation », ticket #32 (statut `planned`) |
@@ -16,6 +18,7 @@
 
 - **16/11/2026** (Mitchnsun/moi-president#457) : notes « À savoir » relues (revue d'un joueur, réécriture, recherches et contre-vérification par des agents Claude, modèle Sonnet, validées par le PO) ; notes (← ancien numéro) : 1 ← 1 complétée (la part du PIB, 6,7 %, tirée du titre de la publication de la DEPP déjà citée), 2 ← 3, 3 ← 2.
 - **03/11/2026, relecture du PO** : la page HTML de la Note d'Information n° 26.42 (https://www.education.gouv.fr/depp/en-2025-1992-milliards-d-euros-consacres-l-education-soit-67-du-pib-506005), lue par le PO, affiche le **29/09/2026** : c'est la date de publication. Le 23/09/2026 est celle du dépôt du fichier (création 10:37, dernières modifications 14:21 et 16:54) ; la couverture dit seulement « Septembre 2026 ». Licence : voir `schools.md`.
+- **09/12/2026** : la DEPP confirme par écrit la libre réutilisation de ses chiffres par le jeu (voir « Réutilisation confirmée par la DEPP »).
 
 ## Relecture
 

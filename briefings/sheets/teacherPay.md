@@ -2,6 +2,8 @@
 
 **Vérifiée le 18/11/2026** : le fichier du script concorde avec le PDF de la note (figure 1) et avec une lecture indépendante du fichier de données (Python, openpyxl) ; la presse du jour de publication et le chapitre de l'OCDE recoupent les chiffres clés (section « Double vérification »).
 
+**Réutilisation confirmée par la DEPP** (09/12/2026) : les conditions d'utilisation du site du ministère soumettent tout usage commercial ou promotionnel à une autorisation expresse. Le PO l'a demandée le 07/12/2026 pour les chiffres de la DEPP repris par le jeu ; la DEPP a répondu par écrit le 09/12/2026 que, service statistique ministériel, elle ouvre ses données statistiques à la libre réutilisation, à des fins commerciales ou non, et que cette restriction n'y fait pas obstacle, à quatre conditions (Code des relations entre le public et l'administration) : mentionner la source et la date de dernière mise à jour ; ne pas altérer les informations ni en dénaturer le sens ; signaler les retraitements effectués ; ne pas laisser entendre que la DEPP soutient ou cautionne le jeu. Ce sont celles de la licence `etalab-2.0` que le registre de l'app donne déjà à ses sources.
+
 | Champ | Valeur |
 | --- | --- |
 | Indicateur | `teacherPay`, quatrième volet de la page `schools`, dossier « Éducation » (`education`), page de type comparaison, recherche du 17/11/2026 (#21) |
@@ -47,6 +49,7 @@ Faite le 17/11/2026 par un agent Claude (modèle Opus) par la recherche web.
 ## Mises à jour
 
 - **18/11/2026** : le compte rendu de la page de la note, lue pour le PO, donne le titre, le numéro (« n° 26-36 »), la référence bibliographique, la date affichée, le DOI, le fichier de données et la licence du site ; l'indicateur passe d'une saisie à la main au script `teacherPay.ts` (fichier de données de la DEPP et API de l'OCDE), mêmes valeurs ; `briefings/manual/teacherPay.json` est supprimé.
+- **09/12/2026** : la DEPP confirme par écrit la libre réutilisation de ses chiffres par le jeu (voir « Réutilisation confirmée par la DEPP »).
 
 ## Relecture
 

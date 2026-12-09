@@ -2,6 +2,8 @@
 
 **Vérifiée le 09/11/2026** : double vérification sur le web, aucun écart de valeur ; une série du rapport de recherche retirée (entrées 2018-2025, non homogène) et une autre non reprise (dépense d'aide 2019-2025, deux périmètres) ; réserves reprises ci-dessous. La licence des sources n'a pas été vérifiée (voir « Relecture »).
 
+**Réutilisation confirmée par la DEPP** (09/12/2026) : les conditions d'utilisation du site du ministère soumettent tout usage commercial ou promotionnel à une autorisation expresse. Le PO l'a demandée le 07/12/2026 pour les chiffres de la DEPP repris par le jeu ; la DEPP a répondu par écrit le 09/12/2026 que, service statistique ministériel, elle ouvre ses données statistiques à la libre réutilisation, à des fins commerciales ou non, et que cette restriction n'y fait pas obstacle, à quatre conditions (Code des relations entre le public et l'administration) : mentionner la source et la date de dernière mise à jour ; ne pas altérer les informations ni en dénaturer le sens ; signaler les retraitements effectués ; ne pas laisser entendre que la DEPP soutient ou cautionne le jeu. Ce sont celles de la licence `etalab-2.0` que le registre de l'app donne déjà à ses sources.
+
 **Le 2e trimestre 2026.** Ce volet n'a aucune valeur du 2e trimestre 2026 : la publication de l'Insee du 10/11/2026 ne le change pas. La prochaine édition du kit remplacera les valeurs trimestrielles des volets `youthUnemployment` et `youthActivity`.
 
 | Champ | Valeur |
@@ -64,6 +66,7 @@ Faite le 09/11/2026 par un agent Claude (modèle Sonnet) qui cherche sur le web,
 
 - **16/11/2026** (Mitchnsun/moi-president#457) : notes « À savoir » relues (revue d'un joueur, réécriture, recherches et contre-vérification par des agents Claude, modèle Sonnet, validées par le PO) ; notes (← ancien numéro) : 1 nouvelle, 2 ← 1 réécrite, 3 ← 2 + 4, 4 ← 3 ; fait ajouté (note 1) : Dreets Provence-Alpes-Côte d'Azur, étude n° 15, septembre 2026, données complémentaires « Première baisse de l'apprentissage en 2025 après plusieurs années de hausse » (données SIA de la Dares), https://paca.dreets.gouv.fr/sites/dreets-paca/files/2026-09/Donn%C3%A9es%20Bilan%202025_Les%20contrats%20d%E2%80%99apprentissage%20synth%C3%A8se.pdf, seconde vérification : écart expliqué (pas de passage direct de 6 000 à 5 000 € le 24 février 2025), la note donne 6 000 € en 2023 et 2024, puis 5 000 € ou 2 000 € du 24 février au 31 décembre 2025 ; fait ajouté (note 1) : Assemblée nationale, rapport d'information n° 2992 (commission des finances), « Les conséquences de la diminution des dépenses publiques en faveur de l'apprentissage depuis 2022 », enregistré le 30 juin 2026, https://www.assemblee-nationale.fr/dyn/opendata/RINFANR5L17B2992.html, seconde vérification : conforme.
 - **01/12/2026** : valeurs, chiffre clé et notes « À savoir » relus à la source, aucun écart ; aucune édition plus récente (Insee « Emplois aidés » du 02/07/2026, DEPP 26.35, séries BDM du 13/10/2025 et du 27/05/2026) ; adresse de service-public mise à jour (`entreprendre.service-public.gouv.fr`).
+- **09/12/2026** : la DEPP confirme par écrit la libre réutilisation de ses chiffres par le jeu (voir « Réutilisation confirmée par la DEPP »).
 
 ## Relecture
 
