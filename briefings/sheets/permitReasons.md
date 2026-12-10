@@ -2,6 +2,8 @@
 
 **Vérifiée le 09/11/2026** : les valeurs de 2025 écrites par le script (et celles de 2024 que la recherche donne) égalent celles de la recherche contre-vérifiée du 09/11/2026, sans écart ; réserves de lecture (« autres motifs » et taux pour 100 000 habitants calculés, population provisoire, nomenclature différente de la DGEF), reprises dans « À savoir » et ci-dessous. La licence des sources n'a pas été vérifiée pour la DGEF (voir « Relecture »).
 
+**Réutilisation autorisée par le ministère de l'Intérieur** (10/12/2026) : les conditions d'utilisation du site du ministère interdisent « toute utilisation à des fins commerciale ou publicitaire ». Le PO a demandé le 07/12/2026 l'autorisation de reprendre les chiffres du ministère cités par sept pages du jeu (`socialHousing`, `foreignNationalsJustice`, `antireligiousActs`, `asylumProtection`, `removals`, `permitReasons`, `electedOfficialsAttacks`) ; la DICOM (délégation à l'information et à la communication du ministère) a répondu par écrit le 10/12/2026 : « La DICOM vous autorise à reprendre ces chiffres publiés par le MI en mentionnant le "ministère de l'Intérieur" comme source. » Le producteur de chaque source du ministère, dans ce fichier et dans le registre de l'app, commence par « Ministère de l'Intérieur » : la mention demandée est déjà faite.
+
 | Champ | Valeur |
 | --- | --- |
 | Indicateur | `permitReasons`, dossier « Immigration » (`immigration`), page de type comparaison |
@@ -56,6 +58,7 @@ Faite le 09/11/2026 par un agent Claude (modèle Sonnet) qui cherche sur le web,
 ## Mises à jour
 
 - **16/11/2026** (Mitchnsun/moi-president#457) : notes « À savoir » relues (revue d'un joueur, réécriture, recherches et contre-vérification par des agents Claude, modèle Sonnet, validées par le PO) ; notes (← ancien numéro) : 1 ← 2, 2 ← 1 + 4, 3 ← 3.
+- **10/12/2026** : le ministère de l'Intérieur (DICOM) autorise par écrit la reprise de ses chiffres, en le citant comme source (voir « Réutilisation autorisée par le ministère de l'Intérieur »).
 
 ## Relecture
 
