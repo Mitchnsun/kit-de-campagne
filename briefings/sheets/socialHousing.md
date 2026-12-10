@@ -2,6 +2,8 @@
 
 **Vérifiée le 10/11/2026** : double vérification sur le web, aucun écart de valeur ; le graphique 1 de la Cour des comptes rendu en image pour l'appariement des années et des valeurs. Réserves reprises ci-dessous (demandes déclaratives, absence de chiffre par nationalité, article R. 441-1 non ouvert). La licence des sources n'a pas été vérifiée (voir « Relecture »).
 
+**Réutilisation autorisée par le ministère de l'Intérieur** (10/12/2026) : les conditions d'utilisation du site du ministère interdisent « toute utilisation à des fins commerciale ou publicitaire ». Le PO a demandé le 07/12/2026 l'autorisation de reprendre les chiffres du ministère cités par sept pages du jeu (`socialHousing`, `foreignNationalsJustice`, `antireligiousActs`, `asylumProtection`, `removals`, `permitReasons`, `electedOfficialsAttacks`) ; la DICOM (délégation à l'information et à la communication du ministère) a répondu par écrit le 10/12/2026 : « La DICOM vous autorise à reprendre ces chiffres publiés par le MI en mentionnant le "ministère de l'Intérieur" comme source. » Le producteur de chaque source du ministère, dans ce fichier et dans le registre de l'app, commence par « Ministère de l'Intérieur » : la mention demandée est déjà faite.
+
 | Champ | Valeur |
 | --- | --- |
 | Indicateur | `socialHousing`, dossier « Pouvoir d'achat et logement » (`purchasingPower`), volet « Logement social » de la page composite `housing` (voir `housing.md`), page de type comparaison, recherche du 09/11/2026 |
@@ -62,6 +64,7 @@ Faite le 10/11/2026 par un agent Claude (modèle Sonnet) qui cherche sur le web,
 
 - **01/12/2026** (vérification avant la 0.3.0) : Ancols, tableau de bord des attributions 2025 (02/06/2026) : attributions 2025 = 394 000 (+2,6 %, arrondi au millier) ajoutées à `allocations` ; demandes actives au 31/12/2025 non trouvées à la source nationale, non saisies ; RPLS au 1er janvier 2026 pas encore publié ; autres sources rouvertes, valeurs inchangées.
 - **16/11/2026** (Mitchnsun/moi-president#457) : notes « À savoir » relues (revue d'un joueur, réécriture, recherches et contre-vérification par des agents Claude, modèle Sonnet, validées par le PO) ; notes (← ancien numéro) : 1 ← 2 réécrite, 2 ← 3, 3 ← 4 réécrite, 4 ← 1 ; sigle développé.
+- **10/12/2026** : le ministère de l'Intérieur (DICOM) autorise par écrit la reprise de ses chiffres, en le citant comme source (voir « Réutilisation autorisée par le ministère de l'Intérieur »).
 
 ## Relecture
 

@@ -2,6 +2,8 @@
 
 **Non recoupée** : chiffres repris du relevé d'un agent navigateur du 05/12/2026 ; la page du ministère de l'Intérieur répond 403 aux scripts et n'a pas pu être rouverte par l'agent qui a saisi le fichier (section « Double vérification »).
 
+**Réutilisation autorisée par le ministère de l'Intérieur** (10/12/2026) : les conditions d'utilisation du site du ministère interdisent « toute utilisation à des fins commerciale ou publicitaire ». Le PO a demandé le 07/12/2026 l'autorisation de reprendre les chiffres du ministère cités par sept pages du jeu (`socialHousing`, `foreignNationalsJustice`, `antireligiousActs`, `asylumProtection`, `removals`, `permitReasons`, `electedOfficialsAttacks`) ; la DICOM (délégation à l'information et à la communication du ministère) a répondu par écrit le 10/12/2026 : « La DICOM vous autorise à reprendre ces chiffres publiés par le MI en mentionnant le "ministère de l'Intérieur" comme source. » Le producteur de chaque source du ministère, dans ce fichier et dans le registre de l'app, commence par « Ministère de l'Intérieur » : la mention demandée est déjà faite.
+
 | Champ | Valeur |
 | --- | --- |
 | Indicateur | `antireligiousActs`, dossier « Sécurité et justice » (`security`), page de type comparaison, pour les Dossiers seulement, sans carte (arbitrage du PO, Q7, `research/chiffres-cartes-2026-12/` dans le dépôt de l'app) |
@@ -28,11 +30,11 @@ Non faite. Le relevé de l'agent navigateur (`releve-navigateur-2026-12-05.md`, 
 
 ## Mises à jour
 
-Aucune.
+- **10/12/2026** : le ministère de l'Intérieur (DICOM) autorise par écrit la reprise de ses chiffres, en le citant comme source (voir « Réutilisation autorisée par le ministère de l'Intérieur »).
 
 ## Relecture
 
 - [ ] Les chiffres clés recoupés ailleurs que dans la source.
 - [x] Chaque « À savoir » soutenu par une source, en français et en anglais.
-- [ ] La licence de chaque source vérifiée, et la mention qu'elle demande.
+- [x] La licence de chaque source vérifiée, et la mention qu'elle demande : autorisation écrite de la DICOM du 10/12/2026, source citée « ministère de l'Intérieur ».
 - [x] Aucune donnée interne du jeu, aucun sondage d'intention de vote pour 2027.

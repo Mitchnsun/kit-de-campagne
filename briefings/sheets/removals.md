@@ -2,6 +2,8 @@
 
 **Vérifiée le 09/11/2026** : double vérification sur le web, aucun écart numérique ; réserves de champ et de lecture (des mesures, non des personnes ; un rapport entre départs et mesures d'une même année n'est pas un taux d'exécution ; taux par motif de la Cour sur les seuls éloignements forcés), reprises dans « À lire d'abord », « À savoir » et ci-dessous. La licence des sources n'a pas été vérifiée (voir « Relecture »).
 
+**Réutilisation autorisée par le ministère de l'Intérieur** (10/12/2026) : les conditions d'utilisation du site du ministère interdisent « toute utilisation à des fins commerciale ou publicitaire ». Le PO a demandé le 07/12/2026 l'autorisation de reprendre les chiffres du ministère cités par sept pages du jeu (`socialHousing`, `foreignNationalsJustice`, `antireligiousActs`, `asylumProtection`, `removals`, `permitReasons`, `electedOfficialsAttacks`) ; la DICOM (délégation à l'information et à la communication du ministère) a répondu par écrit le 10/12/2026 : « La DICOM vous autorise à reprendre ces chiffres publiés par le MI en mentionnant le "ministère de l'Intérieur" comme source. » Le producteur de chaque source du ministère, dans ce fichier et dans le registre de l'app, commence par « Ministère de l'Intérieur » : la mention demandée est déjà faite.
+
 | Champ | Valeur |
 | --- | --- |
 | Indicateur | `removals`, dossier « Immigration » (`immigration`), aussi dans « Sécurité » (`security`), page de type comparaison |
@@ -66,6 +68,7 @@ Faite le 09/11/2026 par un agent Claude (modèle Sonnet) qui cherche sur le web,
 **09/11/2026** : le bloc « Ce qu'on entend » ne garde que les fausses vérités que les chiffres de la page démentent (décision du PO) : affirmations retirées : « On entend que les OQTF ne sont jamais exécutées, que 7 % ou 10 % seulement le sont. » ; « On entend que les déboutés de l'asile ne partent jamais. ».
 - **09/11/2026** : l'affirmation sur le nombre de « clandestins » ajoute, à la demande du PO, que faute de mesure aucun de ces nombres ne peut être tenu pour établi : l'absence de chiffre officiel ne prouve pas l'affirmation.
 - **01/12/2026** : valeurs relues à la source, date de récupération au 01/12/2026.
+- **10/12/2026** : le ministère de l'Intérieur (DICOM) autorise par écrit la reprise de ses chiffres, en le citant comme source (voir « Réutilisation autorisée par le ministère de l'Intérieur »).
 
 ## Relecture
 
