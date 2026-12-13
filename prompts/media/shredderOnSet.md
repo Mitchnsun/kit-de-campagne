@@ -1,6 +1,6 @@
 # `shredderOnSet` · Une broyeuse sur le plateau
 
-**En attente de la validation du PO** : premier essai, avec `primeTime.webp` comme référence.
+**Validée par le PO le 13/12/2026**, au premier essai, avec `primeTime.webp` comme référence. Elle sert telle quelle en clair et en sombre.
 
 ![Une broyeuse sur le plateau](../../illustrations/media/shredderOnSet.webp)
 
@@ -62,14 +62,14 @@ Aucune.
 
 ## Relecture
 
-Faite par Claude le 13/12/2026, à valider par le PO.
+Faite par Claude et validée par le PO le 13/12/2026.
 
 - [x] Aucun texte lisible : le Code est sans titre, rien sur la broyeuse, les formulaires, le dossier, les caméras ni les murs.
-- [ ] Aucun sosie d'une personne réelle : à confirmer par le PO, en particulier le patron de PME (moustache, visage rougeaud) et la présentatrice.
+- [x] Aucun sosie d'une personne réelle : le patron de PME et la présentatrice n'évoquent personne de connu (PO).
 - [x] Le candidat du joueur est hors champ : seuls son verre d'eau et le bord de ses fiches, en bas à droite, aucune main.
 - [x] Mains, visages et foules sans défaut visible à 343 px de large.
 - [x] Aucune couleur ni aucun logo de parti. Aucun logo de chaîne ni de syndicat. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
 - [x] En 3:2 : sans objet, l'image est en 16:9.
-- [ ] Lisible sur la page de l'événement, en clair et en sombre : à voir dans l'app une fois la carte livrée.
+- [ ] Lisible sur la page de l'événement, en clair et en sombre : à voir dans l'app une fois la carte livrée (la carte n'est pas encore dans master).
 
 Ce que la relecture a relevé sans le corriger : un dessin plus fini que la référence, avec le grain hachuré habituel de la série ; le petit public est derrière la table des invités plutôt que sur le côté ; quelques plantes vertes que le prompt ne demandait pas.
