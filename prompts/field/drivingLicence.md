@@ -55,6 +55,8 @@ Draw every outline with continuous pencil lines (no dashed contours on clothes o
 - Le schéma de câblage porte des symboles électriques (lampes, interrupteurs) mais aucune lettre ni aucun chiffre : gardé.
 - Le tract n'a que des aplats ocre, brique et bleu, sans texte ni couleur de parti identifiable : gardé.
 
+- Le titre et le texte de la carte ont été arrondis après l'image (« près de 2 000 € », « plus de deux mois et demi »), comme le rapport de l'IGA les donne : la fiche les cite à jour.
+
 ## Essais écartés
 
 Aucun.
@@ -62,8 +64,6 @@ Aucun.
 ## Retouches
 
 Aucune.
-
-Le titre et le texte de la carte ont été arrondis après l'image (« près de 2 000 € », « plus de deux mois et demi »), comme le rapport de l'IGA les donne : la fiche les cite à jour.
 
 ## Relecture
 
