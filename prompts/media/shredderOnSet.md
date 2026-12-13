@@ -13,7 +13,7 @@
 | Outil | ChatGPT Images, modèle GPT 6.2 Astra, effort Light |
 | Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px depuis l'image partagée dans la conversation avec Claude, WebP de qualité 75, 232 Ko, sans recadrage |
 | Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
-| Première édition | La prochaine Release qui suit le merge de la carte dans l'app (branche `claude/confident-einstein-jkm6z3`) |
+| Première édition | La prochaine Release qui suit le merge de la PR #708 de l'app |
 
 ## Texte de la carte
 
@@ -70,6 +70,6 @@ Faite par Claude et validée par le PO le 13/12/2026.
 - [x] Mains, visages et foules sans défaut visible à 343 px de large.
 - [x] Aucune couleur ni aucun logo de parti. Aucun logo de chaîne ni de syndicat. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
 - [x] En 3:2 : sans objet, l'image est en 16:9.
-- [ ] Lisible sur la page de l'événement, en clair et en sombre : à voir dans l'app une fois la carte livrée (la carte n'est pas encore dans master).
+- [ ] Lisible sur la page de l'événement, en clair et en sombre : à voir dans l'app une fois la carte livrée (la carte arrive avec la PR #708 de l'app).
 
 Ce que la relecture a relevé sans le corriger : un dessin plus fini que la référence, avec le grain hachuré habituel de la série ; le petit public est derrière la table des invités plutôt que sur le côté ; quelques plantes vertes que le prompt ne demandait pas.
