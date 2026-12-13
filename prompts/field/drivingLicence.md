@@ -1,8 +1,8 @@
-# `drivingLicence` · Le permis à 1 967 €
+# `drivingLicence` · Le permis à près de 2 000 €
 
 **Validée par le PO le 13/12/2026**, au premier essai. Elle sert telle quelle en clair et en sombre.
 
-![Le permis à 1 967 €](../../illustrations/field/drivingLicence.webp)
+![Le permis à près de 2 000 €](../../illustrations/field/drivingLicence.webp)
 
 | Champ | Valeur |
 | --- | --- |
@@ -17,9 +17,9 @@
 
 ## Texte de la carte
 
-> **Le permis à 1 967 €**
+> **Le permis à près de 2 000 €**
 >
-> Dans un centre de formation d'apprentis, un jeune de dix-huit ans vous explique qu'il a perdu sa place chez un électricien : les chantiers sont à trente kilomètres, et il n'a pas le permis. Celles et ceux qui l'ont eu y ont mis 1 967 € en moyenne, et après un échec, l'attente est souvent de près de trois mois. « Sans permis, pas de contrat. Sans contrat, pas de permis. »
+> Dans un centre de formation d'apprentis, un jeune de dix-huit ans vous explique qu'il a perdu sa place chez un électricien : les chantiers sont à trente kilomètres, et il n'a pas le permis. Celles et ceux qui l'ont eu y ont mis près de 2 000 € en moyenne, et après un échec, il faut souvent attendre plus de deux mois et demi pour repasser. « Sans permis, pas de contrat. Sans contrat, pas de permis. »
 
 ## Le moment choisi
 
@@ -62,6 +62,8 @@ Aucun.
 ## Retouches
 
 Aucune.
+
+Le titre et le texte de la carte ont été arrondis après l'image (« près de 2 000 € », « plus de deux mois et demi »), comme le rapport de l'IGA les donne : la fiche les cite à jour.
 
 ## Relecture
 
