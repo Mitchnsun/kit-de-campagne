@@ -1,6 +1,6 @@
 # `vtcDriver` · Dix heures au volant
 
-**Envoyée par le PO le 13/12/2026**, au premier essai, retournée en miroir par Claude (voir « Retouches ») : le miroir attend l'accord du PO. Elle sert telle quelle en clair et en sombre.
+**Validée par le PO le 13/12/2026**, au premier essai, retournée en miroir par Claude (voir « Retouches ») ; le PO a validé le miroir le même jour. Elle sert telle quelle en clair et en sombre.
 
 ![Dix heures au volant](../../illustrations/field/vtcDriver.webp)
 
@@ -64,7 +64,7 @@ Aucun.
 
 ## Relecture
 
-Faite le 13/12/2026 par Claude ; le miroir attend l'accord du PO.
+Faite le 13/12/2026, validée par le PO le même jour, miroir compris.
 
 - [x] Aucun texte lisible : les enseignes des taxis sont vides, aucune plaque, ni la gare, ni les téléphones, ni la valise.
 - [x] Aucun logo : ni plateforme de VTC, ni marque de voiture, ni marque de vêtements.
