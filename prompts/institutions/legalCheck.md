@@ -1,6 +1,6 @@
 # `legalCheck` · Des juristes contestent une de vos mesures
 
-**En attente de la validation du PO**, au premier essai, avec `primeTime.webp` comme référence. Elle sert telle quelle en clair et en sombre.
+**Validée par le PO le 14/12/2026**, au premier essai, avec `primeTime.webp` comme référence. Elle sert telle quelle en clair et en sombre.
 
 ![Des juristes contestent une de vos mesures](../../illustrations/institutions/legalCheck.webp)
 
@@ -60,10 +60,10 @@ Aucune.
 
 ## Relecture
 
-Faite par Claude, en attente de la validation du PO.
+Faite par Claude et validée par le PO le 14/12/2026.
 
-- [ ] Aucun texte lisible : les fiches et le corps de la tribune sont des gribouillis, mais le titre de la tribune sur la tablette forme un faux mot en lettres capitales manuscrites (« Wegxinia »), sans sens ; la lampe « on air » est sans mot. À trancher par le PO : garder, ou effacer le titre par une retouche.
-- [x] Aucun sosie d'une personne réelle à première vue : ni la présentatrice ni le professeur n'évoquent une personne connue (à confirmer par le PO).
+- [x] Aucun texte lisible : les fiches et le corps de la tribune sont des gribouillis, la lampe « on air » est sans mot. Le titre de la tribune sur la tablette forme un faux mot manuscrit sans sens (« Wegxinia ») : le PO le garde tel quel, sans retouche (14/12/2026).
+- [x] Aucun sosie d'une personne réelle : ni la présentatrice ni le professeur n'évoquent une personne connue (PO).
 - [x] Le candidat du joueur est hors champ : seuls son micro, sa tasse et ses fiches, aucune main.
 - [x] Mains, visages et foules sans défaut visible à 343 px de large : l'index levé du professeur et la main de la présentatrice sur la tablette ont leurs cinq doigts.
 - [x] Aucune couleur ni aucun logo de parti, aucun logo de radio. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
