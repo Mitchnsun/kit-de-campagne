@@ -75,4 +75,4 @@ Faite par Claude ; image retenue par le PO le 14/12/2026.
 - [x] En 3:2 : sans objet, l'image est en 16:9.
 - [ ] Lisible sur la page de l'événement, en clair et en sombre : à voir dans l'app une fois la carte livrée (la carte arrive avec la PR #722 de l'app).
 
-Ce que la relecture a relevé sans le corriger : la salle compte une vingtaine d'apprentis plutôt qu'une quinzaine, presque tous tournés vers le candidat ; l'apprentie porte le haut de son bleu noué à la taille, comme demandé, mais pas de bleu sur le T-shirt.
+Ce que la relecture a relevé sans le corriger : la salle compte une vingtaine d'apprentis plutôt qu'une quinzaine, presque tous tournés vers le candidat.
