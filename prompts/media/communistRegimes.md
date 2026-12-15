@@ -1,6 +1,6 @@
 # `communistRegimes` · Et les régimes communistes ?
 
-**En cours** : le premier essai a été écarté par le PO le 15/12/2026, une correction est demandée, avec `primeTime.webp` comme référence. Elle sert telle quelle en clair et en sombre.
+**Retenue par le PO le 15/12/2026**, au deuxième essai, après un message de correction, avec `primeTime.webp` comme référence. Elle sert telle quelle en clair et en sombre.
 
 ![Et les régimes communistes ?](../../illustrations/media/communistRegimes.webp)
 
@@ -11,7 +11,7 @@
 | Ton | Tendu et calme, un moment suspendu, jour gris-blanc de la fenêtre et lampes chaudes sur le bois clair |
 | Date | 2026-12-15 (prompt écrit le même jour) |
 | Outil | ChatGPT Images, modèle GPT 6.3 Astra, effort Light |
-| Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px depuis l'image partagée dans la conversation avec Claude, WebP de qualité 75, 222 Ko, sans recadrage |
+| Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px depuis l'image partagée dans la conversation avec Claude, WebP de qualité 75, 160 Ko, sans recadrage |
 | Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
 | Première édition | La prochaine Release qui suit le merge de la PR #722 de l'app |
 
@@ -50,6 +50,14 @@ Constraints: realistic proportions, natural expressions, never cartoonish or car
 Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and the bottom 80 px free of anything important (faces, hands, the main action): they will be cropped.
 ```
 
+### Message de correction
+
+Envoyé dans la même conversation, après le premier essai, il a donné l'image retenue :
+
+```
+Keep the same scene, the same people, the same places, the same poses and the same rendering, and change only the studio camera at the back: it is turned towards the round table and the empty seat in the foreground, its lens pointing at the viewer, and the camera operator looks into its viewfinder, filming the table, never the window. Everything else stays the same: nothing readable, exactly five fingers on every visible hand.
+```
+
 ## Décisions prises sur cette image
 
 - **Le décor de la référence écarté** : comme pour [`shredderOnSet`](shredderOnSet.md), la première ligne du prompt interdit le studio sombre, la table de verre et le mur d'écrans de [`primeTime`](primeTime.md) ; le plateau est un décor de bibliothèque en plein jour.
@@ -57,7 +65,7 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 
 ## Essais écartés
 
-- 15/12/2026, premier essai : la caméra du fond filmait la fenêtre au lieu de la table (PO). L'image en place est cet essai, en attendant la correction.
+- 15/12/2026, premier essai : la caméra du fond filmait la fenêtre au lieu de la table (PO).
 
 ## Retouches
 
@@ -65,7 +73,7 @@ Aucune.
 
 ## Relecture
 
-Faite par Claude sur le premier essai, écarté par le PO le 15/12/2026.
+Faite par Claude sur le deuxième essai ; image retenue par le PO le 15/12/2026.
 
 - [x] Aucun texte lisible : la fiche de la journaliste et le carnet ne montrent que des traits, les livres sont sans titre.
 - [x] Aucun sosie d'une personne réelle à première vue ; la journaliste aux cheveux argentés et aux lunettes reste à l'œil du PO.
@@ -75,4 +83,4 @@ Faite par Claude sur le premier essai, écarté par le PO le 15/12/2026.
 - [x] En 3:2 : sans objet, l'image est en 16:9.
 - [ ] Lisible sur la page de l'événement, en clair et en sombre : à voir dans l'app une fois la carte livrée (la carte arrive avec la PR #722 de l'app).
 
-Ce que la relecture a relevé sans le corriger : la tour Eiffel par la fenêtre, que le prompt ne demandait pas, situe Paris (un monument permis par le gabarit) ; un bouquet de fleurs sur le rebord de la fenêtre.
+Ce que la relecture a relevé sans le corriger : la correction a un peu changé le reste : la fenêtre est passée à gauche, sans la tour Eiffel du premier essai, et la journaliste a une feuille sous la main ; le caméraman filme la table, l'objectif vers le spectateur.
