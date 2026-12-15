@@ -1,6 +1,6 @@
 # `replacementClaim` · Le « grand remplacement » d'un élu
 
-**En attente de la décision du PO** sur le premier essai, avec `primeTime.webp` comme référence. Elle sert telle quelle en clair et en sombre.
+**Retenue par le PO le 15/12/2026**, au deuxième essai, après un message de correction, avec `primeTime.webp` comme référence. Elle sert telle quelle en clair et en sombre.
 
 ![Le « grand remplacement » d'un élu](../../illustrations/polemic/replacementClaim.webp)
 
@@ -11,7 +11,7 @@
 | Ton | Tendu, bandes de lumière dure des persiennes, lueur froide de la télévision dans la pièce chaude |
 | Date | 2026-12-15 (prompt écrit le même jour) |
 | Outil | ChatGPT Images, modèle GPT 6.3 Astra, effort Light |
-| Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px depuis l'image partagée dans la conversation avec Claude, WebP de qualité 75, 208 Ko, sans recadrage |
+| Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px depuis l'image partagée dans la conversation avec Claude, WebP de qualité 75, 146 Ko, sans recadrage |
 | Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
 | Première édition | La prochaine Release qui suit le merge de la PR #722 de l'app |
 
@@ -50,13 +50,21 @@ Constraints: realistic proportions, natural expressions, never cartoonish or car
 Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and the bottom 80 px free of anything important (faces, hands, the main action): they will be cropped.
 ```
 
+### Message de correction
+
+Envoyé dans la même conversation, après le premier essai, il a donné l'image retenue :
+
+```
+Keep the same scene, the same people, the same places, the same poses and the same rendering, and change only the television: the chart beside the demographer shows a single line rising very slowly and gently from left to right, almost flat, with no second line, no crossing lines and no line going down; the demographer is seen from the back or in a distant three-quarter view, short and round, with thick dark hair, so that he looks like no real person. Everything else stays the same: nothing readable, exactly five fingers on every visible hand.
+```
+
 ## Décisions prises sur cette image
 
-- **En attente du PO** : la courbe de la télévision montre une ligne qui monte et une ligne qui descend en se croisant, ce qui se lit comme la thèse que le démographe réfute ; et le démographe, de profil, cheveux blancs et lunettes, pourrait évoquer un démographe connu. Un message de correction est proposé (une seule ligne qui monte doucement, le démographe de dos ou de loin).
+- **La courbe et le démographe** (PO, 15/12/2026) : au premier essai, la courbe de la télévision montrait une ligne qui monte et une ligne qui descend en se croisant, ce qui se lisait comme la thèse que le démographe réfute ; et le démographe, de profil, cheveux blancs et lunettes, pouvait évoquer un démographe connu. La correction ne garde qu'une ligne qui monte doucement, comme la part des personnes immigrées de 1946 à 2025, et montre le démographe de dos.
 
 ## Essais écartés
 
-Aucun.
+- 15/12/2026, premier essai : la courbe aux deux lignes croisées et le démographe de profil (plus haut).
 
 ## Retouches
 
@@ -64,11 +72,11 @@ Aucune.
 
 ## Relecture
 
-Faite par Claude, en attente de la décision du PO.
+Faite par Claude sur le deuxième essai ; image retenue par le PO le 15/12/2026.
 
-- [ ] La courbe de la télévision : à trancher par le PO (plus haut).
+- [x] La courbe de la télévision : une seule ligne qui monte doucement, sans chiffre.
 - [x] Aucun texte lisible : rien sur la télévision, le porte-documents, les bouteilles ni les murs.
-- [ ] Aucun sosie d'une personne réelle : le démographe de la télévision est à l'œil du PO.
+- [x] Aucun sosie d'une personne réelle : le démographe est vu de dos.
 - [x] Le candidat du joueur est hors champ : seul son porte-documents sur la table, aucune main.
 - [x] Mains, visages et foules sans défaut visible à 343 px de large : les bras croisés du conseiller, les mains de la secrétaire sur son dossier.
 - [x] Aucune couleur ni aucun logo de parti, aucun drapeau ni symbole. Des personnes variées par l'âge, le corps et la coiffure.
