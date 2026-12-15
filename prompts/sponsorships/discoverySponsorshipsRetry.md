@@ -1,6 +1,6 @@
 # `discoverySponsorshipsRetry` · Les parrainages, seconde chance
 
-**À générer** : demandée par le PO le 15/12/2026, pour le mode Découverte de l'app (Mitchnsun/moi-president#703). L'app doit la lire à la place de [`discoverySponsorships`](discoverySponsorships.md) quand la carte revient en semaine 7.
+**Générée le 15/12/2026**, au premier essai, en attente de la validation du PO ; demandée pour le mode Découverte de l'app (Mitchnsun/moi-president#703), qui la lit à la place de [`discoverySponsorships`](discoverySponsorships.md) quand la carte revient en semaine 7. Elle sert telle quelle en clair et en sombre.
 
 ![Les parrainages, seconde chance](../../illustrations/sponsorships/discoverySponsorshipsRetry.webp)
 
@@ -9,11 +9,11 @@
 | Carte | `discoverySponsorships`, catégorie `sponsorships` (Parrainages), quand elle revient en semaine 7 du mode Découverte, la seconde chance après un premier refus, la semaine du dépôt (Mitchnsun/moi-president#703). Image propre à ce retour : `discoverySponsorshipsRetry` |
 | Style | Reportage dessiné |
 | Ton | Tendu mais confiant, crépuscule d'hiver |
-| Date | 2026-12-15 (fiche) |
+| Date | 2026-12-15 |
 | Outil | ChatGPT Images, modèle GPT 6.3 Astra, effort Light |
-| Format rendu | À remplir à l'export : L × H (16:9), export en 1290 × 726 px, WebP de qualité 75 |
-| Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt sera fait depuis la copie partagée dans la conversation avec Claude |
-| Première édition | À venir |
+| Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px depuis l'image partagée dans la conversation avec Claude, WebP de qualité 75, 228 Ko, sans recadrage |
+| Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
+| Première édition | La prochaine Release du kit |
 
 ## Texte de la carte
 
@@ -54,6 +54,8 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 
 Rien encore. L'image du retour change de lieu (l'Alsace, qui n'avait pas encore servi), de lumière (le crépuscule après le matin de la semaine 6) et de moment (l'équipe sur la route, plus autour de la table), pour que le joueur voie que c'est la seconde chance. Le drapeau tricolore de la mairie est permis par le gabarit pour signaler un bâtiment officiel.
 
+Le générateur a fait la mairie en pierre et en grès rose, sous le clocher du village, avec les maisons à colombages dans la rue : l'Alsace se reconnaît. La responsable de la tournée tient la chemise serrée sous le bras, les mains dans les poches, et s'est arrêtée devant le minibus plutôt qu'en marche. L'écran du téléphone du chauffeur montre un itinéraire sans nom ; les icônes de sa barre d'état ne se lisent pas.
+
 ## Essais écartés
 
 Aucun pour l'instant.
@@ -64,12 +66,12 @@ Aucune pour l'instant.
 
 ## Relecture
 
-À faire une fois l'image générée.
+Faite par Claude le 15/12/2026, à valider par le PO.
 
-- [ ] Aucun texte lisible : journaux, pancartes, enseignes, plans, tampons, écrans.
-- [ ] Aucun sosie d'une personne réelle, hors une ressemblance voulue notée plus haut.
-- [ ] Le candidat du joueur est hors champ ; toute image de lui (affiche, tract, double) n'a ni visage ni genre.
-- [ ] Mains, visages et foules sans défaut visible à 343 px de large.
-- [ ] Aucune couleur ni aucun logo de parti. Drapeaux, écharpes et Marianne seulement pour signaler un lieu ou un élu officiel. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
-- [ ] En 3:2 : rien d'important dans les 80 px du haut et du bas.
-- [ ] Lisible sur la page de l'événement, en clair et en sombre.
+- [x] Aucun texte lisible : la chemise, la carte routière, l'écran du téléphone (un tracé sans nom) et la mairie.
+- [x] Aucun sosie d'une personne réelle.
+- [x] Le candidat du joueur est hors champ : ses gants et la carte sur le tableau de bord seulement.
+- [x] Mains et visages sans défaut visible à 343 px de large : la main levée du maire a cinq doigts, celle du chauffeur tient le téléphone.
+- [x] Aucune couleur ni aucun logo de parti ; le seul drapeau, tricolore, signale la mairie. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
+- [x] En 3:2 : les visages sont sous les 80 px du haut, les gants et la carte au-dessus des 80 px du bas.
+- [ ] Lisible sur la page de l'événement, en clair et en sombre : à voir dans l'app.
