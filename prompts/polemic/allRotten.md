@@ -52,6 +52,7 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 
 ## Décisions prises sur cette image
 
+- **Le maire n'est pas « bénévole »** (PO, 15/12/2026) : le texte dit qu'il touche une indemnité de quelques centaines d'euros ; le résumé parle désormais du « maire d'un petit village », et la réponse « Assumer la formule » de « milliers de maires de petites communes » (Mitchnsun/moi-president#722). L'image n'en dépend pas.
 - **Le fichier d'origine** : partagé dans la conversation en PNG, exporté de la même façon.
 
 ## Essais écartés
