@@ -1,6 +1,6 @@
 # `communistRegimes` · Et les régimes communistes ?
 
-**Retenue par le PO le 15/12/2026**, au premier essai, avec `primeTime.webp` comme référence. Elle sert telle quelle en clair et en sombre.
+**En cours** : le premier essai a été écarté par le PO le 15/12/2026, une correction est demandée, avec `primeTime.webp` comme référence. Elle sert telle quelle en clair et en sombre.
 
 ![Et les régimes communistes ?](../../illustrations/media/communistRegimes.webp)
 
@@ -57,7 +57,7 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 
 ## Essais écartés
 
-Aucun.
+- 15/12/2026, premier essai : la caméra du fond filmait la fenêtre au lieu de la table (PO). L'image en place est cet essai, en attendant la correction.
 
 ## Retouches
 
@@ -65,7 +65,7 @@ Aucune.
 
 ## Relecture
 
-Faite par Claude ; image retenue par le PO le 15/12/2026.
+Faite par Claude sur le premier essai, écarté par le PO le 15/12/2026.
 
 - [x] Aucun texte lisible : la fiche de la journaliste et le carnet ne montrent que des traits, les livres sont sans titre.
 - [x] Aucun sosie d'une personne réelle à première vue ; la journaliste aux cheveux argentés et aux lunettes reste à l'œil du PO.
