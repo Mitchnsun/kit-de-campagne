@@ -71,7 +71,7 @@ Aucune.
 
 ## Relecture
 
-Faite et validée par le PO le 16/12/2026.
+Faite par Claude et validée par le PO le 16/12/2026, hors la lecture dans l'app.
 
 - [x] Aucun texte lisible : les pages du dossier portent des griffonnages sans lettres, l'enveloppe un cachet de cire, les classeurs et l'écran sans inscription.
 - [x] Aucun sosie d'une personne réelle.
@@ -79,6 +79,6 @@ Faite et validée par le PO le 16/12/2026.
 - [x] Mains, visages et foules sans défaut visible à 343 px de large.
 - [x] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
 - [x] En 3:2 : sans objet, l'image est en 16:9.
-- [x] Lisible sur la page de l'événement, en clair et en sombre.
+- [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app, une fois Mitchnsun/moi-president#737 mergée.
 
 Ce que la relecture a accepté : la cathédrale et les ponts couverts de la Petite France, des lieux réels que le gabarit permet ; les griffonnages des pages, qui ne forment aucun mot.
