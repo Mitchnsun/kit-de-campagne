@@ -19,7 +19,7 @@
 
 > **Les urgences fermées**
 >
-> À Saint-Dizier, en Haute-Marne, les urgences ont fermé plusieurs fois en 2025, dès le mois de mai, puis en août, faute de médecins urgentistes. Les malades étaient alors orientés vers Vitry-le-François, Bar-le-Duc ou Chaumont. Une infirmière de garde vous attend à l'entrée : « Une nuit avec nous, et vous comprendrez. »
+> À Saint-Dizier, en Haute-Marne, les urgences ont fermé plusieurs fois en 2025, dès le mois de mai, puis en août, faute de médecins urgentistes. Les malades étaient alors orientés vers Vitry-le-François, Bar-le-Duc ou Chaumont. Un infirmier de garde vous attend à l'entrée : « Une nuit avec nous, et vous comprendrez. »
 
 ## Le moment choisi
 
@@ -50,7 +50,7 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 
 ## Décisions prises sur cette image
 
-L'infirmier de garde est un homme alors que le texte de la carte dit « une infirmière » : choix du prompt, pour varier les rôles après les infirmières de Saint-Malo et de Cargèse ; gardé par le PO (16/12/2026). Toute la scène est à l'intérieur ; l'homme âgé et la jeune mère attendent sur les chaises, dans la même pièce.
+L'infirmier de garde est un homme, un choix du prompt pour varier les rôles après les infirmières de Saint-Malo et de Cargèse ; le PO l'a gardé et le texte de la carte a été passé à « un infirmier de garde » (16/12/2026). Toute la scène est à l'intérieur ; l'homme âgé et la jeune mère attendent sur les chaises, dans la même pièce.
 
 ## Essais écartés
 
