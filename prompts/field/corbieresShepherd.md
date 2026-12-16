@@ -19,7 +19,7 @@
 
 > **Des brebis contre le feu**
 >
-> À Tournissan, dans les Corbières de l'Aude, le feu d'août 2025 a parcouru près de seize mille hectares. Un an et demi plus tard, un jeune berger vous montre les friches noires où rien ne repousse vraiment. Un rapport demandé par l'État propose d'y installer des troupeaux, pour que la garrigue ne redevienne pas un tas de bois sec. « Je veux bien, dit-il. Mais qui me donne la terre ? »
+> À Tournissan, dans les Corbières de l'Aude, le feu d'août 2025 a parcouru près de seize mille hectares. Plus d'un an après, un jeune berger vous montre les friches noires où rien ne repousse vraiment. Un rapport demandé par l'État propose d'y installer des troupeaux, pour que la garrigue ne redevienne pas un tas de bois sec. « Je veux bien, dit-il. Mais qui me donne la terre ? »
 
 ## Le moment choisi
 

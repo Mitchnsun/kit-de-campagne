@@ -19,7 +19,7 @@
 
 > **Le train de Châteauroux**
 >
-> Sur le quai de la gare de Châteauroux, dans l'Indre, un étudiant attend le train pour Paris. Sur la ligne Paris-Orléans-Limoges-Toulouse, l'exploitant annonçait en 2025 à peine plus de trois trains sur quatre à l'heure, et les nouvelles rames, promises pour 2023, ne rouleront pas avant l'été 2027, si l'essai qui a déraillé en décembre ne les retarde pas encore. « Je prends toujours le train d'avant, au cas où », dit-il en montrant le panneau : quarante minutes de retard.
+> Sur le quai de la gare de Châteauroux, dans l'Indre, un étudiant attend le train pour Paris. Sur la ligne Paris-Orléans-Limoges-Toulouse, l'exploitant annonçait en 2025 à peine plus de trois trains sur quatre à l'heure, et les nouvelles rames, promises pour 2023, ne rouleront pas avant 2027. « Je prends toujours le train d'avant, au cas où », dit-il en montrant le panneau : quarante minutes de retard.
 
 ## Le moment choisi
 

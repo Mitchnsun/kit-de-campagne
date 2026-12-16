@@ -19,7 +19,7 @@
 
 > **L'autoroute tranchée**
 >
-> Au bord de l'A69, près de Castres, dans le Tarn, une agricultrice vous attend devant ce qui reste de son champ. Cinquante-trois kilomètres d'autoroute, ouverts en novembre 2026, pour gagner une vingtaine de minutes vers Toulouse, à 20,40 euros l'aller-retour : le Conseil d'État en avait rendu les autorisations définitives en juin. Les uns attendaient la route depuis des années, elle a perdu ses meilleures terres. « Et maintenant, vous allez nous dire quoi ? »
+> Au bord de l'A69, près de Castres, dans le Tarn, une agricultrice vous attend devant ce qui reste de son champ. Cinquante-trois kilomètres d'autoroute, ouverts en novembre 2026, pour gagner une vingtaine de minutes vers Toulouse, à 20,40 euros l'aller-retour : le Conseil d'État en avait rendu les autorisations définitives en juin. Certains attendaient la route depuis des années ; elle y a perdu ses meilleures terres. « Et maintenant, vous allez nous dire quoi ? »
 
 ## Le moment choisi
 

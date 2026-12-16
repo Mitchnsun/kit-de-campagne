@@ -19,7 +19,7 @@
 
 > **Le train de Limoges**
 >
-> Gare des Bénédictins, à Limoges, en Haute-Vienne, une enseignante qui fait chaque semaine le trajet vers Paris vous attend sur le quai. Sur la ligne Paris-Orléans-Limoges-Toulouse, l'exploitant annonçait en 2025 une régularité de 78 % seulement. Les rames neuves, promises pour 2023, étaient attendues en 2027 : en décembre 2026, l'une d'elles a déraillé pendant ses essais. Ce trimestre, elle a manqué deux conseils de classe.
+> Gare des Bénédictins, à Limoges, en Haute-Vienne, une enseignante qui fait chaque semaine le trajet vers Paris vous attend sur le quai. Sur la ligne Paris-Orléans-Limoges-Toulouse, l'exploitant annonçait en 2025 une régularité de 78 % seulement. Les rames neuves, promises pour 2023, sont attendues en 2027. Ce trimestre, elle a manqué deux conseils de classe.
 
 ## Le moment choisi
 
