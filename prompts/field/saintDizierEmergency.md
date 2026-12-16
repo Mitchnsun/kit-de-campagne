@@ -50,7 +50,7 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 
 ## Décisions prises sur cette image
 
-L'infirmier de garde est un homme alors que le texte de la carte dit « une infirmière » : choix du prompt, pour varier les rôles après les infirmières de Saint-Malo et de Cargèse ; le PO ne l'a pas changé. Toute la scène est à l'intérieur ; l'homme âgé et la jeune mère attendent sur les chaises, dans la même pièce.
+L'infirmier de garde est un homme alors que le texte de la carte dit « une infirmière » : choix du prompt, pour varier les rôles après les infirmières de Saint-Malo et de Cargèse ; gardé par le PO (16/12/2026). Toute la scène est à l'intérieur ; l'homme âgé et la jeune mère attendent sur les chaises, dans la même pièce.
 
 ## Essais écartés
 
