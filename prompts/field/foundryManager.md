@@ -1,8 +1,8 @@
-# `foundryManager` · Le fondeur et le maire
+# `foundryManager` · Le fondeur et la maire
 
 **Retenue par le PO le 17/12/2026**, au premier essai, avec `primeTime.webp` comme référence. Elle sert telle quelle en clair et en sombre.
 
-![Le fondeur et le maire](../../illustrations/field/foundryManager.webp)
+![Le fondeur et la maire](../../illustrations/field/foundryManager.webp)
 
 | Champ | Valeur |
 | --- | --- |
@@ -17,9 +17,9 @@
 
 ## Texte de la carte
 
-> **Le fondeur et le maire**
+> **Le fondeur et la maire**
 >
-> Votre programme baisse les impôts de production, dont la CVAE (cotisation sur la valeur ajoutée des entreprises). Dans une fonderie de trente ans d'âge, le directeur vous montre ses fours : ces impôts tombent quels que soient les bénéfices, et il hésite à investir. Le maire, à ses côtés, rappelle que sa commune vit en partie de ces recettes, que l'État remplace depuis 2023 par une fraction de TVA. « Cette fraction, c'est le contribuable qui la paie », dit-il.
+> Votre programme baisse les impôts de production, dont la CVAE (cotisation sur la valeur ajoutée des entreprises). Dans une fonderie de trente ans d'âge, le directeur vous montre ses fours : ces impôts tombent quels que soient les bénéfices, et il hésite à investir. La maire, à ses côtés, rappelle que sa commune vit en partie de ces recettes, que l'État remplace depuis 2023 par une fraction de TVA. « Cette fraction, c'est le contribuable qui la paie », dit-elle.
 
 Les réponses : promettre de lier la baisse à des engagements d'emploi et d'investissement ; défendre une baisse sans condition ; promettre à la commune une compensation intégrale et durable ; passer la journée à l'atelier avec les fondeurs.
 
@@ -52,7 +52,7 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 
 ## Décisions prises sur cette image
 
-- **Une maire dans l'image, « le maire » dans la carte** : le prompt a fait de l'élu une femme, alors que la carte dit « le maire ». En attente de la décision du PO : passer la carte à « la maire », ou régénérer l'image.
+- **Une maire** : le prompt a fait de l'élu une femme, alors que la carte disait « le maire ». Le PO a gardé l'image et passé la carte à « la maire » (Mitchnsun/moi-president#705, 17/12/2026).
 - **Les fondeurs** au four portent leurs protections et restent au fond, de dos.
 
 ## Essais écartés
