@@ -54,7 +54,7 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 
 - **La centrale à l'horizon**, derrière les vignes givrées : ce que la France vend à ses voisins est dans la fenêtre, sans un chiffre.
 - **Un ancien agent blanc, sa femme d'origine ivoirienne** (PO, 17/12/2026) : changé avant la génération, pour ne pas répéter un personnage martiniquais (`borderCommuter`).
-- **Sa femme au fourneau**, de dos, écoute : c'est sa maison, pas un rôle de service ; à surveiller avec le PO.
+- **Sa femme au fourneau**, de dos, écoute : c'est sa maison, pas un rôle de service ; gardée par le PO (17/12/2026).
 
 ## Essais écartés
 

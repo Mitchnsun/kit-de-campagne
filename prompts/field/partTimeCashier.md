@@ -54,7 +54,7 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 
 - **Le planning** ne montre que des cases grises, sans heure ni nom : les vingt-quatre heures se devinent sans chiffre.
 - **Le collègue à temps plein** part dans la réserve avec son transpalette : les heures qu'on lui réserve sont dans l'image, de dos.
-- **La caissière en blanc, le collègue racisé dans un rôle de manutention** : il est le salarié à qui vont les heures supplémentaires, pas une figure de service seule.
+- **La caissière en blanc, le collègue racisé dans un rôle de manutention** : il est le salarié à qui vont les heures supplémentaires, pas une figure de service seule. Gardée par le PO (17/12/2026).
 
 ## Essais écartés
 

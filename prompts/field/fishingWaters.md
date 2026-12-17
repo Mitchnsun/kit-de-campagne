@@ -54,7 +54,7 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 
 - **Boulogne-sur-Mer** se lit à la haute ville et au dôme de la basilique au-dessus du port, sans aucun nom.
 - **L'équipage** ramende le filet et enroule les amarres sans regarder le lecteur : le bateau dont il demande où il ira.
-- **La coque bleu, blanc, rouge** du chalutier : les couleurs d'une coque de pêche, pas d'un parti ; à surveiller avec le PO.
+- **La coque bleu, blanc, rouge** du chalutier : les couleurs d'une coque de pêche, pas d'un parti ; gardée par le PO (17/12/2026).
 
 ## Essais écartés
 
