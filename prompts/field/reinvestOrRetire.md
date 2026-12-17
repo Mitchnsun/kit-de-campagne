@@ -1,0 +1,77 @@
+# `reinvestOrRetire` · La gérante qui n'a plus rien à acheter
+
+**Retenue par le PO le 17/12/2026**, au premier essai, avec `primeTime.webp` comme référence. Elle sert telle quelle en clair et en sombre.
+
+![La gérante qui n'a plus rien à acheter](../../illustrations/field/reinvestOrRetire.webp)
+
+| Champ | Valeur |
+| --- | --- |
+| Carte | `reinvestOrRetire`, catégorie `field` (Rencontre), poids 0,3, campagne officielle : tirée quand le programme adopté tient `reinvestedProfitTax` (`conditions.programmeHas`, l'événement de la mesure phare de la droite souverainiste, Mitchnsun/moi-president#705, PO, 15/12/2026) |
+| Style | Reportage dessiné, trait de `primeTime` |
+| Ton | Ironique et serein, un après-midi d'automne dans le Jura, la sciure dans la lumière |
+| Date | 2026-12-17 |
+| Outil | ChatGPT Images, modèle GPT 6.3 Astra, effort Light |
+| Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px depuis l'image partagée dans la conversation avec Claude, WebP de qualité 75, 195 Ko, sans recadrage |
+| Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
+| Première édition | La prochaine Release qui suit le merge de la PR #735 de l'app |
+
+## Texte de la carte
+
+> **La gérante qui n'a plus rien à acheter**
+>
+> Votre programme divise l'impôt sur les sociétés (l'impôt payé par les entreprises sur leurs bénéfices) par deux sur les bénéfices réinvestis en France. Dans son atelier, la gérante d'une menuiserie de huit salariés vous montre ses machines, toutes récentes : elle paie aujourd'hui 15 % sur les premiers 42 500 € de son bénéfice, 25 % au-delà. « Je n'ai plus rien à acheter, et dans deux ans je veux vendre ou transmettre. Votre mesure aide celui qui investit, pas celle qui a déjà investi et qui s'en va ? »
+
+Les réponses : défendre la mesure : l'avantage va à qui investit ; promettre d'y ajouter les embauches ; proposer un traitement de faveur pour la transmission ; passer l'après-midi dans l'atelier ; répondre que la mesure sera ajustée après concertation avec les artisans.
+
+## Le moment choisi
+
+Une menuiserie d'un village du Jura, un après-midi d'automne : machines neuves, piles de planches d'épicéa, la sciure dans la lumière et, par la grande porte, les sapins et une crête calcaire dans la brume. Le candidat est hors champ : seulement son masque à poussière sur l'établi. À gauche, la gérante, la fin de la cinquantaine, cheveux blancs ras, crayon de menuisier à l'oreille, s'appuie sur la scie et regarde le candidat, ironique : et celle qui a déjà investi et qui s'en va ? À droite, un menuisier ponce un bâti de porte, l'entreprise qu'elle veut transmettre. L'image laisse ouvertes la défense de la mesure, les embauches, la transmission et l'après-midi à l'atelier.
+
+## Prompt complet
+
+Dans une nouvelle conversation, avec [`primeTime.webp`](../../illustrations/media/primeTime.webp) comme seule image de référence :
+
+```
+Use the attached image as the style reference and copy its drawing: a realistic reportage drawing made on the spot for a newspaper, with quick, nervous pencil lines, often drawn twice, ink hatching in the shadows, transparent watercolour washes that spill a little over the lines, and the warm paper showing through. Take from the reference its line, its washes and its paper, not the finish of the presenter's face, which is the most finished and almost photographic part of it: every face here stays a drawing. Not the same scene and not the same people: never reuse the face or the hair of the woman in the reference.
+Like in the reference, the setting can be full when the story needs it, with the things that say where we are and what is happening, but each one is sketched with a few pencil lines and a light wash, never rendered or finished, and the drawing gets looser and paler towards the edges until it fades into the bare paper.
+This must look like a drawing made by hand on paper by a press illustrator, halfway between a quick sketch and a realistic picture: never a photograph, a film poster or a digital painting, and never a cartoon, a comic strip, a caricature or a children's book illustration. Continuous lines, never dotted or dashed outlines; the fine mottled grain of the reference is welcome, as long as the pencil lines and the washes stay clearly visible under it, but never a heavy texture, an oil-paint look or a hatching filter laid over a finished picture; no glossy highlights, no smooth gradients, in the sky and on the walls too. Colour can be rich in places, on a piece of clothing, a light or a flag, but it stays transparent and within the palette below. The fade into the paper at the edges stays narrow, without a wide white margin. No blur and no depth-of-field effect: everything, the foreground included, is drawn sharp, like a sketch made on the spot.
+People are drawn from life with realistic anatomy and proportions: each face is drawn with the same visible pencil and ink lines, hatching and transparent washes as the clothes and the room, looser and sketchier than the presenter's face in the reference, with realistic features but never photographic (no photographic skin, no smooth shading, no airbrushed or digital-painting look). Expressions stay natural and restrained, even in laughter or tears: no exaggerated grins, no wide-open mouths full of teeth, no rubbery or cartoonish faces.
+
+Editorial illustration, landscape 16:9 (1536 × 864 px), the scene filling the frame, with only a light fade into the paper at the edges. A joinery workshop in a village of the Jura mountains, in the east of France, in 2027, on an afternoon in autumn: a bright timber-framed workshop with new woodworking machines, a panel saw and a CNC router, stacks of spruce boards, fine sawdust in the air catching the light, and, through the wide open door, a meadow, dark fir forests and a misty limestone ridge. The player's candidate stays off-camera: in the foreground, on a workbench, only the candidate's plain dust mask, no hand or arm of theirs visible. In the left third, the main character, the manager of the joinery, a woman in her late fifties of Jura stock, lean and tall, with short cropped white hair, sharp features, a carpenter's pencil behind her ear and a plain canvas work apron over a flannel shirt, leans on the panel saw with one hand and looks at the viewer with a frank, ironic, questioning look, as if asking "and me, who has already invested and is leaving?", her face above mid-height. In the right third, a little behind, a joiner in his early thirties of Malian descent, heavy-set, with a short beard and ear defenders around his neck, sands a door frame and looks at it, not at anyone. Only the manager looks at the viewer. Each person's body ends only at the edge of the picture or behind an object or another person: never in the middle of the drawing, no legs or body fading into blank paper or stopping on nothing.
+
+Style: Reportage drawing made on the spot, like a press illustrator or courtroom sketch artist: pencil and ink with loose watercolour washes, lively unfinished lines, white paper showing through.
+
+Palette: navy #13203F, vellum #F5EFE1, gold #A9802A, brick #B5523B, ochre #D9A441, sage #8FA58A, slate #5E7186, sand #DCC8A4, warm grey #8C8279; use 4 to 6 of them, subtle warm paper grain.
+
+Tone: observant and warm, the golden autumn light and the sawdust against the dark firs outside, a lucid question about passing on the firm.
+
+Constraints: realistic proportions, natural expressions, never cartoonish or caricatured faces, drawn like the rest of the illustration and never photographic; people of varied ages, genders, origins and body types (heavy, stocky, round, tall, short, wiry, not only slim), each with a distinct face and haircut (no two people alike), drawn with respect and never as a joke; each person's age, build and look plausible for their job and the scene (working people of working age), no stereotype tying an origin or a gender to a role, and no person of colour shown alone in a featured service or deferential role; anatomically correct hands with exactly five fingers, few hands visible, the others in pockets, behind objects or out of frame; no readable text anywhere (no sign, label or machine brand with words; the boards, the aprons and the machines stay unreadable); no captions or speech bubbles; no logos or political party colours; no recognisable real person, no lookalike of a real politician; no explicit violence; no photographic rendering, no blur or bokeh, no dotted outlines, no heavy texture or hatching filter over a finished picture (the fine grain of the reference is fine), no oil-paint texture, no wide white margin or frame (a light fade into the paper at the edges is fine).
+
+Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and the bottom 80 px free of anything important (faces, hands, the main action): they will be cropped.
+```
+
+## Décisions prises sur cette image
+
+- **Les machines neuves** (la commande numérique, la scie) disent ce qu'elle a déjà investi ; par la grande porte, les sapins et la crête calcaire du Jura.
+- **Le menuisier qui ponce** est l'entreprise qu'elle veut transmettre, sans regarder le lecteur.
+- **Les cheveux courts et blancs** de la gérante : le PO note que ce type de personnage revient souvent (17/12/2026) ; les prompts suivants varient les coiffures des femmes de cet âge.
+
+## Essais écartés
+
+Aucun.
+
+## Retouches
+
+Aucune.
+
+## Relecture
+
+Faite par Claude le 17/12/2026 sur l'image envoyée, l'image retenue par le PO le même jour.
+
+- [x] Aucun texte lisible : ni sur les machines, ni sur le masque.
+- [x] Aucun sosie d'une personne réelle.
+- [x] Le candidat du joueur est hors champ : seulement son masque à poussière sur l'établi.
+- [x] Mains, visages et foules sans défaut visible à 343 px de large : la main de la gérante sur la scie, les deux mains du menuisier sur la cale à poncer et le bâti.
+- [x] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
+- [x] Image en 16:9, sans recadrage.
+- [x] Lisible sur la page de l'événement, en clair et en sombre.
