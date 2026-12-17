@@ -1,6 +1,6 @@
 {
   "id": "housingAid",
-  "retrievedOn": "2026-12-01",
+  "retrievedOn": "2026-12-16",
   "sources": [
     {
       "producer": "SDES",
@@ -18,11 +18,6 @@
       "publishedOn": "2014-11-01"
     },
     {
-      "producer": "CGEDD",
-      "publication": "Test de l’effet haussier de la partie progressive par rapport au loyer du barème des aides personnelles au logement",
-      "publishedOn": "2020-08-01"
-    },
-    {
       "producer": "Insee",
       "publication": "L’hébergement des sans-domicile en 2012, Insee Première n° 1455",
       "publishedOn": "2013-07-02"
@@ -31,6 +26,11 @@
       "producer": "Assemblée nationale",
       "publication": "Rapport n° 1996 sur le projet de loi de finances pour 2026, annexe n° 5 : Cohésion des territoires, logement et hébergement d'urgence",
       "publishedOn": "2025-10-23"
+    },
+    {
+      "producer": "Ministère chargé du Logement (DGALN-DHUP)",
+      "publication": "Les aides personnelles au logement, Bilan 2022",
+      "publishedOn": "2023-09-28"
     }
   ],
   "headline": {
@@ -156,6 +156,64 @@
         "2026": "projection"
       },
       "points": [["2026", 203000]]
+    },
+    {
+      "id": "meanRentAl",
+      "frequency": "annual",
+      "unit": "euro",
+      "points": [
+        ["2001", 343],
+        ["2002", 351],
+        ["2003", 363],
+        ["2004", 380],
+        ["2005", 395],
+        ["2006", 413],
+        ["2007", 425],
+        ["2008", 424],
+        ["2009", 435],
+        ["2010", 443],
+        ["2011", 472],
+        ["2012", 452],
+        ["2013", 458],
+        ["2014", 461],
+        ["2015", 454],
+        ["2016", 449],
+        ["2017", 452],
+        ["2018", 443],
+        ["2019", 456],
+        ["2020", 469],
+        ["2021", 472],
+        ["2022", 473]
+      ]
+    },
+    {
+      "id": "meanRentApl",
+      "frequency": "annual",
+      "unit": "euro",
+      "points": [
+        ["2001", 259],
+        ["2002", 266],
+        ["2003", 275],
+        ["2004", 284],
+        ["2005", 291],
+        ["2006", 300],
+        ["2007", 307],
+        ["2008", 310],
+        ["2009", 318],
+        ["2010", 329],
+        ["2011", 333],
+        ["2012", 340],
+        ["2013", 348],
+        ["2014", 355],
+        ["2015", 361],
+        ["2016", 363],
+        ["2017", 364],
+        ["2018", 366],
+        ["2019", 368],
+        ["2020", 373],
+        ["2021", 378],
+        ["2022", 381]
+      ]
     }
   ],
   "breakdowns": [
@@ -170,6 +228,51 @@
         ["taxAdvantages", 16.423],
         ["rateAdvantages", 3.304],
         ["operatingSubsidies", 0.226]
+      ]
+    },
+    {
+      "id": "rentRatioAll",
+      "unit": "percent",
+      "period": "2022-06",
+      "values": [
+        ["under50", 0.2],
+        ["from50to75", 4.8],
+        ["from75to100", 18.5],
+        ["from100to125", 25.5],
+        ["from125to150", 20.6],
+        ["from150to175", 13.8],
+        ["from175to200", 8.5],
+        ["over200", 8.2]
+      ]
+    },
+    {
+      "id": "rentRatioAl",
+      "unit": "percent",
+      "period": "2022-06",
+      "values": [
+        ["under50", 0.2],
+        ["from50to75", 1.4],
+        ["from75to100", 7.2],
+        ["from100to125", 17.7],
+        ["from125to150", 23.5],
+        ["from150to175", 20.6],
+        ["from175to200", 14.4],
+        ["over200", 15.0]
+      ]
+    },
+    {
+      "id": "rentRatioApl",
+      "unit": "percent",
+      "period": "2022-06",
+      "values": [
+        ["under50", 0.3],
+        ["from50to75", 8.4],
+        ["from75to100", 30.5],
+        ["from100to125", 33.9],
+        ["from125to150", 17.4],
+        ["from150to175", 6.4],
+        ["from175to200", 2.1],
+        ["over200", 1.0]
       ]
     }
   ]
