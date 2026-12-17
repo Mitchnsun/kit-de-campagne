@@ -1,6 +1,6 @@
 # `citizenByLot` · La tirée au sort
 
-**Retenue par le PO le 17/12/2026**, au premier essai, avec `primeTime.webp` comme référence. Elle sert telle quelle en clair et en sombre.
+**Retenue par le PO le 17/12/2026**, au premier essai du second prompt, avec `primeTime.webp` comme référence. Elle sert telle quelle en clair et en sombre.
 
 ![La tirée au sort](../../illustrations/institutions/citizenByLot.webp)
 
