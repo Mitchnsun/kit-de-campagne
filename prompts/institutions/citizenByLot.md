@@ -59,7 +59,7 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 
 ## Essais écartés
 
-- Aucune image écartée, mais le premier prompt, avec un vélo et un casque, a été changé avant d'être retenu (le générateur les dessinait mal).
+- Les essais du premier prompt, où elle tenait son vélo, un casque accroché au sac : le générateur dessinait mal le guidon et le casque (PO, 17/12/2026). Le prompt ci-dessus est le second.
 
 ## Retouches
 
