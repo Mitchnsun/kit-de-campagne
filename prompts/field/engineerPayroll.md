@@ -19,9 +19,9 @@
 
 > **La dirigeante du bureau d'études**
 >
-> Votre programme supprime les exonérations patronales (les cotisations que l'employeur ne paie pas) sur les salaires de 2 à 3,5 Smic. Dans un bureau d'études de quarante personnes, la dirigeante vous montre sa masse salariale : ses ingénieurs se situent justement dans cette tranche. « Vous appelez ça une exonération inutile ; pour moi, c'est le prix d'un ingénieur de plus ou de moins. » Ses collaboratrices et collaborateurs écoutent, un peu inquiets.
+> Votre programme supprime les exonérations patronales (les cotisations que l'employeur ne paie pas) sur les salaires de 2 à 3,5 fois le Smic (le salaire minimum). Dans un bureau d'études de quarante personnes, la dirigeante vous montre sa masse salariale : ses ingénieurs se situent justement dans cette tranche. « Vous appelez ça une exonération inutile ; pour moi, c'est le prix d'un ingénieur de plus ou de moins. » Ses collaboratrices et collaborateurs écoutent, un peu inquiets.
 
-Les réponses : proposer de garder l'exonération pour les entreprises industrielles exposées ; défendre la mesure telle quelle : l'argent public n'a pas à subventionner ces salaires ; proposer une suppression étalée sur plusieurs années ; passer la matinée avec les ingénieurs de son équipe.
+Les réponses : proposer de garder l'exonération pour les entreprises industrielles exposées ; défendre la mesure telle quelle : l'argent public n'a pas à subventionner ces salaires ; proposer une suppression étalée sur plusieurs années ; passer la matinée avec les ingénieurs de son équipe ; répondre que vous mesurerez l'effet sur l'emploi avant de trancher.
 
 ## Le moment choisi
 

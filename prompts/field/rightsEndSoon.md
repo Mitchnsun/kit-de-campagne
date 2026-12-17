@@ -19,9 +19,9 @@
 
 > **Les droits qui se terminent**
 >
-> Votre programme annule les réformes de l'assurance chômage. Devant une agence France Travail, un ouvrier de 44 ans, licencié de son usine il y a dix-huit mois, sort son courrier : ses droits se terminent ce mois-ci. Avant la réforme de 2023, ils auraient pu durer jusqu'à vingt-quatre mois. Il n'a trouvé que des offres à une heure de route et à mi-temps. « Six mois de plus, ça me laisse le temps de trouver quelque chose de correct. »
+> Votre programme annule les réformes de l'assurance chômage. Devant une agence France Travail (l'ex-Pôle emploi), un ouvrier de 44 ans, licencié de son usine il y a dix-huit mois, sort son courrier : ses droits se terminent ce mois-ci. Avant la réforme de 2023, ils auraient pu durer jusqu'à vingt-quatre mois. Il n'a trouvé que des offres à une heure de route et à mi-temps. « Six mois de plus, ça me laisse le temps de trouver quelque chose de correct. »
 
-Les réponses : promettre le retour aux règles d'avant, pour tous ; promettre de rétablir la durée pour les chômeurs en formation ou en reconversion ; proposer une cotisation plus forte pour les entreprises qui abusent des contrats courts ; attendre l'ouvrier à la sortie de l'agence et l'écouter jusqu'au bout.
+Les réponses : promettre le retour aux règles d'avant, pour tous ; promettre de rétablir la durée pour les chômeurs en formation ou en reconversion ; proposer une cotisation plus forte pour les entreprises qui abusent des contrats courts ; attendre l'ouvrier à la sortie de l'agence et l'écouter jusqu'au bout ; promettre un réexamen des règles avec les partenaires sociaux, sans rien trancher aujourd'hui.
 
 ## Le moment choisi
 

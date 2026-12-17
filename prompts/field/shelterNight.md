@@ -19,9 +19,9 @@
 
 > **La nuit du 115**
 >
-> Votre programme ouvre plus largement le titre de séjour. Dans le centre d'appel du 115, le numéro de l'hébergement d'urgence, une écoutante de nuit vous montre sa liste : des familles sans solution, des enfants parmi elles. Fin août 2026, au moins 2 355 enfants restaient sans hébergement après l'appel de leurs parents au 115. Parmi les personnes qu'elle a logées, certaines travaillent sans papiers : régularisées, elles pourraient louer et libérer une place. D'autres viennent d'arriver. « Vous libérez des lits d'un côté. Mais si l'on accueille plus, qui ouvre les places de l'autre ? »
+> Votre programme ouvre plus largement le titre de séjour. Dans le centre d'appel du 115, le numéro de l'hébergement d'urgence, une écoutante de nuit vous montre sa liste : des familles sans solution, des enfants parmi elles. Dans la nuit du 18 au 19 août 2026, au moins 2 355 enfants sont restés sans hébergement après l'appel de leurs parents au 115. Parmi les personnes qu'elle a logées, certaines travaillent sans papiers : régularisées (autorisées à séjourner en France), elles pourraient louer et libérer une place. D'autres viennent d'arriver. « Vous libérez des lits d'un côté. Mais si l'on accueille plus, qui ouvre les places de l'autre ? »
 
-Les réponses : défendre votre mesure : régulariser, c'est sortir des gens de l'hébergement ; promettre d'ouvrir des places d'hébergement avant d'élargir l'accueil ; promettre de régulariser d'abord celles et ceux qui travaillent ; passer la nuit au standard avec elle.
+Les réponses : défendre votre mesure : régulariser, c'est sortir des gens de l'hébergement ; promettre d'ouvrir des places d'hébergement avant d'élargir l'accueil ; promettre de régulariser d'abord celles et ceux qui travaillent ; passer la nuit au standard avec elle ; promettre un plan d'hébergement d'urgence, à bâtir avec l'État, les départements et les associations.
 
 ## Le moment choisi
 

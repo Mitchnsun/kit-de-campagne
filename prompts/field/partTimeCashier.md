@@ -19,9 +19,9 @@
 
 > **Les heures des autres**
 >
-> Votre programme exonère de charges et d'impôt les heures au-delà de 1 607 heures par an. Dans un supermarché, une caissière à temps partiel vous montre son planning : vingt-quatre heures par semaine, elle n'approchera jamais ce seuil. Son collègue à temps plein enchaîne les heures supplémentaires, et le gérant les lui réserve. « Pour lui, c'est du net en plus. Pour moi, rien ; et je demande des heures depuis deux ans. »
+> Votre programme exonère de charges et d'impôt les heures au-delà de 1 607 heures par an (la durée légale annuelle d'un temps plein). Dans un supermarché, une caissière à temps partiel vous montre son planning : vingt-quatre heures par semaine, elle n'approchera jamais ce seuil. Son collègue à temps plein enchaîne les heures supplémentaires, et le gérant les lui réserve. « Pour lui, c'est du net en plus. Pour moi, rien ; et je demande des heures depuis deux ans. »
 
-Les réponses : défendre l'exonération pour celles et ceux qui font des heures ; promettre de mieux payer les heures complémentaires des temps partiels ; proposer que l'exonération ne joue qu'après avoir offert les heures aux temps partiels du magasin ; défendre le travail qui paie : plus d'heures, plus de revenu pour toutes et tous.
+Les réponses : défendre l'exonération pour celles et ceux qui font des heures ; promettre de mieux payer les heures complémentaires (en plus de leur contrat) des temps partiels ; proposer que l'exonération ne joue qu'après avoir offert les heures aux temps partiels du magasin ; défendre le travail qui paie : plus d'heures, plus de revenu pour toutes et tous ; promettre d'examiner la situation des temps partiels dans une prochaine loi sur le travail.
 
 ## Le moment choisi
 

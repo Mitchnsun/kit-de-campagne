@@ -21,7 +21,7 @@
 >
 > Votre programme veut réquisitionner les logements vacants. Dans une grande ville, une retraitée de 71 ans vous accueille dans l'appartement de sa mère, vide depuis deux ans : elle n'a pas de quoi le rénover et compte le vendre un jour pour ses petits-enfants. « C'est tout ce qu'il me reste d'elle. » Au palier, une mère seule avec deux enfants, inscrite depuis des années pour un logement social, a entendu la conversation.
 
-Les réponses : défendre la réquisition de tous les logements vacants, sans exception ; promettre de ne viser que les sociétés et les propriétaires de plusieurs logements ; proposer de rénover à nos frais contre un bail de longue durée ; les recevoir toutes les deux ensemble, devant la presse locale.
+Les réponses : défendre la réquisition de tous les logements vacants, sans exception ; promettre de ne viser que les sociétés et les propriétaires de plusieurs logements ; proposer de rénover aux frais de l'État contre un bail de longue durée ; les recevoir toutes les deux ensemble, devant la presse locale ; promettre un plan logement et une concertation avec les propriétaires avant toute réquisition.
 
 ## Le moment choisi
 

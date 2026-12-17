@@ -19,9 +19,9 @@
 
 > **La patrouille de nuit**
 >
-> Votre programme interdit les tasers, les grenades de désencerclement et les LBD (lanceurs de balles de défense) à la police du quotidien. Dans un commissariat de banlieue, avant la patrouille de nuit, un brigadier-chef de 52 ans, qui a connu la police de proximité avant 2003, vous demande de l'écouter. Il ne défend pas ces armes pour le plaisir : « Si un homme sort un couteau devant moi, je fais quoi, j'attends les renforts ? » Dans le quartier, des habitants se souviennent des blessés que ces armes ont laissés.
+> Votre programme interdit les tasers, les grenades de désencerclement (qui éloignent un groupe qui entoure un agent) et les LBD (lanceurs de balles de défense) à la police du quotidien. Dans un commissariat de banlieue, avant la patrouille de nuit, un brigadier-chef de 52 ans, qui a connu la police de proximité avant 2003, vous demande de l'écouter. Il ne défend pas ces armes pour le plaisir : « Si un homme sort un couteau devant moi, je fais quoi, j'attends les renforts ? » Dans le quartier, des habitants se souviennent des blessés que ces armes ont laissés.
 
-Les réponses : défendre l'interdiction, la police de proximité marche avec moins d'armes ; promettre une arme non létale réservée au danger de mort ; promettre deux ans de formation et des effectifs avant de retirer les armes ; proposer d'accompagner la patrouille pour écrire la doctrine avec les agents.
+Les réponses : défendre l'interdiction : la police de proximité marche avec moins d'armes ; promettre une arme non létale réservée au danger de mort ; promettre deux ans de formation et des effectifs avant de retirer les armes ; proposer d'accompagner la patrouille pour écrire la doctrine avec les agents ; promettre une concertation entre police, élus et habitants avant toute décision.
 
 ## Le moment choisi
 

@@ -19,9 +19,9 @@
 
 > **La maire sans zone commerciale**
 >
-> Votre programme donne aux collectivités une autonomie fiscale. Dans une commune de montagne, la maire vous montre son budget : peu d'entreprises, peu de foyers imposables, une école et une route à déneiger. « L'autonomie fiscale, c'est parfait pour la commune d'à côté, avec sa zone commerciale. Et moi ? » La Constitution prévoit déjà des dispositifs de péréquation (le partage des ressources entre collectivités riches et pauvres) ; elle ne dit pas qui les finance.
+> Votre programme donne aux collectivités (communes, départements, régions) une autonomie fiscale : elles décideraient elles-mêmes d'une part de leurs impôts. Dans une commune de montagne, la maire vous montre son budget : peu d'entreprises, peu de foyers imposables, une école et une route à déneiger. « L'autonomie fiscale, c'est parfait pour la commune d'à côté, avec sa zone commerciale. Et moi ? » La Constitution prévoit déjà des dispositifs de péréquation (le partage des ressources entre collectivités riches et pauvres) ; elle ne dit pas qui les finance.
 
-Les réponses : promettre de renforcer la péréquation en même temps que l'autonomie ; défendre l'autonomie : une collectivité doit pouvoir décider de ses ressources ; proposer de commencer par les collectivités volontaires ; passer la journée dans sa commune avec ses habitants.
+Les réponses : promettre de renforcer la péréquation en même temps que l'autonomie ; défendre l'autonomie : une collectivité doit pouvoir décider de ses ressources ; proposer de commencer par les collectivités volontaires ; passer la journée dans sa commune avec ses habitants ; répondre que l'autonomie se construira avec les associations d'élus.
 
 ## Le moment choisi
 

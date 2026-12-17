@@ -19,9 +19,9 @@
 
 > **Le viticulteur et le Mercosur**
 >
-> Votre programme refuse l'accord entre l'Union européenne et le Mercosur. Dans un village viticole, un viticulteur de 50 ans, qui exporte une partie de ses bouteilles, vous parle sans détour. La Commission européenne présente l'accord comme la fin des droits de douane des pays du Mercosur sur les vins et les spiritueux. Ses voisins éleveurs ont raison de s'inquiéter, dit-il. « Mais moi, votre refus, c'est moi qui le paie. »
+> Votre programme refuse l'accord entre l'Union européenne et le Mercosur (Brésil, Argentine, Uruguay, Paraguay). Dans un village viticole, un viticulteur de 50 ans, qui exporte une partie de ses bouteilles, vous parle sans détour. La Commission européenne présente l'accord comme la fin des droits de douane des pays du Mercosur sur les vins et les spiritueux. Ses voisins éleveurs ont raison de s'inquiéter, dit-il. « Mais moi, votre refus, c'est moi qui le paie. »
 
-Les réponses : promettre de rouvrir la négociation, avec des normes identiques et l'accès aux marchés pour le vin ; proposer d'accepter l'accord pour les vins et les spiritueux, pas pour la viande et la volaille ; défendre le refus de l'accord sans exception : on ne choisit pas qui paie la concurrence ; proposer de réunir viticulteurs et éleveurs de la commune pour en parler.
+Les réponses : promettre de rouvrir la négociation, avec les mêmes normes de production que chez nous et l'accès aux marchés pour le vin ; proposer d'accepter l'accord pour les vins et les spiritueux, pas pour la viande et la volaille ; défendre le refus de l'accord sans exception : on ne choisit pas qui paie la concurrence ; proposer de réunir viticulteurs et éleveurs de la commune pour en parler ; promettre de défendre les intérêts des deux filières à Bruxelles.
 
 ## Le moment choisi
 

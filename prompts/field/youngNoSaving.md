@@ -19,9 +19,9 @@
 
 > **Cinq cents euros, et après ?**
 >
-> Votre programme verse 500 euros de l'État à chaque jeune dès son premier emploi, sur une épargne retraite. À la sortie d'une mission locale, un livreur de vingt-quatre ans, en contrats courts, vous écoute puis hausse les épaules. « Ces 500 euros, d'accord. Mais après, je mets quoi dedans ? Ceux qui ont de quoi mettre de côté, ce n'est pas des gens comme moi. »
+> Votre programme verse 500 euros de l'État à chaque jeune dès son premier emploi, sur une épargne retraite, un compte dont l'argent est placé jusqu'à la retraite. À la sortie d'une mission locale (le lieu qui accompagne les 16-25 ans vers l'emploi), un livreur de vingt-quatre ans, en contrats courts, vous écoute puis hausse les épaules. « Ces 500 euros, d'accord. Mais après, je mets quoi dedans ? Ceux qui ont de quoi mettre de côté, ce n'est pas des gens comme moi. »
 
-Les réponses : promettre un versement plus fort de l'État pour les petits salaires ; défendre une épargne libre, sans obligation ; proposer une inscription automatique, dont on peut sortir ; passer un après-midi avec des jeunes en contrats courts pour regarder leur budget.
+Les réponses : promettre un versement plus fort de l'État pour les petits salaires ; défendre une épargne libre, sans obligation ; proposer une inscription automatique, dont on peut sortir ; passer un après-midi avec des jeunes en contrats courts pour regarder leur budget ; promettre un bilan du dispositif après deux ans, pour l'ajuster si besoin.
 
 ## Le moment choisi
 

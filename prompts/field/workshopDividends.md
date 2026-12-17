@@ -19,9 +19,9 @@
 
 > **L'atelier de douze salariés**
 >
-> Votre programme veut qu'un euro de dividende (la part des bénéfices versée aux propriétaires) s'accompagne d'un euro de participation ou d'intéressement (des primes versées aux salariés selon les résultats) dès dix salariés. Dans un atelier de menuiserie de douze personnes, la dirigeante vous explique qu'elle se verse un petit salaire et le complète par ses dividendes, les années où l'atelier gagne de l'argent. Aujourd'hui, la participation n'est obligatoire qu'à partir de cinquante salariés. « Mes ouvriers, je les paie. Et vous voulez que je les paie une seconde fois ? »
+> Votre programme veut qu'un euro de dividende (la part des bénéfices versée aux propriétaires) s'accompagne d'un euro de participation ou d'intéressement (des primes versées aux salariés selon les résultats) dès dix salariés. Dans un atelier de menuiserie de douze personnes, la dirigeante vous explique qu'elle se verse un petit salaire et le complète par ses dividendes, les années où l'atelier gagne de l'argent. Aujourd'hui, la participation n'est obligatoire qu'à partir de cinquante salariés ; entre onze et quarante-neuf, depuis 2025, une entreprise bénéficiaire doit seulement choisir l'un des dispositifs de partage (participation, intéressement ou prime). « Mes ouvriers, je les paie. Et vous voulez que je les paie une seconde fois ? »
 
-Les réponses : rappeler qu'un dividende ne remplace pas un salaire, et compter sa paie dans le calcul ; défendre la règle telle quelle : un euro de dividende, un euro pour les salariés ; s'engager à n'appliquer la règle qu'à partir de cinquante salariés ; demander aux salariés de l'atelier ce qu'ils en pensent.
+Les réponses : rappeler qu'un dividende ne remplace pas un salaire, et compter sa paie dans le calcul ; défendre la règle telle quelle : un euro de dividende, un euro pour les salariés ; s'engager à n'appliquer la règle qu'à partir de cinquante salariés ; demander aux salariés de l'atelier ce qu'ils en pensent ; répondre que les modalités seront discutées avec les organisations patronales et syndicales.
 
 ## Le moment choisi
 

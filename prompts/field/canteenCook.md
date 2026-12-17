@@ -21,7 +21,7 @@
 >
 > Votre programme maintient l'aide à l'Ukraine pendant six mois, puis l'arrête, tout en continuant de former des soldats ukrainiens. À la fin d'une réunion publique, la cuisinière de la cantine de l'école, née en Ukraine et installée en France depuis des années, vous attend près de la sortie. Son mari est mobilisé. « Six mois, et après ? Vous me dites que vous formez des soldats. Avec quoi vont-ils se battre ? » Derrière elle, un retraité de la salle grommelle que cet argent aurait pu servir ici.
 
-Les réponses : promettre de pousser nos partenaires européens à prendre le relais ; défendre le délai de six mois, sans le prolonger ; prendre le temps de lui répondre, en toute franchise ; promettre de réclamer une négociation avant la fin des six mois.
+Les réponses : promettre de pousser nos partenaires européens à prendre le relais ; défendre le délai de six mois, sans le prolonger ; prendre le temps de lui répondre, en toute franchise ; promettre de réclamer une négociation avant la fin des six mois ; répondre que la situation sera réévaluée avant l'échéance.
 
 ## Le moment choisi
 

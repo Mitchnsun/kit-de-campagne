@@ -21,7 +21,7 @@
 >
 > Une agricultrice des Deux-Sèvres, opposée aux réserves d'eau agricoles, vous attend à la sortie d'une réunion. Le 25 mars 2023, à Sainte-Soline, une manifestation interdite par la préfecture depuis le 17 mars a tourné à l'affrontement. La Défenseure des droits a recensé deux cents manifestantes et manifestants blessés, dont au moins quarante gravement, et quarante-sept gendarmes, et elle a relevé des manquements dans le maintien de l'ordre. Elle a vu les images des deux côtés. « Je suis contre cette réserve. Mon voisin irrigue, et je lui dois de lui dire en face. Alors : vous condamnez, oui ou non ? »
 
-Les réponses : condamner toutes les violences, celles des manifestantes et manifestants comme celles des forces de l'ordre ; réclamer une enquête indépendante sur la journée, pour les blessés des deux côtés ; défendre la désobéissance civile sans violence, pas les coups portés aux gendarmes ; proposer un débat public sur le partage de l'eau, ouvert à toutes les parties.
+Les réponses : condamner toutes les violences, celles des manifestantes et manifestants comme celles des forces de l'ordre ; demander que la décision de la Défenseure des droits ait des suites, pour les blessés des deux côtés ; défendre la désobéissance civile sans violence, pas les coups portés aux gendarmes ; proposer un débat public sur le partage de l'eau, ouvert à toutes les parties.
 
 ## Le moment choisi
 

@@ -19,9 +19,9 @@
 
 > **La gérante qui n'a plus rien à acheter**
 >
-> Votre programme divise l'impôt sur les sociétés par deux sur les bénéfices réinvestis en France. Dans son atelier, la gérante d'une menuiserie de huit salariés vous montre ses machines, toutes récentes : elle paie aujourd'hui 15 % sur la première tranche de son bénéfice, 25 % au-delà. « Je n'ai plus rien à acheter, et dans deux ans je veux vendre ou transmettre. Votre mesure aide celui qui investit, pas celle qui a déjà investi et qui s'en va ? »
+> Votre programme divise l'impôt sur les sociétés (l'impôt payé par les entreprises sur leurs bénéfices) par deux sur les bénéfices réinvestis en France. Dans son atelier, la gérante d'une menuiserie de huit salariés vous montre ses machines, toutes récentes : elle paie aujourd'hui 15 % sur les premiers 42 500 € de son bénéfice, 25 % au-delà. « Je n'ai plus rien à acheter, et dans deux ans je veux vendre ou transmettre. Votre mesure aide celui qui investit, pas celle qui a déjà investi et qui s'en va ? »
 
-Les réponses : défendre la mesure : l'avantage va à qui investit ; promettre d'y ajouter les embauches ; proposer un traitement de faveur pour la transmission ; passer l'après-midi dans l'atelier.
+Les réponses : défendre la mesure : l'avantage va à qui investit ; promettre d'y ajouter les embauches ; proposer un traitement de faveur pour la transmission ; passer l'après-midi dans l'atelier ; répondre que la mesure sera ajustée après concertation avec les artisans.
 
 ## Le moment choisi
 

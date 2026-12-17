@@ -19,9 +19,9 @@
 
 > **Et celles et ceux qui travaillent ?**
 >
-> Votre programme garantit aux jeunes en études ou en formation un revenu au niveau du seuil de pauvreté. À la sortie d'un entrepôt de logistique, un salarié de 22 ans, en CDI, vous dit qu'il approuve. Il a quitté la fac à 19 ans pour travailler, il cotise, et il ne toucherait rien. « Je ne suis pas contre. Mais je finis le mois de justesse, et c'est moi qui paie pour l'étudiant ? Et moi, je compte pour quoi ? »
+> Votre programme garantit aux jeunes en études ou en formation un revenu au niveau du seuil de pauvreté. À la sortie d'un entrepôt de logistique, un salarié de 22 ans, en CDI (contrat à durée indéterminée), vous dit qu'il approuve. Il a quitté la fac à 19 ans pour travailler, il cotise, et il ne toucherait rien. « Je ne suis pas contre. Mais je finis le mois de justesse, et c'est moi qui paie pour l'étudiant ? Et moi, je compte pour quoi ? »
 
-Les réponses : défendre la garantie pour les jeunes en études et en formation, d'abord ; promettre de mettre aussi à niveau les jeunes salariés sous le seuil de pauvreté ; promettre une contrepartie en formation ou en activité pour chaque bénéficiaire ; reconnaître devant lui que la mesure ne le couvre pas, et le dire aussi aux étudiants.
+Les réponses : défendre la garantie pour les jeunes en études et en formation, d'abord ; promettre de mettre aussi à niveau les jeunes salariés sous le seuil de pauvreté ; promettre une contrepartie en formation ou en activité pour chaque bénéficiaire ; reconnaître devant lui que la mesure ne le couvre pas, et le dire aussi aux étudiants ; promettre une concertation avec les organisations de jeunesse et les syndicats sur le périmètre de la garantie.
 
 ## Le moment choisi
 

@@ -19,9 +19,9 @@
 
 > **Les comptes d'une entreprise familiale**
 >
-> Votre programme veut rendre publics les comptes des grandes entreprises. Dans l'Est, le dirigeant d'un groupe industriel familial de 1 200 salariés vous reçoit dans son usine. Il ne défend pas les paradis fiscaux : il demande qui lira ses marges, ses concurrents étrangers ou ses clients. En 2016, le Conseil constitutionnel a censuré la publication de certains indicateurs pays par pays, une atteinte « manifestement disproportionnée » à la liberté d'entreprendre. « Mes salariés ont le droit de savoir. Mes concurrents, non. »
+> Votre programme veut rendre publics les comptes des grandes entreprises. Dans l'Est, le dirigeant d'un groupe industriel familial de 1 200 salariés vous reçoit dans son usine. Il ne défend pas les paradis fiscaux : il demande qui lira ses marges, ses concurrents étrangers ou ses clients. En 2016, le Conseil constitutionnel (le juge qui vérifie que les lois respectent la Constitution) a censuré la publication des bénéfices et des impôts déclarés pays par pays, une atteinte « manifestement disproportionnée » à la liberté d'entreprendre. « Mes salariés ont le droit de savoir. Mes concurrents, non. »
 
-Les réponses : promettre l'accès aux comptes aux salariés et à leurs syndicats avant le public ; proposer un seuil élevé et un accès réservé à l'administration, aux syndicats et à la presse ; défendre la publication complète, ce qui est public ne se négocie pas ; proposer d'aller parler aux salariés de l'usine, devant leur dirigeant.
+Les réponses : promettre l'accès aux comptes aux salariés et à leurs syndicats avant le public ; proposer un seuil élevé et un accès réservé à l'administration, aux syndicats et à la presse ; défendre la publication complète : ce qui est public ne se négocie pas ; proposer d'aller parler aux salariés de l'usine, devant leur dirigeant ; promettre une concertation avec les entreprises et les syndicats avant toute décision.
 
 ## Le moment choisi
 

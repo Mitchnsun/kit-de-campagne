@@ -19,7 +19,7 @@
 
 > **Un texte « sans filtre » ?**
 >
-> Votre programme veut une assemblée constituante. Dans une salle des fêtes, une femme qui a siégé à la Convention citoyenne pour le climat prend le micro. Elle se souvient qu'en 2019, le Président avait promis de soumettre ses propositions « sans filtre », puis qu'il s'était réservé trois « jokers » en 2020 et renvoyé le reste au Gouvernement et au Parlement. « Votre Constituante, vous en ferez quoi, si elle écrit autre chose que ce que vous attendez ? »
+> Votre programme veut une assemblée constituante (une assemblée chargée d'écrire une nouvelle Constitution). Dans une salle des fêtes, une femme qui a siégé à la Convention citoyenne pour le climat prend le micro. Elle se souvient qu'en 2019, le Président avait promis de soumettre ses propositions « sans filtre », puis qu'il s'était réservé trois « jokers » en 2020 et renvoyé le reste au Gouvernement et au Parlement. « Votre Constituante, vous en ferez quoi, si elle écrit autre chose que ce que vous attendez ? »
 
 Les réponses : promettre de soumettre son texte tel quel au référendum ; promettre que les droits et libertés ne seront pas rouverts ; proposer une assemblée en partie tirée au sort et un vote final du peuple ; promettre de publier chaque modification du texte, avec ses raisons.
 

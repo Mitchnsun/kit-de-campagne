@@ -21,7 +21,7 @@
 >
 > Votre programme crée un statut pour les personnes chassées de chez elles par le dérèglement climatique. Dans une association d'accueil, un homme venu d'un atoll du Pacifique, où la mer gagne la terre, attend une réponse depuis deux ans. Des juristes rappellent qu'en 2020, le Comité des droits de l'homme de l'ONU a rejeté la demande d'un homme de Kiribati, tout en admettant que le dérèglement climatique peut un jour interdire de renvoyer quelqu'un. La responsable de l'association vous demande qui logera l'homme, et dans quelle ville.
 
-Les réponses : promettre le statut, sans plafond annuel ; proposer une protection temporaire, renouvelable ; promettre de porter ce statut devant l'Union européenne ; proposer de réunir la mairie d'accueil et l'association.
+Les réponses : promettre le statut, sans limite annuelle du nombre de personnes accueillies ; proposer une protection temporaire, renouvelable ; promettre de porter ce statut devant l'Union européenne ; proposer de réunir la mairie d'accueil et l'association ; répondre que chaque situation sera examinée au cas par cas.
 
 ## Le moment choisi
 

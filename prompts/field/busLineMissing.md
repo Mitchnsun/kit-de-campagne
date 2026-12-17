@@ -19,9 +19,9 @@
 
 > **Le bus gratuit, mais pas chez elle**
 >
-> Votre programme rend les transports en commun gratuits, payés par la collectivité. À Dunkerque, le bus l'est pour toutes et tous depuis septembre 2018. Dans une commune de l'arrière-pays, une aide à domicile de 44 ans, qui n'a aucune ligne devant sa porte, prend sa voiture chaque matin pour ses tournées. « Votre bus gratuit, je le paie avec mes impôts locaux et je ne le prendrai jamais. C'est qui, les gens que vous voulez aider ? »
+> Votre programme rend les transports en commun gratuits, payés par la collectivité. À Dunkerque, le bus l'est pour toutes et tous depuis septembre 2018. Dans une commune de l'arrière-pays, une aide à domicile de 44 ans, qui n'a aucune ligne devant sa porte, prend sa voiture chaque matin pour ses tournées. « Votre bus gratuit, je le paie avec mes impôts locaux et je ne le prendrai jamais. C'est qui, les gens que vous voulez aider ? »
 
-Les réponses : promettre des lignes et des navettes jusqu'aux communes isolées ; proposer la gratuité d'abord pour les jeunes et les revenus modestes ; défendre la gratuité pour toutes et tous, un service public ne se paie pas au ticket ; proposer de monter dans sa voiture pour sa tournée du matin.
+Les réponses : promettre des lignes et des navettes jusqu'aux communes isolées ; proposer la gratuité d'abord pour les jeunes et les revenus modestes ; défendre la gratuité pour toutes et tous : un service public ne se paie pas au ticket ; proposer de monter dans sa voiture pour sa tournée du matin ; répondre que la desserte des communes isolées sera étudiée avec les élus.
 
 ## Le moment choisi
 

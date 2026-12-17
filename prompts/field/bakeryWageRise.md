@@ -19,9 +19,9 @@
 
 > **La boulangère et le Smic à 2 200 €**
 >
-> Votre programme porte les salaires minimum à 2 200 euros nets par mois, quand le Smic net était de 1 443 euros début 2026. Dans une boulangerie de village, la patronne, 52 ans, vous montre ses fiches de paie : ses quatre salariés seraient les premiers à y gagner, elle la première à payer. « Je veux qu'ils gagnent plus. Mais pour payer ces salaires-là, je devrai réduire les heures, donc fermer le dimanche, alors que c'est le jour où je fais le plus de chiffre. »
+> Votre programme porte les salaires minimum à 2 200 euros nets par mois, quand le Smic (salaire minimum légal) net était de 1 443 euros début 2026, soit une hausse de plus de 50 %. Dans une boulangerie de village, la patronne, 52 ans, vous montre ses fiches de paie : ses quatre salariés seraient les premiers à y gagner, elle la première à payer. « Je veux qu'ils gagnent plus. Mais pour payer ces salaires-là, je devrai réduire les heures, donc fermer le dimanche, alors que c'est le jour où je fais le plus de chiffre. »
 
-Les réponses : promettre une compensation des charges pour les très petites entreprises ; proposer d'étaler la hausse sur plusieurs années ; défendre la hausse pour tous les salaires, sans exception, le travail doit payer ; proposer de réunir la patronne et ses salariés pour en parler ensemble.
+Les réponses : promettre une compensation des cotisations patronales pour les très petites entreprises ; proposer d'étaler la hausse sur plusieurs années ; défendre la hausse pour tous les salaires, sans exception : le travail doit payer ; proposer de réunir la patronne et ses salariés pour en parler ensemble ; promettre une conférence sur les salaires avec les organisations patronales et syndicales.
 
 ## Le moment choisi
 

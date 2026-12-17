@@ -19,9 +19,9 @@
 
 > **L'usineur et sa banque**
 >
-> Votre programme crée des fonds pour les PME de la défense. Dans un atelier d'usinage de précision, le patron vous montre des pièces destinées aux armées. Sa banque vient de lui refuser un prêt pour une machine : l'activité ne figure pas dans sa politique. Les banques, elles, affirment qu'elles financent de plus en plus la défense. « Vos fonds, ils viennent d'où ? Et si ça tourne mal ? »
+> Votre programme crée des fonds pour les PME (petites et moyennes entreprises) de la défense. Dans un atelier d'usinage de précision, le patron vous montre des pièces destinées aux armées. Sa banque vient de lui refuser un prêt pour une machine : l'activité ne figure pas dans sa politique. Les banques, elles, affirment qu'elles financent de plus en plus la défense. « Vos fonds, ils viennent d'où ? Et si ça tourne mal ? »
 
-Les réponses : proposer que les fonds partagent le risque avec les banques, avec un plafond de pertes ; défendre les fonds seuls : pas besoin de forcer les banques ; réclamer que les banques ne puissent plus refuser un prêt pour ce seul motif ; passer la journée à l'atelier avec ses ouvriers.
+Les réponses : proposer que les fonds partagent le risque avec les banques, avec un plafond de pertes ; défendre les fonds seuls : pas besoin de forcer les banques ; réclamer que les banques ne puissent plus refuser un prêt pour ce seul motif ; passer la journée à l'atelier avec ses ouvriers ; répondre que vous réunirez l'État et les banques pour trouver une solution.
 
 ## Le moment choisi
 

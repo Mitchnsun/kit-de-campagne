@@ -21,7 +21,7 @@
 >
 > Votre programme baisse la CSG (contribution sociale généralisée, prélevée sur les revenus) sur les salaires, grâce à une taxe sur les héritages de plus de 2 millions d'euros. Dans un domaine viticole, le vigneron vous fait visiter le chai. Sa fille reprendra l'exploitation : la valeur est dans les vignes et les cuves, pas sur un compte en banque. « Elle ne vendra pas, alors elle empruntera pour payer l'État. » À côté de lui, un salarié du chai écoute sans rien dire.
 
-Les réponses : promettre d'étendre à cette taxe l'abattement du pacte Dutreil pour les entreprises familiales ; défendre la taxe : au-delà de 2 millions, la transmission doit contribuer ; proposer de payer la taxe seulement à la vente de l'exploitation ; parler au salarié du chai et à ses collègues de ce que la baisse leur rapporte.
+Les réponses : promettre d'étendre à cette taxe le pacte Dutreil (qui réduit de 75 % la valeur taxée d'une entreprise transmise en famille) ; défendre la taxe : au-delà de 2 millions, la transmission doit contribuer ; proposer de payer la taxe seulement à la vente de l'exploitation ; parler au salarié du chai et à ses collègues de ce que la baisse leur rapporte ; répondre que la transmission des exploitations familiales sera examinée au cas par cas.
 
 ## Le moment choisi
 

@@ -19,9 +19,9 @@
 
 > **La maire et les éoliennes**
 >
-> Votre programme met fin aux subventions aux renouvelables, instaure un moratoire sur l'éolien et relance le nucléaire. Dans un village, la maire vous reçoit dans l'école du village, dont le toit fuit. Un parc éolien est en projet : la commune ne toucherait qu'un cinquième de la taxe sur les éoliennes, mais cela paierait le toit de l'école et la cantine. À la porte, un voisin ajoute qu'il ne veut pas de ces machines devant chez lui. « Vous parlez pour lui ou pour moi ? » demande la maire.
+> Votre programme met fin aux subventions aux renouvelables, instaure un moratoire (un arrêt des nouveaux projets) sur l'éolien et relance le nucléaire. Dans un village, la maire vous reçoit dans l'école, dont le toit fuit. Un parc éolien est en projet : la commune ne toucherait qu'un cinquième de la taxe sur les éoliennes (l'IFER, un impôt payé par leurs exploitants), mais cela paierait le toit de l'école et la cantine. À la porte, un voisin ajoute qu'il ne veut pas de ces machines devant chez lui. « Vous parlez pour lui ou pour moi ? » demande la maire.
 
-Les réponses : défendre le moratoire, y compris pour ce projet ; promettre que les projets déjà engagés iront à leur terme ; promettre une compensation pour les communes qui renoncent à un parc ; proposer de réunir la maire, le voisin et les habitants.
+Les réponses : défendre le moratoire, y compris pour ce projet ; promettre que les projets déjà engagés iront à leur terme ; promettre une compensation pour les communes qui renoncent à un parc ; proposer de réunir la maire, le voisin et les habitants ; répondre que chaque projet sera examiné au cas par cas.
 
 ## Le moment choisi
 

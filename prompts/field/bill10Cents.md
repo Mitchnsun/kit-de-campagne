@@ -19,9 +19,9 @@
 
 > **La facture à 10 centimes**
 >
-> Votre programme fixe un tarif réglementé à 10 centimes le kilowattheure, hors du marché européen de l'électricité. Dans une maison chauffée à l'électricité, un ancien agent d'EDF pose sa facture sur la table : elle le soulagerait. Mais il rappelle qu'en 2025 la France a vendu à ses voisins plus de 90 TWh (térawattheures, soit 90 milliards de kilowattheures) de plus qu'elle ne leur en a acheté, pour environ 5,4 milliards d'euros : « Si on sort du marché, qui paie la différence, et que devient ce que l'on vend ? »
+> Votre programme fixe un tarif réglementé à 10 centimes le kilowattheure, hors du marché européen de l'électricité (où le prix se fixe chaque jour entre pays voisins). Dans une maison chauffée à l'électricité, un ancien agent d'EDF pose sa facture sur la table : elle le soulagerait. Mais il rappelle qu'en 2025 la France a vendu à ses voisins plus de 90 TWh (térawattheures, soit 90 milliards de kilowattheures) de plus qu'elle ne leur en a acheté, pour environ 5,4 milliards d'euros : « Si on sort du marché, qui paie la différence, et que devient ce que l'on vend ? »
 
-Les réponses : promettre de continuer à vendre le surplus aux voisins ; réserver le tarif aux ménages, pas aux industriels ; assumer que l'écart sera payé par l'impôt ; lire ses factures avec lui, ligne par ligne.
+Les réponses : promettre de continuer à vendre le surplus aux voisins ; réserver le tarif aux ménages, pas aux industriels ; assumer que l'écart sera payé par l'impôt ; lire ses factures avec lui, ligne par ligne ; répondre que la facture sera étudiée avec EDF et nos partenaires européens.
 
 ## Le moment choisi
 

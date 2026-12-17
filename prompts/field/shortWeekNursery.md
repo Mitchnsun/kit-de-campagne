@@ -19,9 +19,9 @@
 
 > **La crèche à quatre jours**
 >
-> Votre programme ramène la semaine à 32 heures en quatre jours, sans perte de salaire. Dans une crèche associative de neuf salariées, ouverte cinq jours, la directrice cherche depuis des mois une auxiliaire de puériculture. Sa salariée la plus ancienne, mère de deux enfants, rêve du jour de congé en plus. La directrice vous regarde : « Je veux bien. Mais qui garde les enfants le vendredi ? »
+> Votre programme ramène la semaine à 32 heures en quatre jours, sans perte de salaire. Dans une crèche associative de neuf salariées, ouverte cinq jours, la directrice cherche depuis des mois une auxiliaire de puériculture (qui s'occupe des tout-petits). Sa salariée la plus ancienne, mère de deux enfants, rêve du jour de congé en plus. La directrice vous regarde : « Je veux bien. Mais qui garde les enfants le vendredi ? »
 
-Les réponses : défendre les 32 heures pour toutes les entreprises ; promettre un calendrier plus long pour les très petites entreprises ; promettre une aide pour remplacer le jour libéré ; proposer à la directrice et à sa salariée un essai de quatre jours.
+Les réponses : défendre les 32 heures pour toutes les entreprises ; promettre un calendrier plus long pour les très petites entreprises ; promettre une aide pour remplacer le jour libéré ; proposer à la directrice et à sa salariée un essai de quatre jours ; renvoyer aux syndicats et aux organisations patronales la façon d'appliquer les 32 heures.
 
 ## Le moment choisi
 

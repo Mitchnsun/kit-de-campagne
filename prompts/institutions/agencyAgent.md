@@ -19,7 +19,7 @@
 
 > **Trois guichets, un poste**
 >
-> Votre programme supprime ou réintègre dans les ministères la plupart des agences de l'État. Lors d'une réunion publique, deux personnes prennent la parole l'une après l'autre. Un maire de petite commune raconte qu'il a frappé à trois guichets pour un seul projet d'école, sans jamais savoir lequel décidait. Puis une agente contractuelle d'une agence de l'État, douze ans d'ancienneté, demande la parole : « Si vous nous réintégrez, qui me garantit mon poste ? »
+> Votre programme supprime ou réintègre dans les ministères la plupart des agences de l'État (des organismes publics autonomes chargés d'une mission précise, comme l'Ademe pour la transition écologique). Lors d'une réunion publique, deux personnes prennent la parole l'une après l'autre. Un maire de petite commune raconte qu'il a frappé à trois guichets pour un seul projet d'école, sans jamais savoir lequel décidait. Puis une agente contractuelle (sans le statut de fonctionnaire) d'une agence de l'État, douze ans d'ancienneté, demande la parole : « Si vous nous réintégrez, qui me garantit mon poste ? »
 
 Les réponses : défendre la suppression des agences telle quelle ; promettre un reclassement garanti à chaque agent ; proposer un guichet unique par projet pour les élus et les entreprises ; promettre de recevoir les agents et leurs syndicats avant toute décision.
 

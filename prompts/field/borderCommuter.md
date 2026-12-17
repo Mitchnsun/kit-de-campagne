@@ -19,9 +19,9 @@
 
 > **La frontière de 6 h 45**
 >
-> Votre programme sort de Schengen et rétablit les contrôles aux frontières nationales. À Annemasse, une infirmière qui passe chaque matin la frontière pour travailler à Genève vous parle de ses collègues : plus de 200 000 habitants de France travaillent en Suisse. « Vous voulez des agents à la frontière. Moi je veux arriver à l'heure à la garde, et les patients ne peuvent pas attendre. »
+> Votre programme sort de Schengen (l'espace européen où l'on passe les frontières sans contrôle systématique) et rétablit durablement les contrôles aux frontières nationales. À Annemasse, une infirmière qui passe chaque matin la frontière pour travailler à Genève vous parle de ses collègues : plus de 200 000 habitants de France travaillent en Suisse. « Vous voulez des agents à la frontière. Moi je veux arriver à l'heure à la garde, et les patients ne peuvent pas attendre. »
 
-Les réponses : défendre un contrôle pour toutes et tous, sans exception ; proposer une voie réservée aux travailleurs frontaliers ; promettre un passage libre pour les frontaliers ; faire le trajet du matin avec elle.
+Les réponses : défendre un contrôle pour toutes et tous, sans exception ; proposer une voie réservée aux travailleurs frontaliers ; promettre un passage libre pour les frontaliers ; faire le trajet du matin avec elle ; répondre que les modalités seront négociées avec la Suisse.
 
 ## Le moment choisi
 

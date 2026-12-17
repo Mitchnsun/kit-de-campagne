@@ -19,9 +19,9 @@
 
 > **La tournée de l'infirmière**
 >
-> Votre programme baisse d'un tiers l'accise (la principale taxe sur les carburants). Dans un village, une infirmière libérale vous arrête devant son cabinet : ses tournées sont longues, et ses indemnités kilométriques, plafonnées, couvrent mal le carburant. « Une baisse d'un tiers, ça me change la vie. Mais la voisine qui vous a applaudi dit qu'il faudra bien trouver l'argent quelque part, et que ce sera à l'hôpital où elle se fait soigner. »
+> Votre programme baisse d'un tiers l'accise (la principale taxe sur les carburants). Dans un village, une infirmière libérale vous arrête devant son cabinet : ses tournées sont longues, et ses indemnités kilométriques (le remboursement de ses trajets), plafonnées, couvrent mal le carburant. « Une baisse d'un tiers, ça me change la vie. Mais la voisine qui vous a applaudi dit qu'il faudra bien trouver l'argent quelque part, et que ce sera à l'hôpital où elle se fait soigner. »
 
-Les réponses : défendre la baisse pour tous, sans condition ; promettre de revaloriser plutôt les indemnités des soignantes et soignants de terrain ; détailler d'où viendraient les recettes remplaçant l'accise ; proposer de l'accompagner pendant une matinée de tournée.
+Les réponses : défendre la baisse pour tous, sans condition ; promettre de revaloriser plutôt les indemnités des soignantes et soignants de terrain ; détailler d'où viendraient les recettes remplaçant l'accise ; proposer de l'accompagner pendant une matinée de tournée ; répondre qu'une solution équilibrée sera trouvée au moment du budget.
 
 ## Le moment choisi
 

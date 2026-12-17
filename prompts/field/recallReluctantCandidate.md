@@ -19,9 +19,9 @@
 
 > **Révocable, au salaire médian**
 >
-> Votre programme veut des élus révocables à tout moment et payés au salaire médian, 2 238 euros nets par mois dans le privé à temps plein selon l'Insee. Une cheffe de service hospitalière de 47 ans, pressentie pour porter vos couleurs, vous dit qu'elle y perdrait en revenu et en poste, pour un mandat qu'une pétition bien organisée pourrait interrompre. « Vous voulez des élues et des élus qui nous ressemblent. Moi, je vous demande qui acceptera d'y aller ? »
+> Votre programme veut des élus révocables à tout moment (on peut mettre fin à leur mandat avant son terme) et payés au salaire médian (la moitié des salariés gagnent moins), 2 238 euros nets par mois dans le privé à temps plein selon l'Insee. Une cheffe de service hospitalière de 47 ans, pressentie pour porter vos couleurs, vous dit qu'elle y perdrait en revenu et en poste, pour un mandat qu'une pétition bien organisée pourrait interrompre. « Vous voulez des élues et des élus qui nous ressemblent. Moi, je vous demande qui acceptera d'y aller ? »
 
-Les réponses : promettre à chaque élue et élu le retour garanti à son emploi ; proposer une révocation encadrée, par pétition et pas avant la fin de la première année ; défendre la mesure telle quelle, un mandat est un service, pas une carrière ; proposer d'en débattre avec ses collègues et leurs patientes et patients.
+Les réponses : promettre à chaque élue et élu le retour garanti à son emploi ; proposer une révocation encadrée, par pétition et pas avant la fin de la première année ; défendre la mesure telle quelle : un mandat est un service, pas une carrière ; proposer d'en débattre avec ses collègues et leurs patientes et patients ; répondre que le statut des élues et élus sera précisé après concertation.
 
 ## Le moment choisi
 

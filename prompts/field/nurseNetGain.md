@@ -19,7 +19,7 @@
 
 > **L'infirmière et les 250 €**
 >
-> Votre programme promet 250 € nets de plus par mois au salaire médian de 2 200 €, financés par des économies. Dans un hôpital, une infirmière de quarante ans, à peu près à ce salaire, fait le calcul : le gain est réel. Puis elle demande : « Et ces économies, elles tombent où ? Mon service tourne déjà à flux tendu. Et ma retraite ? »
+> Votre programme promet 250 € nets de plus par mois au salaire médian (celui qui sépare les salariés en deux moitiés) de 2 200 €, financés par des économies. Dans un hôpital, une infirmière de quarante ans, à peu près à ce salaire, fait le calcul : le gain est réel. Puis elle demande : « Et ces économies, elles tombent où ? Mon service tourne déjà à flux tendu. Et ma retraite ? »
 
 Les réponses : détailler les économies prévues, ligne par ligne ; répondre que 250 € par mois, cela se voit sur le compte dès le premier mois ; promettre que les droits à la retraite resteront intacts ; passer une garde avec l'équipe du service.
 

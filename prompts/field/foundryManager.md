@@ -19,9 +19,9 @@
 
 > **Le fondeur et la maire**
 >
-> Votre programme baisse les impôts de production, dont la CVAE (cotisation sur la valeur ajoutée des entreprises). Dans une fonderie de trente ans d'âge, le directeur vous montre ses fours : ces impôts tombent quels que soient les bénéfices, et il hésite à investir. La maire, à ses côtés, rappelle que sa commune vit en partie de ces recettes, que l'État remplace depuis 2023 par une fraction de TVA. « Cette fraction, c'est le contribuable qui la paie », dit-elle.
+> Votre programme baisse les impôts de production (des impôts que les entreprises paient même sans bénéfice), dont la CVAE (cotisation sur la valeur ajoutée des entreprises). Dans une fonderie de trente ans d'âge, le directeur vous montre ses fours : ces impôts tombent quels que soient les bénéfices, et il hésite à investir. La maire, à ses côtés, rappelle que sa commune vit en partie de ces recettes, que l'État remplace depuis 2023 par une part de la TVA (la taxe payée sur les achats). « Cette fraction, c'est le contribuable qui la paie », dit-elle.
 
-Les réponses : promettre de lier la baisse à des engagements d'emploi et d'investissement ; défendre une baisse sans condition ; promettre à la commune une compensation intégrale et durable ; passer la journée à l'atelier avec les fondeurs.
+Les réponses : promettre de lier la baisse à des engagements d'emploi et d'investissement ; défendre une baisse sans condition ; promettre à la commune une compensation intégrale et durable ; passer la journée à l'atelier avec les fondeurs ; répondre que la baisse sera discutée avec les industriels et les élus locaux.
 
 ## Le moment choisi
 

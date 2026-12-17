@@ -19,9 +19,9 @@
 
 > **Quelles questions se votent ?**
 >
-> Votre programme veut que le peuple tranche les grands choix de la nation par référendum. Aujourd'hui, l'article 11 de la Constitution limite le référendum à l'organisation des pouvoirs publics, aux réformes de politique économique, sociale ou environnementale et aux traités. Dans une réunion publique, une enseignante de 38 ans, petite-fille d'immigrés, se lève. « Un grand choix, c'est un choix pour qui ? Qui écrira la question, et est-ce que mes droits pourraient en faire partie ? »
+> Votre programme veut que le peuple tranche les grands choix de la nation par référendum. Aujourd'hui, l'article 11 de la Constitution limite le référendum (vote de toute la population sur une question) à l'organisation des pouvoirs publics, aux réformes de politique économique, sociale ou environnementale et aux traités. Dans une réunion publique, une enseignante de 38 ans, petite-fille d'immigrés, se lève. « Un grand choix, c'est un choix pour qui ? Qui écrira la question, et est-ce que mes droits pourraient en faire partie ? »
 
-Les réponses : proposer que les questions soient écrites par une assemblée de citoyennes et citoyens tirés au sort ; promettre que les droits fondamentaux ne seront jamais mis aux voix ; défendre que le peuple seul fixe les questions, sans exclure aucun sujet à l'avance ; lui demander quelle question elle poserait elle-même au pays.
+Les réponses : proposer que les questions soient écrites par une assemblée de citoyennes et citoyens tirés au sort ; promettre que les droits fondamentaux ne seront jamais mis aux voix ; défendre que le peuple seul fixe les questions, sans exclure aucun sujet à l'avance ; lui demander quelle question elle poserait elle-même au pays ; promettre un grand débat national sur le choix des questions.
 
 ## Le moment choisi
 

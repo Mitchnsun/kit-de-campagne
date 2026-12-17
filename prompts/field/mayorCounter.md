@@ -19,9 +19,9 @@
 
 > **Le guichet qui ferme**
 >
-> Votre programme laisse sans remplaçant les fonctionnaires qui partent à la retraite. Dans une petite commune, la trésorerie, le guichet des Finances publiques où l'on venait payer ses impôts et ses factures d'eau ou de cantine, a fermé : les habitants passent désormais par un point France services ou par une permanence en mairie, et c'est la secrétaire de mairie qui répond à leurs questions entre deux permanences. La maire vous la présente. « Elle fait déjà tout. Votre promesse, c'est qu'elle en fasse davantage ? »
+> Votre programme laisse sans remplaçant les fonctionnaires qui partent à la retraite. Dans une petite commune, la trésorerie, le guichet des Finances publiques où l'on payait ses impôts et ses factures d'eau ou de cantine, a fermé. Les habitants vont désormais dans un point France services (un guichet qui regroupe plusieurs services publics) ou à une permanence en mairie. Entre deux permanences, c'est la secrétaire de mairie qui répond à leurs questions. La maire vous la présente. « Elle fait déjà tout. Votre promesse, c'est qu'elle en fasse davantage ? »
 
-Les réponses : défendre la règle : les départs ne se remplacent pas, partout ; promettre d'épargner les guichets de proximité ; proposer aux maires du canton un accueil commun, tenu à tour de rôle ; promettre un accueil numérique et téléphonique garanti partout.
+Les réponses : défendre la règle : les départs ne se remplacent pas, partout ; promettre d'épargner les guichets de proximité ; proposer aux maires du canton un accueil commun, tenu à tour de rôle ; promettre un accueil numérique et téléphonique garanti partout ; promettre un bilan des services de proximité, commune par commune, avant toute décision.
 
 ## Le moment choisi
 

@@ -21,7 +21,7 @@
 >
 > Votre programme propose un référendum sur l'immigration. Dans une petite ville, un boulanger né à l'étranger, français depuis quinze ans, emploie trois personnes et connaît la moitié des clients par leur prénom. Il vous sert un café et vous dit : « Je ne suis pas dans votre question. Mais pendant des mois, tout le monde va parler de gens comme moi, et ma fille entend ça à l'école. Vous voulez que les Français votent sur quoi, exactement ? » Une cliente qui attend son pain intervient : « Moi, je voterai oui. Ce n'est pas contre vous, c'est pour la suite. »
 
-Les réponses : promettre que la question ne porte que sur les arrivées à venir ; défendre la question telle quelle, sans la nuancer ; revenir à la boulangerie à l'heure de pointe, avec ses clients ; promettre une campagne sans un mot sur les personnes installées.
+Les réponses : promettre que la question ne porte que sur les arrivées à venir ; défendre la question telle quelle, sans la nuancer ; revenir à la boulangerie à l'heure de pointe, avec ses clients ; promettre une campagne sans un mot sur les personnes installées ; promettre un débat respectueux, sans désigner personne.
 
 ## Le moment choisi
 

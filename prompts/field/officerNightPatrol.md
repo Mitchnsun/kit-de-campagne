@@ -19,9 +19,9 @@
 
 > **Une patrouille de nuit sans arme**
 >
-> Votre programme veut désarmer la police au contact du public. Dans un commissariat de banlieue, une gardienne de la paix de 31 ans, de nuit depuis six ans, vous écoute sans sourire. Elle ne défend pas le LBD (lanceur de balles de défense) : elle demande ce qu'elle fait, avec un seul collègue, quand une bagarre éclate devant une cité à trois heures du matin. « Je veux bien sortir sans arme. Mais qui sort avec moi ? »
+> Votre programme veut désarmer la police au contact du public (les patrouilles et la police de proximité). Dans un commissariat de banlieue, une gardienne de la paix de 31 ans, de nuit depuis six ans, vous écoute sans sourire. Elle ne défend pas le LBD (lanceur de balles de défense) : elle demande ce qu'elle fait, avec un seul collègue, quand une bagarre éclate devant une cité à trois heures du matin. « Je veux bien sortir sans arme. Mais qui sort avec moi ? »
 
-Les réponses : promettre une formation à la désescalade et des patrouilles renforcées ; proposer de garder des armes pour quelques unités spécialisées ; défendre le désarmement de la police de contact, sans exception ; proposer de patrouiller une nuit avec son équipe.
+Les réponses : promettre une formation à la désescalade et des patrouilles renforcées ; proposer de garder des armes pour quelques unités spécialisées ; défendre le désarmement de la police de contact, sans exception ; proposer de patrouiller une nuit avec son équipe ; promettre une concertation avec les syndicats de police avant toute décision.
 
 ## Le moment choisi
 

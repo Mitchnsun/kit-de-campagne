@@ -19,9 +19,9 @@
 
 > **Le salon au Smic**
 >
-> Votre programme porte le Smic à 1 700 euros nets. Dans une petite ville, la patronne d'un salon de coiffure de quatre salariées vous montre son livre de paie : deux de ses coiffeuses sont au Smic. Elle veut bien les payer plus, et ses clientes auraient plus à dépenser, mais elle demande qui l'aidera à payer la différence dès le premier mois. Derrière son fauteuil, l'une des coiffeuses écoute sans rien dire : avec 200 euros de plus, elle ne finirait plus le mois à découvert.
+> Votre programme porte le Smic (salaire minimum légal) à 1 700 euros nets. Dans une petite ville, la patronne d'un salon de coiffure de quatre salariées vous montre son livre de paie : deux de ses coiffeuses sont au Smic. Elle veut bien les payer plus, et ses clientes auraient plus à dépenser, mais elle demande qui l'aidera à payer la différence dès le premier mois. Derrière son fauteuil, l'une des coiffeuses écoute sans rien dire : avec 200 euros de plus, elle ne finirait plus le mois à découvert.
 
-Les réponses : défendre les 1 700 euros pour toutes et tous, sans exception ; promettre un calendrier plus long pour les très petites entreprises ; proposer que les grandes entreprises financent la hausse des plus petites ; passer la matinée au salon avec elles deux.
+Les réponses : défendre les 1 700 euros pour toutes et tous, sans exception ; promettre un calendrier plus long pour les très petites entreprises ; proposer que les grandes entreprises financent la hausse des plus petites ; passer la matinée au salon avec elles deux ; promettre un bilan de l'effet de la hausse sur les très petites entreprises.
 
 ## Le moment choisi
 

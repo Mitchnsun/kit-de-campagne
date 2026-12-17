@@ -19,7 +19,7 @@
 
 > **Une mère sans papiers**
 >
-> Votre programme réserve les soins des étrangers sans papiers aux urgences. Dans la salle d'attente d'un hôpital, une mère sans papiers, qui aide chaque jour une voisine âgée, attend avec sa fille de huit ans, suivie pour un diabète. Aujourd'hui, l'aide médicale d'État couvre leurs soins : elle suppose plus de trois mois de résidence et des ressources sous un plafond. « Avec votre mesure, j'irais aux urgences quand ma fille irait vraiment mal. » Une médecin à côté d'elle ajoute qu'elle les verrait arriver plus tard, et plus malades. Dans la file, un homme lâche que l'aide médicale d'État coûte plus d'un milliard d'euros par an, et que lui attend un rendez-vous depuis des mois.
+> Votre programme réserve les soins des étrangers sans papiers aux urgences. Dans la salle d'attente d'un hôpital, une mère sans papiers, qui aide chaque jour une voisine âgée, attend avec sa fille de huit ans, suivie pour un diabète. Aujourd'hui, l'aide médicale d'État (AME, la prise en charge des soins des étrangers sans papiers) couvre leurs soins : elle suppose plus de trois mois de résidence et des ressources sous un plafond. « Avec votre mesure, j'irais aux urgences quand ma fille irait vraiment mal. » Une médecin à côté d'elle ajoute qu'elle les verrait arriver plus tard, et plus malades. Dans la file, un homme lâche que l'aide médicale d'État coûte plus d'un milliard d'euros par an, et que lui attend un rendez-vous depuis des mois.
 
 Les réponses : défendre les urgences seules, sans exception ; promettre que les enfants resteront soignés ; promettre des moyens aux urgences, pour les soins qui arriveraient plus tard ; prendre le temps de les écouter, la mère et la médecin.
 

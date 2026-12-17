@@ -19,7 +19,7 @@
 
 > **Le train de 7 h 12**
 >
-> Votre programme supprime les régions, le Conseil économique, social et environnemental et les intercommunalités. Sur le quai d'une petite gare, une salariée attend son TER, le seul qui la mène à son travail avant huit heures : ce sont les régions qui les organisent, comme elles gèrent les lycées. « Si la région disparaît, et la communauté de communes avec, qui décidera que mon train passe encore ? »
+> Votre programme supprime les régions, le Conseil économique, social et environnemental et les intercommunalités (les regroupements de communes). Sur le quai d'une petite gare, une salariée attend son TER (train express régional), le seul qui la mène à son travail avant huit heures : ce sont les régions qui les organisent, comme elles gèrent les lycées. « Si la région disparaît, et la communauté de communes avec, qui décidera que mon train passe encore ? »
 
 Les réponses : promettre que l'État reprend les trains et les lycées ; proposer de confier les trains aux départements ; promettre que pas un train ne sera supprimé ; répondre que simplifier vaut quelques ajustements.
 

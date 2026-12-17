@@ -19,9 +19,9 @@
 
 > **La tirée au sort**
 >
-> Votre programme met fin au présidentialisme. Une ancienne membre de la Convention citoyenne pour le climat, l'une des 150 personnes tirées au sort en 2019, vous arrête à la sortie d'une réunion. Le référendum annoncé sur l'article 1 de la Constitution n'a jamais eu lieu : le Sénat l'a refusé en 2021. « On nous a promis qu'on serait écoutés. Vous promettez la même chose, et c'est vous qui auriez le pouvoir de ne pas le faire. Alors ? »
+> Votre programme met fin au présidentialisme (un régime où le président concentre le pouvoir). Une ancienne membre de la Convention citoyenne pour le climat, l'une des 150 personnes tirées au sort en 2019, vous arrête à la sortie d'une réunion. Le référendum annoncé pour inscrire l'environnement à l'article 1 de la Constitution n'a jamais eu lieu : le Sénat a voté une autre rédaction que l'Assemblée en 2021, et le projet a été abandonné. « On nous a promis qu'on serait écoutés. Vous promettez la même chose, et c'est vous qui auriez le pouvoir de ne pas le faire. Alors ? »
 
-Les réponses : promettre de soumettre au vote, sans les modifier, les propositions d'une assemblée citoyenne ; défendre le dernier mot du Parlement sur les propositions citoyennes ; promettre par écrit de renoncer à la dissolution ; lui proposer de rédiger la promesse avec vous.
+Les réponses : promettre de soumettre au vote, sans les modifier, les propositions d'une assemblée citoyenne ; défendre le dernier mot du Parlement sur les propositions citoyennes ; promettre par écrit de renoncer à la dissolution (le droit de renvoyer les députés devant les électeurs) ; lui proposer de rédiger la promesse avec vous ; promettre une grande consultation citoyenne, sans en fixer la portée.
 
 ## Le moment choisi
 

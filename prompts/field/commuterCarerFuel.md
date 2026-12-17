@@ -19,9 +19,9 @@
 
 > **La TVA à la pompe, pour qui ?**
 >
-> Votre programme veut une TVA à 5,5 % sur l'énergie et les carburants. Une aide-soignante de 39 ans, qui fait chaque jour quarante kilomètres en voiture pour aller à l'hôpital, serait parmi les premières à y gagner à la pompe. Mais la directive européenne sur la TVA ne prévoit pas de taux réduit pour les carburants. « Si Bruxelles dit non, qu'est-ce qu'il me reste ? Et ceux qui ne roulent presque pas, ils gagnent quoi ? »
+> Votre programme veut une TVA à 5,5 % sur l'énergie et les carburants. Une aide-soignante de 39 ans, qui fait chaque jour quarante kilomètres en voiture pour aller à l'hôpital, serait parmi les premières à y gagner à la pompe. Mais la directive européenne sur la TVA (la règle commune aux pays de l'Union) ne prévoit pas de taux réduit pour les carburants. « Si Bruxelles dit non, qu'est-ce qu'il me reste ? Et ceux qui ne roulent presque pas, ils gagnent quoi ? »
 
-Les réponses : promettre de demander à Bruxelles une dérogation pour les carburants ; proposer la TVA à 5,5 % sur l'électricité et le gaz seulement ; proposer un chèque carburant pour les gros rouleurs, à la place ; défendre la baisse sur les carburants, quoi qu'en dise la directive.
+Les réponses : promettre de demander à Bruxelles une dérogation pour les carburants ; proposer la TVA à 5,5 % sur l'électricité et le gaz seulement ; proposer un chèque carburant pour les gros rouleurs, à la place ; défendre la baisse sur les carburants, quoi qu'en dise la directive ; promettre une étude sur l'ensemble des taxes sur les carburants.
 
 ## Le moment choisi
 

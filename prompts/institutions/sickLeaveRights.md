@@ -19,9 +19,9 @@
 
 > **Les congés rendus par Bruxelles**
 >
-> Votre programme veut un bouclier constitutionnel : la loi française passerait avant le droit européen, pour l'immigration d'abord. À la sortie d'un atelier, une ouvrière vous parle de son long arrêt après un accident du travail. Le code du travail ne lui reconnaissait pas tous ses congés payés de cette période. Elle les a récupérés grâce à la Cour de cassation, qui a écarté la loi française au nom d'une directive européenne. Depuis, une loi de 2024 a mis le code du travail en conformité. Un avocat en droit social vous le confirme. Un patron de PME présent ajoute que ces décisions coûtent cher aux petites entreprises. « Votre bouclier, il protège qui, au juste ? »
+> Votre programme veut un bouclier constitutionnel : la loi française passerait avant le droit européen, pour l'immigration d'abord. À la sortie d'un atelier, une ouvrière vous parle de son long arrêt après un accident du travail. Le code du travail ne lui reconnaissait pas tous ses congés payés de cette période. Elle les a récupérés grâce à la Cour de cassation (la plus haute juridiction pour ce type de litige), qui a écarté la loi française au nom d'une directive européenne (une règle commune aux pays de l'Union). Depuis, une loi de 2024 a mis le code du travail en conformité. Un avocat en droit social vous le confirme. Un patron de PME présent ajoute que ces décisions coûtent cher aux petites entreprises. « Votre bouclier, il protège qui, au juste ? »
 
-Les réponses : promettre que le bouclier ne viserait que l'immigration ; promettre de garder ces droits dans le code du travail, quoi que change le bouclier ; défendre le bouclier tel quel ; promettre que les droits des salariés seront votés par le Parlement français, pas décidés ailleurs.
+Les réponses : promettre que le bouclier ne viserait que l'immigration ; promettre de garder ces droits dans le code du travail, quoi que change le bouclier ; défendre le bouclier tel quel ; promettre que les droits des salariés seront votés par le Parlement français, pas décidés ailleurs ; promettre un examen juridique précis des droits concernés avant de trancher.
 
 ## Le moment choisi
 

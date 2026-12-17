@@ -19,9 +19,9 @@
 
 > **Le verger de noisetiers**
 >
-> Votre programme sort des pesticides de synthèse. Au bord d'un verger de noisetiers, un producteur vous rappelle qu'en 2025, le Conseil constitutionnel a censuré le retour d'un insecticide que son syndicat réclamait pour sa culture. Il a lu les études sur la santé de ses voisins, et il ne dit pas le contraire. « Dites-moi ce que je mets sur mes arbres. Et dites-moi qui m'achètera mes noisettes si celles d'ailleurs sont traitées. »
+> Votre programme sort des pesticides de synthèse (produits chimiques qui protègent les cultures). Au bord d'un verger de noisetiers, un producteur vous rappelle qu'en 2025, le Conseil constitutionnel a censuré le retour d'un insecticide que son syndicat réclamait pour sa culture. Il a lu les études sur la santé de ses voisins, et il ne dit pas le contraire. « Dites-moi ce que je mets sur mes arbres. Et dites-moi qui m'achètera mes noisettes si celles d'ailleurs sont traitées. »
 
-Les réponses : défendre la sortie des pesticides de synthèse, sans exception de culture ; promettre un calendrier de sortie culture par culture ; promettre que les produits importés devront respecter les mêmes règles ; proposer de passer une journée de récolte dans son verger.
+Les réponses : défendre la sortie des pesticides de synthèse, sans exception de culture ; promettre un calendrier de sortie culture par culture ; promettre que les produits importés devront respecter les mêmes règles ; proposer de passer une journée de récolte dans son verger ; répondre qu'on avancera avec les agriculteurs, sans date ferme.
 
 ## Le moment choisi
 

@@ -21,7 +21,7 @@
 >
 > Votre programme ferme les centrales nucléaires peu à peu. À la sortie d'une centrale, un technicien de maintenance vous parle de Fessenheim, arrêtée en 2020 : les élus du secteur avaient parlé d'une double peine, les emplois d'abord, les recettes de la commune ensuite. Sa fille est au collège du village, et sa commune vit des taxes de la centrale. « Vous fermez. Très bien. Et nous, on devient quoi ? »
 
-Les réponses : défendre le calendrier de fermeture, avec un reclassement pour chaque salarié ; promettre un calendrier négocié avec les élus de chaque commune ; promettre les emplois de la centrale dans les énergies renouvelables de la région ; promettre que la commune gardera ses recettes pendant le démantèlement.
+Les réponses : défendre le calendrier de fermeture, avec un nouvel emploi proposé à chaque salarié ; promettre un calendrier négocié avec les élus de chaque commune ; promettre les emplois de la centrale dans les énergies renouvelables de la région ; promettre que la commune gardera ses recettes pendant le démantèlement ; promettre un grand plan d'avenir pour les communes de centrales.
 
 ## Le moment choisi
 

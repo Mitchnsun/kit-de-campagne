@@ -19,9 +19,9 @@
 
 > **Une semaine de plus, qui la remplace ?**
 >
-> Votre programme accorde une sixième semaine de congés payés. Dans un Ehpad associatif de Saint-Pierre, à La Réunion, en sous-effectif, une aide-soignante de 41 ans vous dit qu'une semaine de plus lui ferait du bien. Mais, ajoute-t-elle, cette semaine-là, ses collègues feront ses gardes, et personne n'est prévu pour les remplacer. La directrice, à côté, ne dit rien : elle fait ses comptes. « Pour moi, ce serait une bonne nouvelle. Pour elles, une semaine de plus à tenir. »
+> Votre programme accorde une sixième semaine de congés payés. Dans un Ehpad (établissement d'hébergement pour personnes âgées dépendantes) associatif de Saint-Pierre, à La Réunion, en sous-effectif, une aide-soignante de 41 ans vous dit qu'une semaine de plus lui ferait du bien. Mais, ajoute-t-elle, cette semaine-là, ses collègues feront ses gardes, et personne n'est prévu pour les remplacer. La directrice, à côté, ne dit rien : elle fait ses comptes. « Pour moi, ce serait une bonne nouvelle. Pour elles, une semaine de plus à tenir. »
 
-Les réponses : défendre la sixième semaine pour toutes et tous, dès la première année ; promettre que la semaine s'ouvre avec des embauches de remplacement dans le soin ; promettre de la généraliser par étapes, en commençant par les métiers pénibles ; rappeler que la cinquième semaine date de 1982 et que chacune a été une conquête.
+Les réponses : défendre la sixième semaine pour toutes et tous, dès la première année ; promettre que la semaine s'ouvre avec des embauches de remplacement dans le soin ; promettre de la généraliser par étapes, en commençant par les métiers pénibles ; rappeler que la cinquième semaine date de 1982 et que chacune a été une conquête ; promettre une concertation avec les soignantes, les soignants et les employeurs avant de fixer la date.
 
 ## Le moment choisi
 

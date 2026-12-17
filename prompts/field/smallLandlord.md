@@ -21,7 +21,7 @@
 >
 > Votre programme gèle puis plafonne les loyers. Dans une ville moyenne, une retraitée vous montre le studio qu'elle loue depuis dix ans : c'est ce loyer qui boucle ses fins de mois. Au rez-de-chaussée, son locataire, apprenti, a mis trois mois à le trouver. Elle sait que votre plafond fera baisser le loyer, et que la chaudière du studio est à remplacer. « Lui, je ne veux pas le mettre dehors. Mais moi, je vis de quoi ? »
 
-Les réponses : défendre le plafonnement pour tous les logements ; promettre d'exempter les propriétaires d'un seul logement ; promettre un plafond assorti de travaux de rénovation accompagnés ; répondre qu'un logement ne peut pas être un complément de pension comme un autre.
+Les réponses : défendre le plafonnement pour tous les logements ; promettre d'exempter les propriétaires d'un seul logement ; promettre un plafond assorti de travaux de rénovation accompagnés ; répondre qu'un logement ne peut pas être un complément de pension comme un autre ; promettre d'écouter propriétaires et locataires avant d'appliquer le plafond.
 
 ## Le moment choisi
 

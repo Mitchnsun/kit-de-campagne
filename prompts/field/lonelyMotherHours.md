@@ -19,9 +19,9 @@
 
 > **Quinze heures, deux enfants**
 >
-> Votre programme fusionne le RSA, la prime d'activité et l'ASS (allocation de solidarité spécifique, celle des chômeurs en fin de droits) en une aide plus basse, avec quinze heures d'activité obligatoires. Dans la permanence d'une association, une mère seule de deux enfants vous écoute. Son fils de sept ans, autiste, n'est accueilli à l'école que le matin, et elle a déjà perdu deux emplois faute de garde l'après-midi et le mercredi. La règle en vigueur depuis 2025 ménage les parents isolés sans mode de garde ; la vôtre ne dit rien de leur cas. « Les quinze heures, je les ferais. Mais pendant ce temps, qui garde mes enfants ? »
+> Votre programme fusionne le RSA (revenu de solidarité active), la prime d'activité (le complément versé aux salaires modestes) et l'ASS (allocation de solidarité spécifique, celle des chômeurs en fin de droits) en une aide plus basse, avec quinze heures d'activité obligatoires. Dans la permanence d'une association, une mère seule de deux enfants vous écoute. Son fils de sept ans, autiste, n'est accueilli à l'école que le matin, et elle a déjà perdu deux emplois faute de garde l'après-midi et le mercredi. La règle en vigueur depuis 2025 ménage les parents isolés sans mode de garde ; la vôtre ne dit rien de leur cas. « Les quinze heures, je les ferais. Mais pendant ce temps, qui garde mes enfants ? »
 
-Les réponses : défendre les quinze heures, avec un accompagnement pour chaque allocataire ; promettre une dispense pour les parents isolés sans mode de garde ; promettre des places d'accueil avant d'exiger les heures ; promettre que le travail paiera toujours plus que l'aide.
+Les réponses : défendre les quinze heures, avec un accompagnement pour chaque personne aidée ; promettre une dispense pour les parents isolés sans mode de garde ; promettre des places d'accueil avant d'exiger les heures ; promettre que le travail paiera toujours plus que l'aide ; promettre un examen au cas par cas de chaque situation, avec les caisses et les associations.
 
 ## Le moment choisi
 

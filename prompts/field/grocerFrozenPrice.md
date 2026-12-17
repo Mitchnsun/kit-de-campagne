@@ -19,9 +19,9 @@
 
 > **Les prix au rayon**
 >
-> Votre programme bloque les prix de l'alimentation, de l'énergie et des carburants par décret. Dans un bourg, le gérant d'une épicerie indépendante vous montre ses factures : il paie ses fournisseurs au prix du jour, et si seul son prix de vente est figé, il vendra à perte. À la caisse, une retraitée recompte ses pièces pour le pain et le lait. « Bloquez, bloquez », dit-elle. Lui n'ose pas répondre devant elle.
+> Votre programme bloque les prix de l'alimentation, de l'énergie et des carburants par décret (une décision du Gouvernement sans vote du Parlement). Dans un bourg, le gérant d'une épicerie indépendante vous montre ses factures : il paie ses fournisseurs au prix du jour, et si seul son prix de vente est figé, il vendra à perte. À la caisse, une retraitée recompte ses pièces pour le pain et le lait. « Bloquez, bloquez », dit-elle. Lui n'ose pas répondre devant elle.
 
-Les réponses : défendre le blocage des prix en magasin, sans attendre ; promettre un blocage limité à six mois, la durée maximale du Code de commerce ; promettre de bloquer aussi les prix chez les grossistes et les grandes enseignes ; demander au gérant quels prix il peut tenir et lesquels le menacent.
+Les réponses : défendre le blocage des prix en magasin, sans attendre ; promettre un blocage limité à six mois, la durée maximale du Code de commerce ; promettre de bloquer aussi les prix chez les grossistes et les grandes enseignes ; demander au gérant quels prix il peut tenir et lesquels le menacent ; promettre un observatoire des prix et des marges.
 
 ## Le moment choisi
 
