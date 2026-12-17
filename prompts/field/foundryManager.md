@@ -52,7 +52,7 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 
 ## Décisions prises sur cette image
 
-- **Le maire de la carte est une maire** : la scène garde un élu au côté du directeur, la carte ne dit rien de son genre.
+- **Une maire dans l'image, « le maire » dans la carte** : le prompt a fait de l'élu une femme, alors que la carte dit « le maire ». En attente de la décision du PO : passer la carte à « la maire », ou régénérer l'image.
 - **Les fondeurs** au four portent leurs protections et restent au fond, de dos.
 
 ## Essais écartés
