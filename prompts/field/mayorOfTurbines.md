@@ -1,6 +1,6 @@
 # `mayorOfTurbines` · La maire et les éoliennes
 
-**Retenue par le PO le 17/12/2026**, au premier essai, avec `primeTime.webp` comme référence. Elle sert telle quelle en clair et en sombre.
+**Retenue par le PO le 17/12/2026**, au second essai, avec `primeTime.webp` comme référence. Elle sert telle quelle en clair et en sombre.
 
 ![La maire et les éoliennes](../../illustrations/field/mayorOfTurbines.webp)
 
@@ -11,7 +11,7 @@
 | Ton | Franc et pratique, un jour de pluie dans l'école d'un village de l'Aisne, les éoliennes à l'horizon |
 | Date | 2026-12-17 |
 | Outil | ChatGPT Images, modèle GPT 6.3 Astra, effort Light |
-| Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px depuis l'image partagée dans la conversation avec Claude, WebP de qualité 75, 215 Ko, sans recadrage |
+| Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px depuis l'image partagée dans la conversation avec Claude, WebP de qualité 75, 212 Ko, sans recadrage |
 | Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
 | Première édition | La prochaine Release qui suit le merge de la PR #735 de l'app |
 
@@ -52,13 +52,13 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 
 ## Décisions prises sur cette image
 
-- **Le toit qui fuit** : la maire montre la tache au plafond, les gouttes tombent dans deux seaux ; ce que paierait le parc éolien est dans l'image.
+- **Le toit qui fuit** : la maire montre la tache au plafond, les gouttes tombent dans trois seaux ; ce que paierait le parc éolien est dans l'image.
 - **Les éoliennes** se devinent à l'horizon des champs, sous la pluie, sans dominer la scène.
 - **Le voisin agriculteur** sur le seuil, les bras croisés, regarde dehors : l'autre avis du village, sans regarder le lecteur.
 
 ## Essais écartés
 
-Aucun.
+- Une première image du même prompt, retenue puis remplacée par le PO le même jour : celle-ci est mieux.
 
 ## Retouches
 
@@ -70,8 +70,8 @@ Faite par Claude le 17/12/2026 sur l'image envoyée, l'image retenue par le PO l
 
 - [x] Aucun texte lisible : les dessins d'enfants au mur sont sans aucun mot, le tableau est vide.
 - [x] Aucun sosie d'une personne réelle.
-- [x] Le candidat du joueur est hors champ : seulement son imperméable mouillé, plié sur une table.
+- [x] Le candidat du joueur est hors champ : seulement son imperméable mouillé, posé sur une table.
 - [x] Mains, visages et foules sans défaut visible à 343 px de large : la main de la maire qui montre le plafond ; le voisin a les bras croisés.
-- [x] Aucune couleur ni aucun logo de parti (le jaune est celui de l'imperméable et d'un seau). Des personnes variées par l'âge, le corps, l'origine et la coiffure.
+- [x] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
 - [x] Image en 16:9, sans recadrage.
 - [x] Lisible sur la page de l'événement, en clair et en sombre.
