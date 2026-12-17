@@ -1,8 +1,8 @@
-# `reservoirViolence` · Les gendarmes et les bassines
+# `reservoirViolence` · Sainte-Soline et les bassines
 
 **Retenue par le PO le 17/12/2026**, au premier essai, avec `primeTime.webp` comme référence. Elle sert telle quelle en clair et en sombre.
 
-![Les gendarmes et les bassines](../../illustrations/polemic/reservoirViolence.webp)
+![Sainte-Soline et les bassines](../../illustrations/polemic/reservoirViolence.webp)
 
 | Champ | Valeur |
 | --- | --- |
@@ -17,7 +17,7 @@
 
 ## Texte de la carte
 
-> **Les gendarmes et les bassines**
+> **Sainte-Soline et les bassines**
 >
 > Une agricultrice des Deux-Sèvres, opposée aux réserves d'eau agricoles, vous attend à la sortie d'une réunion. Le 25 mars 2023, à Sainte-Soline, une manifestation interdite par la préfecture depuis le 17 mars a tourné à l'affrontement. La Défenseure des droits a recensé deux cents manifestantes et manifestants blessés, dont au moins quarante gravement, et quarante-sept gendarmes, et elle a relevé des manquements dans le maintien de l'ordre. Elle a vu les images des deux côtés. « Je suis contre cette réserve. Mon voisin irrigue, et je lui dois de lui dire en face. Alors : vous condamnez, oui ou non ? »
 
@@ -56,6 +56,8 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 - **La réserve** se devine à l'horizon de la plaine, longue digue basse, sans dominer la scène.
 - **Le voisin irrigant** sur le seuil la regarde, mal à l'aise et respectueux.
 - **Le texte de la carte** compte désormais les blessés des deux côtés (PO, 17/12/2026), d'après la décision de la Défenseure des droits.
+
+- **Le titre de la carte** devient « Sainte-Soline et les bassines » (PO, 17/12/2026) : l'ancien, « Les gendarmes et les bassines », ne nommait qu'un côté.
 
 ## Essais écartés
 
