@@ -1,0 +1,105 @@
+{
+  "id": "pastSpeakingTime",
+  "retrievedOn": "2026-12-16",
+  "sources": [
+    {
+      "producer": "Arcom, data.gouv.fr",
+      "publication": "Temps de parole des candidats - Election présidentielle 2022",
+      "publishedOn": "2025-10-09"
+    }
+  ],
+  "headline": { "series": "mostExposed", "period": "2022-03-07", "value": 158.571, "trend": null },
+  "series": [
+    {
+      "id": "mostExposed",
+      "frequency": "daily",
+      "unit": "hours",
+      "points": [["2022-03-07", 158.571]]
+    },
+    {
+      "id": "leastExposed",
+      "frequency": "daily",
+      "unit": "hours",
+      "points": [["2022-03-07", 6.877]]
+    },
+    {
+      "id": "candidates",
+      "frequency": "daily",
+      "unit": "hours",
+      "points": [
+        ["2022-03-07", 883.051],
+        ["2022-03-27", 302.31],
+        ["2022-04-08", 172.666]
+      ]
+    },
+    {
+      "id": "others",
+      "frequency": "daily",
+      "unit": "hours",
+      "points": [
+        ["2022-03-07", 39.683],
+        ["2022-03-27", 0],
+        ["2022-04-08", 0]
+      ]
+    }
+  ],
+  "lists": [
+    {
+      "id": "equity",
+      "unit": "hours",
+      "period": "2022-03-07",
+      "rows": [
+        ["MACRON Emmanuel", 158.571],
+        ["PÉCRESSE Valérie", 158.486],
+        ["LE PEN Marine", 151.654],
+        ["ZEMMOUR Éric", 108.757],
+        ["MÉLENCHON Jean-Luc", 102.994],
+        ["JADOT Yannick", 70.613],
+        ["HIDALGO Anne", 55.573],
+        ["ROUSSEL Fabien", 37.197],
+        ["DUPONT-AIGNAN Nicolas", 15.669],
+        ["ARTHAUD Nathalie", 8.638],
+        ["LASSALLE Jean", 8.022],
+        ["POUTOU Philippe", 6.877]
+      ]
+    },
+    {
+      "id": "enhancedEquity",
+      "unit": "hours",
+      "period": "2022-03-27",
+      "rows": [
+        ["MACRON Emmanuel", 63.659],
+        ["LE PEN Marine", 47.651],
+        ["PÉCRESSE Valérie", 46.488],
+        ["MÉLENCHON Jean-Luc", 35.663],
+        ["ZEMMOUR Éric", 29.002],
+        ["JADOT Yannick", 20.761],
+        ["HIDALGO Anne", 19.236],
+        ["ROUSSEL Fabien", 15.101],
+        ["DUPONT-AIGNAN Nicolas", 8.361],
+        ["LASSALLE Jean", 5.89],
+        ["ARTHAUD Nathalie", 5.711],
+        ["POUTOU Philippe", 4.788]
+      ]
+    },
+    {
+      "id": "equality",
+      "unit": "hours",
+      "period": "2022-04-08",
+      "rows": [
+        ["LE PEN Marine", 14.612],
+        ["MACRON Emmanuel", 14.61],
+        ["JADOT Yannick", 14.56],
+        ["ARTHAUD Nathalie", 14.537],
+        ["PÉCRESSE Valérie", 14.517],
+        ["ROUSSEL Fabien", 14.504],
+        ["MÉLENCHON Jean-Luc", 14.419],
+        ["DUPONT-AIGNAN Nicolas", 14.378],
+        ["ZEMMOUR Éric", 14.347],
+        ["LASSALLE Jean", 14.273],
+        ["HIDALGO Anne", 14.189],
+        ["POUTOU Philippe", 13.72]
+      ]
+    }
+  ]
+}
