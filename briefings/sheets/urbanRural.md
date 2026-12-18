@@ -5,7 +5,7 @@
 | Champ | Valeur |
 | --- | --- |
 | Indicateur | `urbanRural`, dossier « Électorat » (`electorate`), page de type carte, ticket #23 de l'app (statut `planned` : les chiffres et la fiche avant la page) |
-| Données | `briefings/data/urbanRural.json`, écrit par `yarn briefings urbanRural` le 2026-11-02 |
+| Données | `briefings/data/urbanRural.json`, écrit par `yarn briefings urbanRural` le 2026-12-18 |
 | Sources | Insee, « La grille de densité 2025 », https://www.insee.fr/fr/information/8571524 (en français seulement ; la définition a une page anglaise : https://www.insee.fr/en/metadonnees/definition/c2343), fichier `fichier_diffusion_2026.xlsx`, onglet « Maille communale », « Mise en ligne le 15/05/2026 », géographie au 01/01/2026 ; Licence Ouverte 2.0 ; la carte cite aussi « IGN, ADMIN EXPRESS COG CARTO PE » (`departments.json`) |
 | Série | `ruralPopulationShare` : part de la population vivant dans une commune rurale (`DENS` = 3), 2023, 32,092 % |
 | Carte | `ruralPopulationShare` des 101 départements, de Paris (0 %) à la Creuse (88,8 %) ; l'Ain à 48,2 % (le `P_RURAL` de l'onglet départemental, 52,5 %, compte les carreaux ruraux, pas les communes) |
@@ -236,6 +236,7 @@ Sources qui n'ont pas pu être lues (valeurs citées dans aucune conclusion ci-d
 ## Mises à jour
 
 - **16/11/2026** (Mitchnsun/moi-president#457) : notes « À savoir » relues (revue d'un joueur, réécriture, recherches et contre-vérification par des agents Claude, modèle Sonnet, validées par le PO) ; notes (← ancien numéro) : 1 ← 3 réécrite, 2 ← 1, 3 ← 4 réécrite, 4 ← 2.
+- **18/12/2026** : `yarn briefings urbanRural` relancé, aucune donnée changée ; la grille de densité 2025 reste celle du 15/05/2026.
 
 ## Relecture
 
