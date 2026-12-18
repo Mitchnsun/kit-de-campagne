@@ -1,11 +1,16 @@
 {
   "id": "registeredVoters",
-  "retrievedOn": "2026-12-01",
+  "retrievedOn": "2026-12-18",
   "sources": [
     {
       "producer": "Insee",
       "publication": "Caractéristiques du corps électoral",
       "publishedOn": "2026-08-01"
+    },
+    {
+      "producer": "Cleiss",
+      "publication": "Rapport statistique 2025, partie 7 : Les Français expatriés",
+      "publishedOn": "2026-12-04"
     }
   ],
   "headline": { "series": "voters", "period": "2026", "value": 50187093, "trend": "up" },
@@ -64,6 +69,39 @@
         ["age65to79", 94],
         ["age80plus", 93],
         ["all", 95]
+      ]
+    },
+    {
+      "id": "consularRegisterByCountry",
+      "unit": "count",
+      "period": "2025",
+      "sourceId": "CLEISS, rapport 2025, partie 7",
+      "values": [
+        ["switzerland", 168881],
+        ["unitedStates", 168529],
+        ["unitedKingdom", 141242],
+        ["belgium", 126452],
+        ["canada", 119545],
+        ["germany", 93281],
+        ["spain", 85201],
+        ["israel", 75000],
+        ["morocco", 58016],
+        ["italy", 35432],
+        ["thailand", 16070]
+      ]
+    },
+    {
+      "id": "over60ShareByCountry",
+      "unit": "percent",
+      "period": "2025",
+      "sourceId": "CLEISS, rapport 2025, partie 7",
+      "values": [
+        ["portugal", 32],
+        ["greece", 29],
+        ["thailand", 29],
+        ["india", 28],
+        ["madagascar", 28],
+        ["lebanon", 26]
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "id": "unemploymentRules",
-  "retrievedOn": "2026-12-01",
+  "retrievedOn": "2026-12-18",
   "sources": [
     {
       "producer": "Unédic",
@@ -64,6 +64,14 @@
   ],
   "provisions": [
     {
+      "id": "affiliation",
+      "article": "Règlement général annexé à la convention du 15 novembre 2024, art. 3, § 1er",
+      "quote": "Elle doit être au moins égale à 130 jours travaillés ou 910 heures travaillées : au cours des 24 mois qui précèdent la fin du contrat de travail (terme du préavis) pour les salariés âgés de moins de 55 ans à la date de la fin de leur contrat de travail ; […]",
+      "source": 0,
+      "value": 130,
+      "unit": "count"
+    },
+    {
       "id": "maxUnder55",
       "article": "Règlement général annexé à la convention du 15 novembre 2024, art. 9, § 4, 2°",
       "quote": "Après application du coefficient réducteur prévu au second alinéa du 1° du §1 du présent article, les durées maximales d’indemnisation correspondent à : 548 jours calendaires pour les salariés privés d’emploi âgés de moins 55 ans à la date de fin de leur contrat de travail ; […]",
@@ -85,6 +93,14 @@
       "quote": "685 jours calendaires pour les salariés privés d’emploi âgés d’au moins 55 ans et de moins de 57 ans à la date de fin de leur contrat de travail ; 822 jours calendaires pour les salariés privés d’emploi âgés de 57 ans et plus à la date de fin de leur contrat de travail.",
       "source": 0,
       "value": 822,
+      "unit": "count"
+    },
+    {
+      "id": "capBeforeCoefficient",
+      "article": "Règlement général annexé à la convention du 15 novembre 2024, art. 9, § 4, 1°",
+      "quote": "Pour les salariés privés d'emploi âgés de moins de 55 ans à la date de fin de leur contrat de travail, la durée d’indemnisation ne peut être supérieure à 730 jours calendaires. […]",
+      "source": 0,
+      "value": 730,
       "unit": "count"
     },
     {

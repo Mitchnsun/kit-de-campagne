@@ -1,6 +1,6 @@
 {
   "id": "housingAid",
-  "retrievedOn": "2026-12-16",
+  "retrievedOn": "2026-12-18",
   "sources": [
     {
       "producer": "SDES",
@@ -31,6 +31,11 @@
       "producer": "Ministère chargé du Logement (DGALN-DHUP)",
       "publication": "Les aides personnelles au logement, Bilan 2022",
       "publishedOn": "2023-09-28"
+    },
+    {
+      "producer": "Fédération des acteurs de la solidarité et UNICEF France",
+      "publication": "Baromètre 2026 des Enfants à la rue",
+      "publishedOn": "2026-08-26"
     }
   ],
   "headline": {
@@ -156,6 +161,18 @@
         "2026": "projection"
       },
       "points": [["2026", 203000]]
+    },
+    {
+      "id": "childrenWithoutShelter",
+      "frequency": "annual",
+      "unit": "count",
+      "points": [
+        ["2022", 1658],
+        ["2023", 1990],
+        ["2024", 2043],
+        ["2025", 2159],
+        ["2026", 2355]
+      ]
     },
     {
       "id": "meanRentAl",

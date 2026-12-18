@@ -15,7 +15,9 @@
 
 | Règle | Article | Chiffre |
 | --- | --- | --- |
+| `affiliation` | Règlement général, art. 3, § 1er : 130 jours travaillés ou 910 heures « au cours des 24 mois qui précèdent la fin du contrat de travail » pour les moins de 55 ans (36 mois à 55 ans et plus), soit six mois de travail sur vingt-quatre ; carte `reformLoser` | 130 jours |
 | `maxUnder55`, `max55to56`, `max57AndOver` | Règlement général, art. 9, § 4, 2° (le texte écrit « âgés de moins 55 ans », sans « de ») | 548, 685, 822 jours |
+| `capBeforeCoefficient` | Règlement général, art. 9, § 4, 1° (la durée d'indemnisation, avant le coefficient, « ne peut être supérieure à 730 jours calendaires » pour les moins de 55 ans) : le maximum qu'avait la durée avant le coefficient du décret n° 2023-33, soit 24 mois ; l'Unédic le dit aussi, par son complément de fin de droits qui porte la durée maximale à 730 jours pour les moins de 53 ans (« Assurance chômage : ce qui entre en vigueur au 1er février », https://www.unedic.org/actualites/assurance-chomage-ce-qui-entre-en-vigueur-au-1er-fevrier, lue le 18/12/2026) ; cartes `rightsEndSoon` (ouvrier de 44 ans) | 730 jours |
 | `coefficient` | Règlement général, art. 9, § 1er, 1°, al. 2 | 0,75 |
 | `floor` | Règlement général, art. 9, § 4, 1°, al. 1 | 182 jours |
 | `floorFirstEntrants` | Règlement général, art. 9, § 4, 1°, al. 1, seconde phrase (en application de l'art. 3, § 1er bis) : primo-entrants, depuis le 1er avril 2026 | 152 jours |
@@ -43,6 +45,8 @@ Faite le 25/11/2026 par un agent Claude (modèle Sonnet) qui a ouvert chaque tex
 
 - **25/11/2026** : la quatrième source, la fiche « Durée d'indemnisation » de l'Unédic, est remplacée par le décret n° 2023-33, qui fixe la date du calendrier ; les textes lus sur Légifrance dans un navigateur le 25/11/2026 (`research/briefings-quiz-2026-11/releve-navigateur-legifrance.md` de l'app).
 - **01/12/2026** : texte consolidé du règlement général (version du 01/09/2026, avenants n° 1 et 2) rouvert : les 11 citations sont conformes mot pour mot ; une règle de plus, `floorFirstEntrants` : « Toutefois, en application du §1er bis de l'article 3, la durée minimale d'indemnisation ne peut être inférieure à 152 jours calendaires. » (art. 9, § 4, 1°, al. 1 ; primo-entrants, 5 mois de travail au lieu de 6 depuis le 01/04/2026, décret n° 2026-214 du 28/03/2026, arrêté du 28/03/2026, loi n° 2025-989 du 24/10/2025, non lus sur Légifrance) ; fiche Unédic « Durée d'indemnisation » (05/10/2026), circulaire n° 2026-06 et IR n° 270 (8,2 % au 3e trimestre 2026) relus.
+
+- **18/12/2026** (Mitchnsun/moi-president#748) : deux règles de plus, `affiliation` (art. 3, § 1er) et `capBeforeCoefficient` (art. 9, § 4, 1°), citations relues dans le texte consolidé de l'Unédic (version du 01/09/2026), caractère pour caractère par script. Le plafond de 730 jours est écrit au présent dans le texte en vigueur : c'est la durée avant le coefficient de 0,75, la même qu'avant la réforme de 2023 pour une personne de moins de 53 ans ; l'ancien règlement (décret n° 2019-797) n'a pas été relu.
 
 ## Relecture
 
