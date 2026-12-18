@@ -1,6 +1,6 @@
 {
   "id": "publicFinances",
-  "retrievedOn": "2026-12-03",
+  "retrievedOn": "2026-12-18",
   "sources": [
     {
       "producer": "Insee",
@@ -15,7 +15,7 @@
     {
       "producer": "Insee",
       "publication": "Dette trimestrielle des administrations publiques au sens de Maastricht",
-      "publishedOn": "2026-09-29"
+      "publishedOn": "2026-12-18"
     }
   ],
   "headline": { "series": "deficitShare", "period": "2025", "value": 5.1, "trend": "down" },
@@ -718,8 +718,9 @@
         ["2025-Q2", 115.2],
         ["2025-Q3", 117],
         ["2025-Q4", 115.7],
-        ["2026-Q1", 117.5],
-        ["2026-Q2", 119]
+        ["2026-Q1", 117.6],
+        ["2026-Q2", 118.9],
+        ["2026-Q3", 119.6]
       ]
     },
     {
@@ -850,7 +851,8 @@
         ["2025-Q3", 3484.1],
         ["2025-Q4", 3460.1],
         ["2026-Q1", 3535.9],
-        ["2026-Q2", 3595.5]
+        ["2026-Q2", 3593.8],
+        ["2026-Q3", 3631.2]
       ]
     }
   ]
