@@ -1,12 +1,17 @@
 {
   "id": "electricityProduction",
-  "retrievedOn": "2026-12-01",
+  "retrievedOn": "2026-12-18",
   "sources": [
     { "producer": "RTE", "publication": "Bilan électrique 2025", "publishedOn": "2026-02-25" },
     {
       "producer": "RTE",
       "publication": "Production nationale annuelle par filière (2012 à 2025)",
       "publishedOn": "2026-02-25"
+    },
+    {
+      "producer": "RTE",
+      "publication": "Données éCO2mix nationales consolidées et définitives",
+      "publishedOn": "2026-10-06"
     }
   ],
   "headline": { "series": "lowCarbonShare", "period": "2025", "value": 95.2, "trend": null },
@@ -192,6 +197,28 @@
         ["2023", 64.8],
         ["2024", 67.1],
         ["2025", 68.1]
+      ]
+    },
+    {
+      "id": "netExports",
+      "frequency": "annual",
+      "unit": "twh",
+      "sourceId": "ODRÉ éCO2mix, ech_physiques",
+      "points": [
+        ["2012", 46.2],
+        ["2013", 49.1],
+        ["2014", 67.9],
+        ["2015", 64.6],
+        ["2016", 42.3],
+        ["2017", 41],
+        ["2018", 63.7],
+        ["2019", 58.5],
+        ["2020", 45.8],
+        ["2021", 45.1],
+        ["2022", -14.8],
+        ["2023", 50.7],
+        ["2024", 89.6],
+        ["2025", 93.2]
       ]
     }
   ]

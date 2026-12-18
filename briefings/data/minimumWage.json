@@ -1,6 +1,6 @@
 {
   "id": "minimumWage",
-  "retrievedOn": "2026-12-01",
+  "retrievedOn": "2026-12-18",
   "sources": [
     {
       "producer": "Insee",
@@ -10,17 +10,27 @@
     {
       "producer": "Dares",
       "publication": "Les indices de salaire de base",
-      "publishedOn": "2026-09-25"
+      "publishedOn": "2026-12-15"
     },
     {
       "producer": "Insee",
-      "publication": "Les salaires dans le secteur privé en 2024",
+      "publication": "Les salaires dans le secteur privé en 2025",
       "publishedOn": "2026-10-22"
     },
     {
       "producer": "Légifrance",
       "publication": "Décret n° 2026-1082 du 25 novembre 2026 portant relèvement du salaire minimum de croissance",
       "publishedOn": "2026-11-26"
+    },
+    {
+      "producer": "Insee",
+      "publication": "Les salaires dans le secteur privé en 2024",
+      "publishedOn": "2025-10-23"
+    },
+    {
+      "producer": "Insee",
+      "publication": "Les salaires dans le secteur privé en 2023",
+      "publishedOn": "2024-10-23"
     }
   ],
   "headline": { "series": "hourly", "period": "2026-12", "value": 12.51, "trend": "up" },
@@ -983,7 +993,8 @@
         ["2025-Q3", 2],
         ["2025-Q4", 1.7],
         ["2026-Q1", 1.7],
-        ["2026-Q2", 2]
+        ["2026-Q2", 2],
+        ["2026-Q3", 1.9]
       ]
     },
     {
@@ -1022,6 +1033,17 @@
         ["2023", 31862],
         ["2024", 32750],
         ["2025", 33564]
+      ]
+    },
+    {
+      "id": "medianNetWage",
+      "frequency": "annual",
+      "unit": "euro",
+      "sourceId": "Insee Première n° 2132, 2079, 2020",
+      "points": [
+        ["2023", 2183],
+        ["2024", 2190],
+        ["2025", 2238]
       ]
     }
   ]
