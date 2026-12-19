@@ -13,7 +13,7 @@
 | Outil | ChatGPT Images, modèle GPT 6.3 Astra, effort Light |
 | Format rendu | 1672 × 941 (16:9) : retouchée, puis export en 1290 × 726 px depuis l'image partagée dans la conversation avec Claude, WebP de qualité 75, 205 Ko, sans recadrage |
 | Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
-| Première édition | La prochaine édition des illustrations, après `kit-france-2612-0008` |
+| Première édition | `kit-france-2612-0009` |
 
 ## Texte de la carte
 
