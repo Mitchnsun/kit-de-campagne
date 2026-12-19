@@ -1,6 +1,6 @@
 {
   "id": "teacherPay",
-  "retrievedOn": "2026-12-01",
+  "retrievedOn": "2026-12-18",
   "sources": [
     {
       "producer": "DEPP",
@@ -85,6 +85,19 @@
         ["vocational", 2600],
         ["agreges", 3040],
         ["all", 2340]
+      ]
+    },
+    {
+      "id": "medianByBody",
+      "unit": "euro",
+      "period": "2024",
+      "sourceId": "NI 26-36 figure 2, Médiane",
+      "values": [
+        ["schoolTeachers", 2770],
+        ["certified", 3070],
+        ["physicalEducation", 3130],
+        ["vocational", 3340],
+        ["agreges", 4030]
       ]
     },
     {
