@@ -1,6 +1,6 @@
 # `freeFlowFine` · Le péage sans barrière
 
-**Image à générer** : elle n'a pas encore été produite ni validée par le PO. Le fichier `illustrations/field/freeFlowFine.webp` n'existe pas encore ; les champs marqués « à renseigner » se remplissent à la génération.
+**Validée par le PO le 20/12/2026**, au premier essai. Elle sert telle quelle en clair et en sombre.
 
 ![Le péage sans barrière](../../illustrations/field/freeFlowFine.webp)
 
@@ -9,11 +9,11 @@
 | Carte | `freeFlowFine`, catégorie `field` (Rencontre), une des cartes des régions de l'Hexagone (PO, 15/12/2026), ajoutée le 20/12/2026 |
 | Style | Reportage dessiné |
 | Ton | Tendu |
-| Date | à renseigner (génération) |
+| Date | 2026-12-20 |
 | Outil | ChatGPT Images, modèle GPT 6.3 Astra, effort Light |
-| Format rendu | à renseigner (16:9, export en 1290 × 726 px, WebP de qualité 75, sans recadrage) |
-| Fichier d'origine | à renseigner |
-| Première édition | à renseigner |
+| Format rendu | 1672 × 941 (16:9), sans recadrage, export en 1290 × 726 px, WebP de qualité 75, 216 Ko, fait depuis la copie partagée dans la conversation avec Claude |
+| Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
+| Première édition | À renseigner à la Release qui la publie |
 
 ## Texte de la carte
 
@@ -50,7 +50,7 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 
 ## Décisions prises sur cette image
 
-À renseigner à la génération. Points d'attention : aucun texte lisible sur les courriers (des barres grises), aucun nom ni logo de société d'autoroutes sur le portique, le téléphone ou la camionnette ; le personnage est un artisan, jamais un cliché.
+Gardée au premier essai : les trois courriers ne portent que des barres grises, le portique au loin n'a ni panneau ni logo, la camionnette est blanche et sans inscription, le téléphone est posé face contre l'établi. L'artisan, un doigt sur le courrier du milieu, regarde le candidat : inquiet et contenu, sans cliché. Les outils de maçon (truelle, taloche) et les parpaings sur l'étagère disent le métier sans un mot.
 
 ## Essais écartés
 
@@ -62,13 +62,11 @@ Aucune.
 
 ## Relecture
 
-À faire à la génération.
-
-- [ ] Aucun texte lisible : les courriers, le téléphone, le portique (sans panneau), la camionnette, les gants et les vêtements compris.
-- [ ] Le personnage coupé seulement par le cadre ou l'établi.
-- [ ] Aucun sosie d'une personne réelle.
-- [ ] Le candidat du joueur est hors champ : seuls les gants de cuir sur l'établi, au premier plan.
-- [ ] Mains et visages sans défaut visible à 343 px de large.
-- [ ] Aucune couleur ni aucun logo de parti, aucun logo de société d'autoroutes.
-- [ ] En 3:2 : rien d'important dans les 80 px du haut et du bas.
-- [ ] Lisible sur la page de l'événement, en clair et en sombre.
+- [x] Aucun texte lisible : les courriers (des barres grises), le téléphone (retourné), le portique (sans panneau), la camionnette, les gants et les vêtements compris.
+- [x] Le personnage coupé seulement par l'établi.
+- [x] Aucun sosie d'une personne réelle.
+- [x] Le candidat du joueur est hors champ : seuls les gants de cuir sur l'établi, au premier plan.
+- [x] Mains et visages sans défaut visible à 343 px de large : l'index qui pointe le courrier, l'autre main à plat, cinq doigts.
+- [x] Aucune couleur ni aucun logo de parti, aucun logo de société d'autoroutes.
+- [x] En 3:2 : sans objet, l'image est en 16:9.
+- [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app, une fois la carte publiée.
