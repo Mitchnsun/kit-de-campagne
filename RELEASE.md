@@ -138,7 +138,7 @@ Ensuite, remplir « Première édition » (par exemple `kit-france-2611-0001`) d
 
 L'app connaît le tag de la dernière Release du kit : `KIT_KNOWN_RELEASE` dans `utils/kit.ts` du dépôt de l'app. Un joueur dont le kit est plus ancien que ce tag voit « Nouvelle édition » dans le tiroir, et la page du kit lui dit qu'une nouvelle édition est sortie, au-dessus de « Rechercher une mise à jour ». L'app n'interroge pas le réseau pour cela : l'annonce arrive avec la mise à jour de l'app.
 
-Après chaque Release, dans le dépôt de l'app, remplacer la valeur de `KIT_KNOWN_RELEASE` par le nouveau tag (`$EDITION`), dans une pull request vers `master`. L'annonce part avec la prochaine version publiée de l'app. Le tag doit être celui d'une édition que cette version lit : sa version minimale de l'app n'est pas plus récente que celle de la version à publier. Le guide « Publish a Version » de l'app (`docs/GUIDES.md`) le revérifie avant chaque version.
+Après chaque Release, dans le dépôt de l'app, remplacer la valeur de `KIT_KNOWN_RELEASE` par le nouveau tag (`$EDITION`), celui d'une Release publiée (jamais d'un brouillon : son manifeste ne serait jamais lu, et l'annonce resterait affichée chez tous les joueurs qui ont un kit), dans une pull request vers `master`. L'annonce part avec la prochaine version publiée de l'app. Le tag doit être celui d'une édition que cette version lit : sa version minimale de l'app n'est pas plus récente que celle de la version à publier. Le guide « Publish a Version » de l'app (`docs/GUIDES.md`) le revérifie avant chaque version.
 
 ## Corriger une édition publiée
 
