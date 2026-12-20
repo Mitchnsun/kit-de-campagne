@@ -1,0 +1,118 @@
+{
+  "id": "competitivenessRankings",
+  "retrievedOn": "2026-12-20",
+  "sources": [
+    {
+      "producer": "IMD World Competitiveness Center",
+      "publication": "IMD World Competitiveness Ranking 2026",
+      "publishedOn": "2026-06-18"
+    },
+    {
+      "producer": "OMPI",
+      "publication": "Global Innovation Index 2026: Powering entrepreneurs at the frontier of science",
+      "publishedOn": "2026-09-29"
+    }
+  ],
+  "headline": {
+    "series": "imd",
+    "period": "2026",
+    "value": 36,
+    "trend": "up"
+  },
+  "series": [
+    {
+      "id": "imd",
+      "frequency": "annual",
+      "unit": "rank",
+      "points": [
+        [
+          "2016",
+          32
+        ],
+        [
+          "2017",
+          31
+        ],
+        [
+          "2018",
+          28
+        ],
+        [
+          "2019",
+          31
+        ],
+        [
+          "2020",
+          32
+        ],
+        [
+          "2021",
+          29
+        ],
+        [
+          "2022",
+          28
+        ],
+        [
+          "2023",
+          33
+        ],
+        [
+          "2024",
+          31
+        ],
+        [
+          "2025",
+          32
+        ],
+        [
+          "2026",
+          36
+        ]
+      ]
+    },
+    {
+      "id": "gii",
+      "frequency": "annual",
+      "unit": "rank",
+      "points": [
+        [
+          "2018",
+          16
+        ],
+        [
+          "2019",
+          16
+        ],
+        [
+          "2020",
+          12
+        ],
+        [
+          "2021",
+          11
+        ],
+        [
+          "2022",
+          12
+        ],
+        [
+          "2023",
+          11
+        ],
+        [
+          "2024",
+          12
+        ],
+        [
+          "2025",
+          13
+        ],
+        [
+          "2026",
+          13
+        ]
+      ]
+    }
+  ]
+}
