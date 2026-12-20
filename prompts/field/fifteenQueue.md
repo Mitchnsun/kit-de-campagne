@@ -45,8 +45,6 @@ Constraints: realistic proportions, natural expressions, never cartoonish or car
 
 Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and the bottom 80 px free of anything important (faces, hands, the main action): they will be cropped.
 
-Draw every outline with continuous pencil lines (no dashed contours on clothes or objects), and keep the faces, the skin and the sky free of heavy cross-hatched texture: light washes on the warm paper, like the reference. No brand logos or stripes on any clothing or shoes.
-
 Draw every outline with continuous pencil lines (no dashed contours on clothes or objects), and keep the faces, the skin and the screens free of heavy cross-hatched texture: light washes on the warm paper, like the reference. No brand logos or stripes on any clothing or shoes.
 ```
 
