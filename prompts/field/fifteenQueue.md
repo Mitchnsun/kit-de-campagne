@@ -1,17 +1,19 @@
 # `fifteenQueue` · Le casque de la régulation
 
-**À générer** : prompt écrit le 20/12/2026, aucune image encore. À remplir une fois l'image validée par le PO (date, essais, format rendu, relecture).
+**Validée par le PO le 20/12/2026**, au premier essai. Elle sert telle quelle en clair et en sombre.
+
+![Le casque de la régulation](../../illustrations/field/fifteenQueue.webp)
 
 | Champ | Valeur |
 | --- | --- |
 | Carte | `fifteenQueue`, catégorie `field` (Rencontre), poids 0,10, toute semaine, sans condition (le 15 saturé, Mitchnsun/moi-president#768, PO, 20/12/2026) |
 | Style | Reportage dessiné |
 | Ton | Tendu et observateur, la lumière froide des écrans contre les lampes de bureau, le casque tendu pour note claire |
-| Date | à remplir |
+| Date | 2026-12-20 |
 | Outil | ChatGPT Images, modèle GPT 6.3 Astra, effort Light |
-| Format rendu | à remplir |
-| Fichier d'origine | à remplir |
-| Première édition | à remplir |
+| Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px depuis l'image partagée dans la conversation avec Claude, WebP de qualité 75, 178 Ko, sans recadrage |
+| Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
+| Première édition | La prochaine édition des illustrations, après `kit-france-2612-0009` |
 
 ## Texte de la carte
 
@@ -50,25 +52,29 @@ Draw every outline with continuous pencil lines (no dashed contours on clothes o
 
 ## Décisions prises sur cette image
 
-À remplir.
+- Les deux collègues sont à gauche de l'assistante, et non à côté d'elle comme le demandait le prompt : gardé, la scène se lit de gauche à droite jusqu'au casque tendu.
+- La carte murale montre des contours et une rivière, sans aucun nom : gardé.
+- Le câble du casque tendu pend dans le vide : c'est un objet, pas un corps coupé, gardé.
 
 ## Essais écartés
 
-Aucun pour l'instant.
+Aucun.
 
 ## Retouches
 
-Aucune pour l'instant.
+Aucune.
 
 ## Relecture
 
-- [ ] Aucun texte lisible : écrans, carte, badges, tasse et vêtements compris ; ni « 15 » ni « Samu ».
-- [ ] Aucun logo : ni logo d'hôpital ou d'ambulance, ni étoile de vie, ni croix rouge, ni marque de vêtements.
-- [ ] Aucun patient, aucune plaie, aucun sang.
-- [ ] Aucun corps coupé dans le vide.
-- [ ] Aucun sosie d'une personne réelle.
-- [ ] Le candidat du joueur est hors champ : seul le manteau sur la chaise, sans main.
-- [ ] Mains et visages sans défaut visible à 343 px de large.
-- [ ] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
-- [ ] En 3:2 : les 80 px du haut et du bas sans rien d'important.
+Faite le 20/12/2026, validée par le PO le même jour.
+
+- [x] Aucun texte lisible : écrans, carte, badges, tasse et vêtements compris ; ni « 15 » ni « Samu ».
+- [x] Aucun logo : ni logo d'hôpital ou d'ambulance, ni étoile de vie, ni croix rouge, ni marque de vêtements.
+- [x] Aucun patient, aucune plaie, aucun sang.
+- [x] Aucun corps coupé dans le vide.
+- [x] Aucun sosie d'une personne réelle.
+- [x] Le candidat du joueur est hors champ : seul le manteau sur la chaise, sans main.
+- [x] Mains et visages sans défaut visible à 343 px de large.
+- [x] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
+- [x] En 3:2 : sans objet, l'image est en 16:9.
 - [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app.
