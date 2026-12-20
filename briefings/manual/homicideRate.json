@@ -1,0 +1,213 @@
+{
+  "id": "homicideRate",
+  "retrievedOn": "2026-12-20",
+  "sources": [
+    {
+      "producer": "Eurostat",
+      "publication": "Police-recorded offences by offence category",
+      "publishedOn": "2026-11-25"
+    }
+  ],
+  "headline": {
+    "series": "france",
+    "period": "2024",
+    "value": 1.28,
+    "trend": "down"
+  },
+  "series": [
+    {
+      "id": "france",
+      "frequency": "annual",
+      "unit": "ratio",
+      "sourceId": "crim_off_cat",
+      "points": [
+        [
+          "2008",
+          1.52
+        ],
+        [
+          "2009",
+          1.25
+        ],
+        [
+          "2010",
+          1.23
+        ],
+        [
+          "2011",
+          1.35
+        ],
+        [
+          "2012",
+          1.25
+        ],
+        [
+          "2013",
+          1.22
+        ],
+        [
+          "2014",
+          1.16
+        ],
+        [
+          "2015",
+          1.32
+        ],
+        [
+          "2016",
+          1.17
+        ],
+        [
+          "2017",
+          1.06
+        ],
+        [
+          "2018",
+          1.04
+        ],
+        [
+          "2019",
+          1.12
+        ],
+        [
+          "2020",
+          1.03
+        ],
+        [
+          "2021",
+          1.08
+        ],
+        [
+          "2022",
+          1.21
+        ],
+        [
+          "2023",
+          1.3
+        ],
+        [
+          "2024",
+          1.28
+        ]
+      ]
+    }
+  ],
+  "breakdowns": [
+    {
+      "id": "countries",
+      "unit": "ratio",
+      "period": "2024",
+      "sourceId": "crim_off_cat",
+      "values": [
+        [
+          "lithuania",
+          2.63
+        ],
+        [
+          "latvia",
+          2.4
+        ],
+        [
+          "estonia",
+          1.82
+        ],
+        [
+          "finland",
+          1.78
+        ],
+        [
+          "belgium",
+          1.4
+        ],
+        [
+          "france",
+          1.28
+        ],
+        [
+          "bulgaria",
+          1.23
+        ],
+        [
+          "slovakia",
+          1.09
+        ],
+        [
+          "croatia",
+          1.01
+        ],
+        [
+          "cyprus",
+          0.93
+        ],
+        [
+          "malta",
+          0.89
+        ],
+        [
+          "sweden",
+          0.87
+        ],
+        [
+          "denmark",
+          0.87
+        ],
+        [
+          "austria",
+          0.85
+        ],
+        [
+          "germany",
+          0.83
+        ],
+        [
+          "romania",
+          0.79
+        ],
+        [
+          "greece",
+          0.78
+        ],
+        [
+          "spain",
+          0.72
+        ],
+        [
+          "slovenia",
+          0.71
+        ],
+        [
+          "poland",
+          0.69
+        ],
+        [
+          "ireland",
+          0.69
+        ],
+        [
+          "hungary",
+          0.69
+        ],
+        [
+          "portugal",
+          0.68
+        ],
+        [
+          "netherlands",
+          0.67
+        ],
+        [
+          "czechia",
+          0.63
+        ],
+        [
+          "italy",
+          0.57
+        ],
+        [
+          "luxembourg",
+          0.3
+        ]
+      ]
+    }
+  ]
+}
