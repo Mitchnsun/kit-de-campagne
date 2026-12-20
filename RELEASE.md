@@ -129,10 +129,16 @@ curl -sL https://github.com/Mitchnsun/kit-de-campagne/releases/latest/download/m
 
 Le manifeste lu doit être celui de la nouvelle édition. Dans l'app :
 
-- **un joueur qui a déjà un kit** voit « Nouvelle édition » dans le tiroir, au plus tard une semaine après, ou tout de suite en ouvrant la page du kit ;
+- **un joueur qui a déjà un kit** voit « Nouvelle édition » dans le tiroir et sur sa carte après avoir appuyé sur « Rechercher une mise à jour » dans la page du kit : l'app ne lit jamais le réseau d'elle-même (Mitchnsun/moi-president#517). Sans ce geste, il l'apprend par la version de l'app qui annonce l'édition (étape 8) ;
 - **un nouveau joueur** télécharge directement la nouvelle édition.
 
 Ensuite, remplir « Première édition » (par exemple `kit-france-2611-0001`) dans la fiche de chaque image entrée dans cette édition.
+
+## 8. Annoncer l'édition dans l'app
+
+L'app connaît le tag de la dernière Release du kit : `KIT_KNOWN_RELEASE` dans `utils/kit.ts` du dépôt de l'app. Un joueur dont le kit est plus ancien que ce tag voit « Nouvelle édition » dans le tiroir, et la page du kit lui dit qu'une nouvelle édition est sortie, au-dessus de « Rechercher une mise à jour ». L'app n'interroge pas le réseau pour cela : l'annonce arrive avec la mise à jour de l'app.
+
+Après chaque Release, dans le dépôt de l'app, remplacer la valeur de `KIT_KNOWN_RELEASE` par le nouveau tag (`$EDITION`), dans une pull request vers `master`. L'annonce part avec la prochaine version publiée de l'app. Le tag doit être celui d'une édition que cette version lit : sa version minimale de l'app n'est pas plus récente que celle de la version à publier. Le guide « Publish a Version » de l'app (`docs/GUIDES.md`) le revérifie avant chaque version.
 
 ## Corriger une édition publiée
 
@@ -144,7 +150,7 @@ gh release download --repo Mitchnsun/kit-de-campagne --pattern manifest.json --d
 yarn kit:build --edition $EDITION --previous /tmp/kit-precedent/manifest.json
 ```
 
-Puis reprendre à l'étape 4. La nouvelle édition passe avant celle qu'elle corrige. Les joueurs qui ont l'édition fautive voient « Nouvelle édition » et la téléchargent ; un téléchargement qui avait échoué passe à la nouvelle.
+Puis reprendre à l'étape 4. La nouvelle édition passe avant celle qu'elle corrige. Les joueurs qui ont l'édition fautive voient « Nouvelle édition » et la téléchargent (étape 8 : l'app annonce la correction à sa version suivante) ; un téléchargement qui avait échoué passe à la nouvelle.
 
 ## Les données des Dossiers
 
