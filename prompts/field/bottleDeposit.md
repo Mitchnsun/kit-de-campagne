@@ -17,7 +17,7 @@
 
 > **La consigne abandonnée**
 >
-> Dans le centre de tri d'une communauté de communes rurale, son directeur vous montre les balles de bouteilles qu'il revend. Sa collectivité atteint déjà l'objectif de collecte de 77 %, comme 230 autres. Le 4 septembre 2026, le gouvernement a renoncé à une consigne obligatoire : seules les collectivités volontaires la mettront en place. En 2024, 58,3 % des bouteilles en plastique étaient recyclées, et l'Europe demande 90 % de collecte en 2029. « Si la consigne vient, je perds mes bouteilles », dit-il. « Si elle ne vient pas, la ville ne rattrape pas son retard. »
+> Dans le centre de tri d'une communauté de communes rurale, son directeur vous montre les balles de bouteilles qu'il revend. Sa collectivité atteint déjà l'objectif de collecte de 77 %, comme près de 230 autres. Le 4 septembre 2026, le gouvernement a renoncé à une consigne obligatoire : seules les collectivités volontaires la mettront en place. En 2024, 58,3 % des bouteilles en plastique étaient recyclées, et l'Europe demande 90 % de collecte en 2029. « Si la consigne vient, je perds mes bouteilles », dit-il. « Si elle ne vient pas, la ville ne rattrape pas son retard. »
 
 ## Le moment choisi
 

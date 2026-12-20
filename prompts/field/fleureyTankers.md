@@ -1,23 +1,23 @@
 # `fleureyTankers` · Le camion-citerne du village
 
-**À générer.** La fiche n'a pas encore d'image : le prompt est prêt, l'image sera faite par le PO, qui la valide et remplit les champs ci-dessous.
+![Le camion-citerne du village](../../illustrations/field/fleureyTankers.webp)
 
 | Champ | Valeur |
 | --- | --- |
 | Carte | `fleureyTankers`, catégorie `field` (Rencontre) |
 | Style | Reportage dessiné |
 | Ton | Observateur |
-| Date | à venir |
+| Date | 2026-12-20 |
 | Outil | ChatGPT Images, modèle GPT 6.3 Astra, effort Light (le modèle en usage, donné par le [gabarit](../gabarit.md)) |
-| Format rendu | à venir |
-| Fichier d'origine | à venir |
+| Format rendu | 1672 × 941 (16:9), sans recadrage, export en 1290 × 726 px, WebP de qualité 75, 206 Ko, fait depuis la copie partagée dans la conversation avec Claude |
+| Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
 | Première édition | à venir |
 
 ## Texte de la carte
 
 > **Le camion-citerne du village**
 >
-> À Fleurey, dans le Pays de Maîche, le maire vous attend devant le réservoir du village. À l'été 2026, ses quelque 90 habitants n'ont plus eu assez d'eau de leurs sources : une citerne de 30 000 litres est venue tous les trois jours, à 250 ou 300 euros le camion payés par la commune. À l'automne, la préfecture disait encore que les nappes n'avaient pas réagi aux pluies. Une habitante vous lance : « En ville, ça aurait fait la une ; ici, on a payé le camion. »
+> À Fleurey, dans le Pays de Maîche, le maire vous attend devant le réservoir du village. À l'été 2026, les sources du village n'ont plus suffi : depuis le 20 juin, des camions-citernes de 30 mètres cubes sont venus jusqu'à quatre fois par semaine, autour de 300 euros le camion payés par la commune. À l'automne, la préfecture disait encore que les nappes n'avaient pas réagi aux pluies. Une habitante vous lance : « En ville, ça aurait fait la une ; ici, on a payé le camion. »
 
 ## Le moment choisi
 
@@ -48,7 +48,7 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 
 ## Décisions prises sur cette image
 
-Aucune pour le moment.
+Le tuyau du camion rejoint un grand bassin de pierre plutôt qu'un réservoir en béton, et le parapluie du candidat est posé contre un abreuvoir au premier plan à gauche : gardé. La jauge n'a que des graduations, sans chiffre.
 
 ## Essais écartés
 
@@ -60,12 +60,13 @@ Aucune.
 
 ## Relecture
 
-À faire à la validation de l'image.
+Faite le 20/12/2026.
 
-- [ ] Aucun texte lisible : the truck, the reservoir, the houses and the clothes, les écrans et les enseignes compris.
-- [ ] Aucun sosie d'une personne réelle.
-- [ ] Le candidat du joueur est hors champ : seul l'objet du premier plan, sans main ni bras.
-- [ ] Mains et visages sans défaut visible à 343 px de large.
-- [ ] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
-- [ ] En 3:2 : rien d'important dans les 80 px du haut et du bas.
-- [ ] Lisible sur la page de l'événement, en clair et en sombre.
+- [x] Aucun texte lisible : le camion, la jauge (des graduations seulement), le bassin, les maisons et les vêtements compris.
+- [x] Les personnages coupés seulement par le cadre et le camion.
+- [x] Aucun sosie d'une personne réelle.
+- [x] Le candidat du joueur est hors champ : seul le parapluie plié contre l'abreuvoir, au premier plan.
+- [x] Mains et visages sans défaut visible à 343 px de large : les mains du maire le long du corps, celle de la chauffeuse sur la jauge, les bras croisés de l'habitante.
+- [x] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
+- [x] En 3:2 : sans objet, l'image est en 16:9.
+- [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app, une fois la carte publiée.

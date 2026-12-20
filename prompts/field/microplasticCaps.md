@@ -17,7 +17,7 @@
 
 > **Les capsules de la brasserie**
 >
-> Dans une brasserie artisanale du Nord, la brasseuse vous montre entre deux doigts une capsule rayée. En juin 2025, l'Anses a publié une étude : les colas, limonades, thés glacés et bières en bouteille de verre capsulée contiennent en moyenne près de 100 particules de plastique par litre, de 5 à 50 fois plus qu'en bouteille plastique ou en canette. Elles viendraient de la peinture des capsules ; les souffler puis les rincer avant la mise en bouteille réduit la contamination de plus de moitié. L'Anses ne peut pas dire si ces quantités présentent un risque pour la santé. Un client repose sa bière sur le comptoir : « Alors, on boit quoi ? »
+> Dans une brasserie artisanale du Nord, la brasseuse vous montre entre deux doigts une capsule rayée. En juin 2025, l'Anses a publié une étude : les colas, limonades, thés glacés et bières en bouteille de verre capsulée contiennent en moyenne une centaine de particules de plastique par litre, de 5 à 50 fois plus qu'en bouteille plastique ou en canette. Elles viendraient de la peinture des capsules ; les souffler puis les rincer avant la mise en bouteille réduit la contamination de plus de moitié. L'Anses ne peut pas dire si ces quantités présentent un risque pour la santé. Un client repose sa bière sur le comptoir : « Alors, on boit quoi ? »
 
 ## Le moment choisi
 
