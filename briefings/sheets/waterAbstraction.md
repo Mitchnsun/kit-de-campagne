@@ -15,7 +15,7 @@
 ## « À savoir »
 
 1. 23,4 Md m³ en 2023, 32,7 en 2000 : lus dans `briefings/data/waterAbstraction.json`.
-2. 13,1 (refroidissement), 5,3 (eau potable) et 2,9 (agriculture) Md m³ en 2023 : lus dans le fichier. Plus de 95 % de l'eau prélevée pour le refroidissement des centrales est rendue au milieu ; pour l'agriculture, l'essentiel est absorbé par les plantes ou évaporé : SDES, « Les prélèvements d'eau douce par usage en France en 2023 », publié le 17/07/2026, lu le 20/12/2026, https://www.statistiques.developpement-durable.gouv.fr/les-prelevements-deau-douce-par-usage-en-france-en-2023 .
+2. 13,1 (refroidissement), 5,3 (approvisionnement public en eau, l’intitulé d’Eurostat) et 2,9 (agriculture) Md m³ en 2023 : lus dans le fichier. Plus de 95 % de l'eau prélevée pour le refroidissement des centrales est rendue au milieu ; pour l'agriculture, l'essentiel est absorbé par les plantes ou évaporé : SDES, « Les prélèvements d'eau douce par usage en France en 2023 », publié le 17/07/2026, lu le 20/12/2026, https://www.statistiques.developpement-durable.gouv.fr/les-prelevements-deau-douce-par-usage-en-france-en-2023 .
 3. Le total du SDES, 29,4 Md m³ en 2023 (France métropolitaine : 28,9), dont 5,8 pour l'alimentation des canaux en métropole, hors production hydroélectrique : même page du SDES.
 4. Les drapeaux `b` et `e` : réponse de l'API d'Eurostat, repris dans la rupture de série de l'agriculture et dans la note de la page.
 
@@ -47,3 +47,7 @@ Aucune.
 - [x] Chaque « À savoir » soutenu par une source, en français et en anglais.
 - [x] La licence de chaque source vérifiée, et la mention qu'elle demande : celle des autres jeux d'Eurostat du kit.
 - [x] Aucune donnée interne du jeu, aucun sondage d'intention de vote pour 2027.
+
+## Relecture au navigateur (20/12/2026)
+
+Les valeurs de 2023 ont été relues dans l'API JSON d'Eurostat (mise à jour du jeu de données : 16/09/2026) : total 23 390,89 millions de m³, refroidissement pour l'électricité 13 068,55, approvisionnement public en eau 5 276,83, agriculture, sylviculture et pêche 2 924,08. L'usage nommé « eau potable » jusque-là s'appelle désormais, comme chez Eurostat, l'approvisionnement public en eau.

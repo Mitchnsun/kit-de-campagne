@@ -46,3 +46,7 @@ Aucune.
 - [x] Chaque « À savoir » soutenu par une source, en français et en anglais.
 - [x] La licence de chaque source vérifiée, et la mention qu'elle demande : celle des autres jeux d'Eurostat du kit.
 - [x] Aucune donnée interne du jeu, aucun sondage d'intention de vote pour 2027.
+
+## Relecture au navigateur (20/12/2026)
+
+Relu dans l'API JSON d'Eurostat (mise à jour du jeu de données : 10/11/2026) : en 2024, l'UE-27 à 42,3 % (drapeau « i ») et la France à 27,4 % (drapeau « b », rupture de série) ; la France à 25,7 % en 2023. Les 42,4 % de la presse ne correspondent pas à la valeur publiée. Le communiqué du ministère du 04/09/2026 attribue 25,7 % à 2024 : c'est la valeur de 2023 chez Eurostat.
