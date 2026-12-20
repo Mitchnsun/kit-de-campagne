@@ -57,7 +57,7 @@ Faite le 20/12/2026 par un agent Claude (modèle Sonnet) qui cherche sur le web,
 | `overall` 2025 | 46 | France classée « medium-low » (34 à 50 %) parmi les États membres ; 46 non lu en chiffre dans une autre source | Rapport général MPM2025 : https://cic.periodistes.cat/wp-content/uploads/2026/02/MMP_CMPF_GeneralReport_2025.pdf | Conforme pour la bande ; chiffre exact non trouvé (cherché : rapport général 2025, Commission 2025, page CMPF 2025 absente, 404) |
 | Rupture 2025 (trois à six niveaux) | oui | Le rapport général 2025 passe à six niveaux (« medium-low », « medium-high »…) | Rapport général MPM2025 (ci-dessus) ; recherche sur le site du CMPF (« Press under pressure ») | Conforme |
 | « À savoir » 1 : un risque, quatre domaines, année précédente | oui | Page France 2026 : quatre domaines et « Risk score » ; rapport général MPM2026 : « for the year 2025 » ; rapport général MPM2025 : « for the year 2024 » | Pages ci-dessus | Conforme |
-| « À savoir » 2 : rang 11/27 | 11 sur 27 | Rapport général MPM2026 : France dans les six pays « medium-low » ; rang 11 non retrouvé | Rapport général MPM2026 ; page France 2026 | Non trouvé (rang absent de la page pays, du rapport général et de la Commission) |
+| « À savoir » 2 : rang 11/27 | 11 sur 27 | Rapport général MPM2026 : France dans les six pays « medium-low » ; rang 11 non retrouvé | Rapport général MPM2026 ; page France 2026 | Conforme par calcul (20/12/2026, agent navigateur : recalculé sur les pages pays du CMPF des 27, France 11e, moyenne UE 49,07) ; non trouvé en texte (rang absent de la page pays, du rapport général et de la Commission) |
 | « À savoir » 3 : questionnaire ajusté chaque année | oui | Rapport général MPM2026 : modifications méthodologiques ayant fait baisser le risque d'un indicateur en France ; avertissement de non-comparabilité du CMPF | Rapport général MPM2026 (ci-dessus) | Conforme |
 | « À savoir » 4 : global publié depuis 2024 | oui | Rapport France MPM2024 donne 42 % ; moyenne des quatre domaines 2023 = (31+54+36+31)/4 = 38, que la base du CMPF affiche aussi selon un résumé de recherche non vérifié | Rapport France MPM2024 en français | Conforme |
 | Licence | CC BY 4.0 | CC BY 4.0 dans les rapports généraux 2025 et 2026 | Rapports généraux MPM2025 et MPM2026 (ci-dessus) | Conforme |
@@ -65,7 +65,7 @@ Faite le 20/12/2026 par un agent Claude (modèle Sonnet) qui cherche sur le web,
 
 Verdicts : un « Écart » non expliqué bloque l'entrée de l'indicateur dans une édition. « Non trouvé » dit où l'on a cherché.
 
-**Conclusion.** Tous les chiffres recoupés concordent, dont les 65 % de 2025 (retenus par la Commission, qui cite la section du domaine), seuls le rang 11/27 et le chiffre exact de 46 % en 2025 restent sans seconde source.
+**Conclusion.** Tous les chiffres recoupés concordent, dont les 65 % de 2025 (retenus par la Commission, qui cite la section du domaine), le rang 11/27 est confirmé par un calcul sur les 27 pages pays ; seul le chiffre exact de 46 % en 2025 restent sans seconde source.
 
 **Pages consultées** (20/12/2026) : https://cmpf.eui.eu/country/france-2026/ ; https://cmpf.eui.eu/country/france/ (erreur 500) ; https://cmpf.eui.eu/country/france-2025/ (404) ; rapports généraux MPM2025 et MPM2026 ; chapitres France du rapport sur l'État de droit 2025 et 2026 (Commission européenne) ; rapport France MPM2024 en français (alanouakrat.eu) ; rapport France MPM2022 (HAL).
 

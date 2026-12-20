@@ -1,4 +1,4 @@
-# `happiness` · Le bonheur des Français (World Happiness Report)
+# `happiness` · Le bonheur en France (World Happiness Report)
 
 **Vérifiée le 20/12/2026** : double vérification sur le web, sans écart non expliqué (section « Double vérification »).
 

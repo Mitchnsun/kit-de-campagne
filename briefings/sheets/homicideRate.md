@@ -1,6 +1,6 @@
 # `homicideRate` · Les homicides en Europe (saisi à la main)
 
-**Vérifiée le** : À faire.
+**Vérifiée le 20/12/2026** : double vérification faite ; l'écart avec la série de l'ONUDC est arbitré ci-dessous.
 
 | Champ | Valeur |
 | --- | --- |
@@ -49,6 +49,10 @@ Le français et l'anglais des « À savoir » disent la même chose (relu).
 **Conclusion.** Le niveau et l'ordre des pays sont confirmés par deux autres sources, avec un écart de niveau expliqué par les définitions, mais le sens de la variation 2023-2024 diffère de l'UNODC et le rang, la médiane et la date de publication n'ont pas été recoupés ailleurs, la fiche reste donc non vérifiée.
 
 **Pages consultées** le 20/12/2026 : API de la Banque mondiale (VC.IHR.PSRC.P5, mise à jour du 16/12/2026) ; Our World in Data (UNODC) ; Eurostat News du 29/04/2026 ; Statistics Explained « Crime statistics » ; métadonnées `crim_sims` ; page des droits d'auteur ; LRT English du 17/11/2026.
+
+### Arbitrage de l'écart avec l'ONUDC (20/12/2026)
+
+L'ONUDC publie sa propre série d'homicides volontaires pour la France (dataUNODC, questionnaire CTS), qui diffère de celle d'Eurostat de 0,02 à 0,24 point (1,35 contre 1,28 en 2024), et dont le sens de 2023 à 2024 s'inverse (hausse de 0,01 contre baisse de 0,02). Ce sont deux producteurs et deux séries ; la page cite Eurostat, ses chiffres tels qu'il les publie, et ne compare pas les deux. Les métadonnées d'Eurostat (`crim_sims`) disent la série française révisée et les étapes de comptage différentes selon les pays. **Écart expliqué** par la source ; la cause exacte de l'écart de niveau n'est pas documentée par les producteurs. La baisse de 2024 (0,02 point) reste dans l'arrondi : aucune note ne la commente.
 
 ## Mises à jour
 

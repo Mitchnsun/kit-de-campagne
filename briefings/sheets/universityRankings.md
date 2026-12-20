@@ -1,6 +1,6 @@
 # `universityRankings` · Les universités dans le classement de Shanghai (saisie à la main)
 
-**Vérifiée le** : à faire (section « Double vérification »).
+**Vérifiée le 20/12/2026** : double vérification faite, ses deux écarts expliqués (arbitrages ci-dessous).
 
 | Champ | Valeur |
 | --- | --- |
@@ -73,6 +73,10 @@ Verdicts : un « Écart » non expliqué bloque l'entrée de l'indicateur dans u
 ### Arbitrage de l'écart de 2007 (20/12/2026)
 
 Recompté dans https://www.shanghairanking.com/api/pub/v1/arwu/rank?version=2007 : 23 établissements français, dont 5 dans la dernière tranche publiée, « 403-510 » (la liste de 2007 compte 510 établissements). La presse de 2007 en compte 22. **Écart expliqué** : la règle du fichier compte toute tranche qui commence à 500 ou avant ; elle est dite dans la fiche.
+
+### Arbitrage de l'écart de 2020 (20/12/2026)
+
+Recompté dans https://www.shanghairanking.com/api/pub/v1/arwu/rank?version=2020 : 17 établissements français parmi les 500 premiers, le dernier dans la tranche « 401-500 ». France Alumni et Campus France écrivent 17 ; le CNRS, seul, 18. **Écart expliqué** : le fichier garde le compte de la liste publiée.
 
 ## Mises à jour
 

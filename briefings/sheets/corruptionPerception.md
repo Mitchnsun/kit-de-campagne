@@ -64,7 +64,6 @@ Le classeur de l'édition 2014 de Transparency International (https://images.tra
 
 - **01/12/2026** : valeurs relues à la source, date de récupération au 01/12/2026.
 - **20/12/2026** : ajout de la série `rank` (rang publié, 2012-2025), lue dans le classeur CPI2025_Results.xlsx ; note sur le nombre de pays classés ; date de récupération au 20/12/2026.
-Aucune.
 
 ## Relecture
 

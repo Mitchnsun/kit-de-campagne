@@ -1,6 +1,6 @@
 # `infantMortality` · La mortalité infantile en Europe (saisi à la main)
 
-**Non vérifiée** : les chiffres ont été relus à l'API d'Eurostat le 20/12/2026 par l'agent qui les a saisis ; la double vérification reste à faire.
+**Vérifiée le 20/12/2026** : double vérification faite (section « Double vérification »), ses écarts expliqués par une autre mesure (UN IGME) ; le rang n'a pas de seconde source, il est dit calculé par le jeu.
 
 | Champ | Valeur |
 | --- | --- |
@@ -37,7 +37,7 @@ Faite le 20/12/2026 par un agent Claude (modèle Sonnet) qui cherche sur le web,
 | UE à 27, 2000 | 6,0 | 5,90 (Banque mondiale, modélisé) | https://api.worldbank.org/v2/country/EUU/indicator/SP.DYN.IMRT.IN | Écart expliqué : estimation modélisée, pas les décès enregistrés |
 | France 2000 / 2024, Banque mondiale | 4,5 / 4,1 | 4,1 / 3,4 | https://api.worldbank.org/v2/country/FRA/indicator/SP.DYN.IMRT.IN | Écart expliqué : estimation modélisée du groupe UN IGME, pas les décès enregistrés ; la hausse après 2011 y est plus faible ; périmètre non vérifié |
 | Pays 2024 : Roumanie, Italie, Allemagne, Estonie, Lettonie | 6,6 ; 2,5 ; 3,3 ; 1,4 ; 1,5 | 6,0 ; 2,3 ; 3,1 ; 1,5 ; 2,2 (modélisé) | Banque mondiale, mêmes séries | Écart expliqué : estimations modélisées, ordre des pays voisin mais pas identique |
-| « À savoir » 1 : rang 21e sur 27, 7e en 2000 | calculé | Non recalculable hors Eurostat ; la France est au-dessus de la moyenne de l'UE depuis 2015 (Insee), cohérent | Insee Première n° 2048 | Non trouvé (le rang) |
+| « À savoir » 1 : 7e taux le plus élevé des 27 (21e du plus faible), 7e taux le plus faible en 2000 | calculé | Non recalculable hors Eurostat ; la France est au-dessus de la moyenne de l'UE depuis 2015 (Insee), cohérent | Insee Première n° 2048 | Non trouvé (le rang) |
 | « À savoir » 2 : France entière, Mayotte depuis 2014 | idem | « France hors Mayotte » jusqu'en 2013, France entière depuis 2014 ; Saint-Barthélemy non vérifiée | Insee Première n° 2048 | Conforme (Saint-Barthélemy : non trouvé) |
 | « À savoir » 3 : définition | décès de moins d'un an / naissances vivantes | idem, hausse tirée par les décès de 1 à 27 jours | Insee Première n° 2048 | Conforme |
 | Licence | Eurostat, commercial permis, « Source : Eurostat », modifications signalées | Idem ; la mention peut prendre la forme « Source : [DOI du jeu], [date d'accès] » | https://ec.europa.eu/eurostat/web/main/help/copyright-notice | Conforme |
