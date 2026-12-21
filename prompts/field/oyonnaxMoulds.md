@@ -1,16 +1,16 @@
 # `oyonnaxMoulds` · Les moules de la Plastics Vallée
 
-**À générer.** La fiche n'a pas encore d'image : le prompt est prêt, l'image sera faite par le PO, qui la valide et remplit les champs ci-dessous.
+![Les moules de la Plastics Vallée](../../illustrations/field/oyonnaxMoulds.webp)
 
 | Champ | Valeur |
 | --- | --- |
 | Carte | `oyonnaxMoulds`, catégorie `field` (Rencontre) |
 | Style | Reportage dessiné |
 | Ton | Observateur |
-| Date | à venir |
+| Date | 2026-12-20 |
 | Outil | ChatGPT Images, modèle GPT 6.3 Astra, effort Light (le modèle en usage, donné par le [gabarit](../gabarit.md)) |
-| Format rendu | à venir |
-| Fichier d'origine | à venir |
+| Format rendu | 1672 × 941 (16:9), sans recadrage, export en 1290 × 726 px, WebP de qualité 75, 216 Ko, fait depuis la copie partagée dans la conversation avec Claude |
+| Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
 | Première édition | à venir |
 
 ## Texte de la carte
@@ -48,7 +48,7 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 
 ## Décisions prises sur cette image
 
-Aucune pour le moment.
+Le casque blanc du candidat est posé dans la caisse de raccords moulés, au premier plan ; l'écran du pupitre ne montre que trois courbes de couleur ; les fenêtres bleu nuit laissent voir des arbres nus et quelques maisons éclairées : gardé.
 
 ## Essais écartés
 
@@ -60,12 +60,13 @@ Aucune.
 
 ## Relecture
 
-À faire à la validation de l'image.
+Faite le 20/12/2026.
 
-- [ ] Aucun texte lisible : the machines, the crates, the screens and the clothes, les écrans et les enseignes compris.
-- [ ] Aucun sosie d'une personne réelle.
-- [ ] Le candidat du joueur est hors champ : seul l'objet du premier plan, sans main ni bras.
-- [ ] Mains et visages sans défaut visible à 343 px de large.
-- [ ] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
-- [ ] En 3:2 : rien d'important dans les 80 px du haut et du bas.
-- [ ] Lisible sur la page de l'événement, en clair et en sombre.
+- [x] Aucun texte lisible : les presses, le pont roulant, les caisses, l'écran (des courbes seulement), les boutons du pupitre et les vêtements compris.
+- [x] Les personnages coupés seulement par le cadre, la caisse, la presse et le pupitre.
+- [x] Aucun sosie d'une personne réelle.
+- [x] Le candidat du joueur est hors champ : seul le casque blanc de visiteur dans la caisse de pièces, au premier plan.
+- [x] Mains et visages sans défaut visible à 343 px de large : les mains de la patronne dans ses poches, celles du régleur et de l'opératrice cachées par la presse et le pupitre.
+- [x] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
+- [x] En 3:2 : sans objet, l'image est en 16:9.
+- [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app, une fois la carte publiée.
