@@ -1,11 +1,11 @@
 {
   "id": "dataCentreGridQueue",
-  "retrievedOn": "2026-12-01",
+  "retrievedOn": "2026-12-21",
   "sources": [
     {
       "producer": "RTE",
       "publication": "Les data centers en chiffres clés",
-      "publishedOn": "2026-06-01"
+      "publishedOn": "2026-12-18"
     },
     {
       "producer": "RTE",
@@ -20,8 +20,8 @@
   ],
   "headline": {
     "series": "reserved",
-    "period": "2026-05",
-    "value": 18,
+    "period": "2026-12",
+    "value": 21,
     "trend": null
   },
   "series": [
@@ -29,8 +29,8 @@
       "id": "reserved",
       "frequency": "monthly",
       "unit": "gw",
-      "sourceId": "RTE, chiffres clés, juin 2026",
-      "points": [["2026-05", 18]]
+      "sourceId": "RTE, chiffres clés, décembre 2026",
+      "points": [["2026-12", 21]]
     },
     {
       "id": "reservedNov2025",
@@ -43,7 +43,7 @@
       "id": "reservedEnd2024",
       "frequency": "monthly",
       "unit": "gw",
-      "sourceId": "RTE, chiffres clés, juin 2026",
+      "sourceId": "RTE, chiffres clés, décembre 2026",
       "points": [["2024-12", 5]]
     },
     {
@@ -79,12 +79,12 @@
     {
       "id": "byRegion",
       "unit": "gw",
-      "period": "2026-05",
-      "sourceId": "RTE, chiffres clés, juin 2026",
+      "period": "2026-12",
+      "sourceId": "RTE, chiffres clés, décembre 2026",
       "values": [
-        ["total", 18],
-        ["ileDeFrance", 7],
-        ["hautsDeFrance", 6]
+        ["total", 21],
+        ["ileDeFrance", 9],
+        ["hautsDeFrance", 8]
       ]
     },
     {
