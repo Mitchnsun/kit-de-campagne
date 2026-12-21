@@ -1,11 +1,11 @@
 {
   "id": "seniorEmployment",
-  "retrievedOn": "2026-12-01",
+  "retrievedOn": "2026-12-21",
   "sources": [
     {
       "producer": "Eurostat",
       "publication": "Employment and labour force by sex and age - annual data",
-      "publishedOn": "2026-11-06"
+      "publishedOn": "2026-12-10"
     }
   ],
   "headline": { "series": "france", "period": "2025", "value": 61.7, "trend": "up" },
@@ -37,7 +37,7 @@
         ["2021", 56],
         ["2022", 56.9],
         ["2023", 58.5],
-        ["2024", 60.3],
+        ["2024", 60.4],
         ["2025", 61.7]
       ]
     },

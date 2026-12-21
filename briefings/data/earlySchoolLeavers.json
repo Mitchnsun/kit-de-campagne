@@ -1,11 +1,11 @@
 {
   "id": "earlySchoolLeavers",
-  "retrievedOn": "2026-12-01",
+  "retrievedOn": "2026-12-21",
   "sources": [
     {
       "producer": "Eurostat",
       "publication": "Jeunes ayant quitté prématurément l'éducation et la formation par statut au regard de l'emploi",
-      "publishedOn": "2026-10-30"
+      "publishedOn": "2026-12-10"
     }
   ],
   "headline": { "series": "france", "period": "2025", "value": 7.2, "trend": "down" },

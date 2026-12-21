@@ -1,11 +1,11 @@
 {
   "id": "workingHours",
-  "retrievedOn": "2026-12-01",
+  "retrievedOn": "2026-12-21",
   "sources": [
     {
       "producer": "Eurostat",
       "publication": "Average actual weekly hours worked in the main job of persons who worked in this job during the reference week by professional status, full-time/part-time employment and economic activity",
-      "publishedOn": "2026-10-30"
+      "publishedOn": "2026-12-10"
     }
   ],
   "headline": { "series": "france", "period": "2025", "value": 35.5, "trend": "down" },
@@ -33,7 +33,7 @@
         ["2021", 35.8],
         ["2022", 36],
         ["2023", 35.8],
-        ["2024", 35.6],
+        ["2024", 35.7],
         ["2025", 35.5]
       ]
     },
