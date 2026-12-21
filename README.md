@@ -73,7 +73,7 @@ Les chiffres viennent des producteurs publics (Insee, ministères, Eurostat…).
 
 ## Confidentialité
 
-L'app ne contacte ce dépôt que pour le kit : une fois, au début de la première nouvelle campagne, pour le proposer ; quand le joueur ouvre sa page, le télécharge ou le met à jour ; et, une fois le kit installé, au plus une fois par semaine à l'ouverture du jeu, pour savoir si une nouvelle édition existe. Elle n'envoie ni compte, ni identifiant, ni cookie. Comme tout serveur, GitHub reçoit l'adresse IP de l'appareil qui télécharge : voir la [déclaration de confidentialité de GitHub](https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement).
+L'app ne contacte ce dépôt que pour le kit, et seulement à la demande du joueur : quand il appuie sur « Rechercher une mise à jour » dans la page du kit, ou quand il télécharge ou met à jour une partie. Elle ne le contacte jamais d'elle-même, ni au lancement ni pour savoir si une nouvelle édition existe : la version de l'app annonce la dernière édition qu'elle connaît (étape 8 de [RELEASE.md](RELEASE.md)). Elle n'envoie ni compte, ni identifiant, ni cookie. Comme tout serveur, GitHub reçoit l'adresse IP de l'appareil qui télécharge : voir la [déclaration de confidentialité de GitHub](https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement).
 
 ## Licences
 

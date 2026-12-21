@@ -1,0 +1,75 @@
+{
+  "id": "mediaPluralism",
+  "retrievedOn": "2026-12-20",
+  "sources": [
+    {
+      "producer": "Centre for Media Pluralism and Media Freedom",
+      "publication": "Monitoring media pluralism in the European Union : results of the MPM2026. Country report : France",
+      "publishedOn": "2026-06-29"
+    }
+  ],
+  "headline": {
+    "series": "overall",
+    "period": "2026",
+    "value": 46,
+    "trend": "stable"
+  },
+  "series": [
+    {
+      "id": "overall",
+      "frequency": "annual",
+      "unit": "percent",
+      "breaks": [
+        "2025"
+      ],
+      "points": [
+        [
+          "2024",
+          42
+        ],
+        [
+          "2025",
+          46
+        ],
+        [
+          "2026",
+          46
+        ]
+      ]
+    },
+    {
+      "id": "marketPlurality",
+      "frequency": "annual",
+      "unit": "percent",
+      "breaks": [
+        "2025"
+      ],
+      "points": [
+        [
+          "2021",
+          58
+        ],
+        [
+          "2022",
+          52
+        ],
+        [
+          "2023",
+          54
+        ],
+        [
+          "2024",
+          65
+        ],
+        [
+          "2025",
+          65
+        ],
+        [
+          "2026",
+          71
+        ]
+      ]
+    }
+  ]
+}
