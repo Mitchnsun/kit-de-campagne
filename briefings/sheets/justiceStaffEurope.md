@@ -59,6 +59,7 @@ Faite le 09/11/2026 par un agent Claude (modèle Sonnet) qui cherche sur le web,
 
 ## Mises à jour
 
+- **21/12/2026** : sources relues, aucune valeur changée : étude de la CEPEJ, partie 1, tableaux 7.1.1, 7.1.2a et 7.3.1a (https://commission.europa.eu/document/download/fcd0d760-68af-49dd-a914-cbcfac5e68cf_en), tableau de bord 2026 (PDF et fichier `2026_EUJS_quantitative.xlsx`, feuille « Fig(36)Judges » : France 11,61, Suède 12,22, Italie 12,20), API d'Eurostat `crim_just_job` (mise à jour du 29/04/2026 : 26 valeurs de policiers 2022 conformes ; d'autres pays ont des années plus récentes, pas la France ; juges de France 2024 : 7 654, 11,15). Le rapport d'évaluation de la CEPEJ attendu en décembre 2026 (données 2025) n'a pas pu être vérifié (coe.int : 403) ; il n'est pas une source de la page.
 - **16/11/2026** (Mitchnsun/moi-president#457) : notes « À savoir » relues (revue d'un joueur, réécriture, recherches et contre-vérification par des agents Claude, modèle Sonnet, validées par le PO) ; notes (← ancien numéro) : 1 ← 1 réécrite, 2 ← 4, 3 ← 2 réécrite, 4 ← 3 ; sigle développé.
 - **01/12/2026** : passe de vérification ; CEPEJ, Eurostat relus, aucun écart ; nouveau rapport CEPEJ attendu en décembre 2026.
 

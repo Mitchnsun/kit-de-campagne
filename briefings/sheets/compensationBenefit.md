@@ -27,4 +27,5 @@ Séries relues dans le fichier des séries longues de la DREES (feuille « Donn�
 
 ## Mises à jour
 
+- **21/12/2026** : sources relues, aucune valeur changée : jeu de la DREES (https://data.drees.solidarites-sante.gouv.fr/explore/dataset/les-beneficiaires-de-l-aide-sociale-departementale-aux-personnes-agees-ou-handic/, modifié le 03/09/2026 ; fichier provisoire 2025, feuilles « Tab1-pa » ligne 15 et « Tab1-ph » ligne 10 : PCH 2013 à 2025 et APA 2013 à 2024 conformes ; séries longues, « Données nationales » : ACTP 41 008 fin 2024) et CNSA, Chiffres clés 2026 (https://www.cnsa.fr/sites/default/files/2026-06/PUB-CNSA-CC2026-WEB-ACCESS.pdf : 867 € par mois, de 255 000 en 2014 à 437 000 en 2024). Les données définitives 2025 ne sont pas dans le jeu à ce jour (aucun nouveau fichier).
 - **01/12/2026** (vérification avant la 0.3.0) : APA 2023 et 2024 révisée (1 365 344 et 1 386 822, fichier des données provisoires 2025 de la DREES, septembre 2026) ; PCH 2025 saisie avec le statut provisoire : 468 633 (chiffre clé 436 740 → 468 633) ; l'ACTP 2025 (39 007, provisoire) n'est pas écrite dans les notes ; définitifs annoncés pour décembre 2026.

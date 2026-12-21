@@ -1,21 +1,21 @@
 {
   "id": "socialSpending",
-  "retrievedOn": "2026-12-01",
+  "retrievedOn": "2026-12-21",
   "sources": [
     {
       "producer": "DREES",
-      "publication": "La protection sociale en France de 1959 à 2024",
-      "publishedOn": "2026-10-23"
+      "publication": "La protection sociale en France de 1959 à 2025",
+      "publishedOn": "2026-12-17"
     },
     {
       "producer": "Eurostat",
       "publication": "Dépenses de protection sociale en pourcentage du PIB",
-      "publishedOn": "2026-10-26"
+      "publishedOn": "2026-12-15"
     },
     {
       "producer": "Eurostat",
       "publication": "Dépenses de prestations sociales par fonction",
-      "publishedOn": "2026-10-26"
+      "publishedOn": "2026-12-15"
     },
     {
       "producer": "Commission des comptes de la sécurité sociale",
@@ -25,8 +25,8 @@
   ],
   "headline": {
     "series": "benefits",
-    "period": "2024",
-    "value": 933.1605,
+    "period": "2025",
+    "value": 960.61804,
     "trend": null
   },
   "series": [
@@ -34,8 +34,8 @@
       "id": "benefits",
       "frequency": "annual",
       "unit": "billionEuro",
-      "status": { "2024": "semiDefinitive" },
-      "points": [["2024", 933.1605]]
+      "status": { "2025": "provisional" },
+      "points": [["2025", 960.61804]]
     },
     {
       "id": "franceGdpShare",
@@ -51,7 +51,7 @@
       "unit": "percent",
       "sourceId": "tps00098",
       "status": { "2024": "provisional" },
-      "points": [["2024", 28.42]]
+      "points": [["2024", 28.43]]
     },
     {
       "id": "basicSchemesDeficit",
@@ -69,27 +69,27 @@
     {
       "id": "byRisk",
       "unit": "billionEuro",
-      "period": "2024",
-      "status": "semiDefinitive",
+      "period": "2025",
+      "status": "provisional",
       "values": [
-        ["oldAgeSurvivors", 426.6988],
-        ["health", 339.4386],
-        ["family", 65.4767],
-        ["employment", 51.3013],
-        ["housing", 16.0586],
-        ["povertyExclusion", 34.1864]
+        ["oldAgeSurvivors", 440.42557],
+        ["health", 351.60378],
+        ["family", 66.4946],
+        ["employment", 51.38143],
+        ["housing", 16.53798],
+        ["povertyExclusion", 34.17468]
       ]
     },
     {
       "id": "targeted",
       "unit": "billionEuro",
-      "period": "2024",
-      "status": "semiDefinitive",
+      "period": "2025",
+      "status": "provisional",
       "values": [
-        ["directPensions", 359.3579],
-        ["rsaBase", 11.9836],
-        ["activityBonus", 10.5572],
-        ["total", 933.1605]
+        ["directPensions", 371.63039],
+        ["rsaBase", 12.2593],
+        ["activityBonus", 10.63431],
+        ["total", 960.61804]
       ]
     },
     {
