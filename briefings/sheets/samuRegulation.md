@@ -14,7 +14,7 @@
 | Départements `departmentRecourse` | percent, dossiers de régulation pour 100 habitants en 2022, les 101 départements ; source (2), feuille « Carte 1 » (écrite en fraction dans le classeur, ici ×100 et arrondie au centième) |
 | Chiffre clé | 22 055 646 dossiers, 2024, tendance up (20 720 534 en 2023) |
 | Règles | Les valeurs telles que les classeurs les écrivent ; la série des dossiers est celle de 2026, qui révise 2015, 2018 et 2019 par rapport à 2025 (2015 : 14 491 661 contre 15 166 811) ; aucun taux de recours national ni départemental après 2022 n'est publié ; aucun chiffre de presse |
-| Première édition | à remplir |
+| Première édition | À remplir à la publication |
 
 ## Où chaque valeur est lue
 
@@ -26,9 +26,9 @@
 ## « À savoir »
 
 1. Un dossier n'est pas un appel : un dossier par appel décroché pour un problème médical, médico-social ou de santé, les appels suivants pour le même motif dans les 24 heures rattachés. Source : (2), encadré des définitions, et (1), note de la fiche.
-2. De 14,0 à 22,1 millions de dossiers entre 2014 et 2024 ; les bonds de 2020 (crise sanitaire) et de 2022 (les « mesures Braun », régulation préalable de l'accès aux urgences). Source : (1) et (2), résumé.
+2. De 14,0 à 22,1 millions de dossiers entre 2014 et 2024 ; les bonds de 2020 (crise sanitaire) et de 2022 (les « mesures Braun », qui « prévoient de réguler davantage l'accès aux urgences, notamment par un appel préalable au Samu »). Source : (1) et (2), résumé et p. 3.
 3. Le SAS, sur 22 sites pilotes à partir de 2021, puis « de 2023 sur l'ensemble du territoire » ; les médecins de ville assuraient 40 % de la régulation médicale en 2022, contre 33 % en 2018. Source : (2), résumé et encadré.
-4. Les parts d'appels décrochés sont déclarées et en partie imputées (réponse à la question du décroché en moins d'une minute : 65 % des Samu en 2014, 88 % en 2020) ; aucune série publique du temps d'attente depuis 2023. Source : (2), encadré des sources.
+4. Les parts d'appels décrochés sont déclarées et en partie imputées (réponse à la question du décroché en moins d'une minute : 65 % des Samu en 2014, 88 % en 2020) ; aucune série publique du temps d'attente depuis 2023 n'a été trouvée le 20/12/2026 (constat de recherche, pas une phrase des sources). Source : (2), encadré des sources, pour le remplissage ; d'après ses « premières estimations », le taux de recours « se stabiliserait en 2023 », sans chiffre publié.
 
 ## Double vérification
 
