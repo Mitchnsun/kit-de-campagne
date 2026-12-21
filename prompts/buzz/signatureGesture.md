@@ -52,6 +52,8 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 
 ## Décisions prises sur cette image
 
+**Gardée telle quelle par le PO le 21/12/2026**, après la relecture de la représentation des personnes racisées : le générateur a donné un foulard à motifs à la seule figurante noire du clip, sans que le prompt le demande. Le cas est léger, une figurante parmi une quinzaine, et le PO n'a pas régénéré l'image. Une prochaine régénération décrirait cette danseuse avec sa coiffure et prendrait la contrainte du [gabarit](../gabarit.md) sur les vêtements de tous les jours.
+
 **Une chorégraphie plutôt qu'un geste des bras** (PO, 20/12/2026) : des bras levés ou un « salut » pouvaient faire penser à un salut fasciste. La carte et l'image montrent un pas de danse : jambes fléchies, main sur la hanche, index pointé vers la caméra. Le prompt interdit tout bras levé, tout salut, tout poing et toute pose militaire.
 
 ## Essais écartés
