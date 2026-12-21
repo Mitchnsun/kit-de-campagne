@@ -17,7 +17,7 @@
 
 > **Le camion-citerne du village**
 >
-> À Fleurey, dans le Pays de Maîche, le maire vous attend devant le réservoir du village. À l'été 2026, les sources du village n'ont plus suffi : depuis le 20 juin, des camions-citernes de 30 mètres cubes sont venus jusqu'à quatre fois par semaine, autour de 300 euros le camion payés par la commune. À l'automne, la préfecture disait encore que les nappes n'avaient pas réagi aux pluies. Une habitante vous lance : « En ville, ça aurait fait la une ; ici, on a payé le camion. »
+> À Fleurey, dans le Pays de Maîche, le maire vous attend devant le réservoir du village. À l'été 2026, les sources du village n'ont plus suffi : depuis le 20 juin, des camions-citernes de 30 mètres cubes sont venus jusqu'à quatre fois par semaine, autour de 300 euros le camion. À l'automne, le département est repassé en alerte, mais quelques communes sur de petites sources karstiques étaient encore livrées par camion. Une habitante vous lance : « En ville, ça aurait fait la une ; ici, on a payé le camion. »
 
 ## Le moment choisi
 
