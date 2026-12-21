@@ -1,0 +1,144 @@
+{
+  "id": "motorwayTolls",
+  "retrievedOn": "2026-12-20",
+  "sources": [
+    {
+      "producer": "Ministère de la Transition écologique",
+      "publication": "Tarifs des péages : évolution inférieure à l'inflation et la plus faible depuis 2021",
+      "publishedOn": "2025-12-02"
+    },
+    {
+      "producer": "Ministère de la Transition écologique",
+      "publication": "L'évolution des tarifs de péage au 1er février 2025 sera inférieure à l'inflation",
+      "publishedOn": "2024-12-02"
+    },
+    {
+      "producer": "Ministère de la Transition écologique",
+      "publication": "Clément Beaune salue les mesures d'accompagnement des sociétés d'autoroutes en faveur du pouvoir d'achat et de l'écologie",
+      "publishedOn": "2022-12-02"
+    },
+    {
+      "producer": "Assemblée nationale",
+      "publication": "Compte rendu de la première séance du mardi 15 décembre 2026",
+      "publishedOn": "2026-12-15"
+    },
+    {
+      "producer": "Insee",
+      "publication": "En octobre 2026, les prix à la consommation augmentent de 3,4 % sur un an, Informations rapides n° 271",
+      "publishedOn": "2026-11-13"
+    },
+    {
+      "producer": "Autorité de régulation des transports",
+      "publication": "Synthèses des comptes des sociétés concessionnaires d'autoroutes, exercices 2015 à 2024",
+      "publishedOn": "2025-12-19"
+    },
+    {
+      "producer": "Sénat",
+      "publication": "Concessions autoroutières : des profits futurs à partager équitablement avec l'État et les usagers, rapport n° 709 (2019-2020)",
+      "publishedOn": "2020-09-16"
+    },
+    {
+      "producer": "Ministère de la Transition écologique",
+      "publication": "Les péages et autoroutes en France",
+      "publishedOn": "2026-12-20"
+    }
+  ],
+  "headline": {
+    "series": "tollIncrease",
+    "period": "2026",
+    "value": 0.86,
+    "trend": "down"
+  },
+  "series": [
+    {
+      "id": "tollIncrease",
+      "frequency": "annual",
+      "unit": "percent",
+      "sourceId": "Hausse moyenne des tarifs au 1er février",
+      "status": {
+        "2027": "projection"
+      },
+      "points": [
+        ["2016", 1.2],
+        ["2017", 0.9],
+        ["2018", 1.5],
+        ["2019", 1.9],
+        ["2020", 0.9],
+        ["2021", 0.56],
+        ["2022", 2.18],
+        ["2023", 4.75],
+        ["2025", 0.9],
+        ["2026", 0.86],
+        ["2027", 2.52]
+      ]
+    },
+    {
+      "id": "referenceInflation",
+      "frequency": "annual",
+      "unit": "percent",
+      "sourceId": "IPC hors tabac, octobre sur octobre",
+      "points": [
+        ["2021", -0.23],
+        ["2022", 2.57],
+        ["2023", 6.33],
+        ["2025", 1.1],
+        ["2026", 0.9],
+        ["2027", 3.4]
+      ]
+    },
+    {
+      "id": "turnover",
+      "frequency": "annual",
+      "unit": "billionEuro",
+      "sourceId": "Chiffre d'affaires",
+      "points": [
+        ["2015", 9.4],
+        ["2016", 9.8],
+        ["2017", 10.1],
+        ["2018", 10.4],
+        ["2019", 10.8],
+        ["2020", 8.9],
+        ["2021", 10.6],
+        ["2022", 11.5],
+        ["2023", 12.3],
+        ["2024", 12.8]
+      ]
+    },
+    {
+      "id": "netProfit",
+      "frequency": "annual",
+      "unit": "billionEuro",
+      "sourceId": "Résultat net",
+      "points": [
+        ["2015", 2.2],
+        ["2016", 2.8],
+        ["2017", 2.8],
+        ["2018", 3.1],
+        ["2019", 3.5],
+        ["2020", 2.6],
+        ["2021", 3.9],
+        ["2022", 4.3],
+        ["2023", 4.4],
+        ["2024", 4.3]
+      ]
+    },
+    {
+      "id": "dividends",
+      "frequency": "annual",
+      "unit": "billionEuro",
+      "sourceId": "Dividendes versés",
+      "points": [
+        ["2015", 3.3],
+        ["2016", 4.7],
+        ["2017", 1.7],
+        ["2018", 2.9],
+        ["2019", 3.1],
+        ["2020", 2.4],
+        ["2021", 3.3],
+        ["2022", 3.8],
+        ["2023", 4.1],
+        ["2024", 4.4]
+      ]
+    }
+  ]
+}
