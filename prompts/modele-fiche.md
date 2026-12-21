@@ -60,5 +60,6 @@ Faite et validée par le PO le JJ/MM/AAAA.
 - [ ] Le candidat du joueur est hors champ ; toute image de lui (affiche, tract, double) n'a ni visage ni genre.
 - [ ] Mains, visages et foules sans défaut visible à 343 px de large.
 - [ ] Aucune couleur ni aucun logo de parti. Drapeaux, écharpes et Marianne seulement pour signaler un lieu ou un élu officiel. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
+- [ ] Personne en costume traditionnel, en wax, en foulard ou en couronne de fleurs que le prompt ne demande pas : le générateur en ajoute aux femmes noires et aux Polynésiennes (gabarit, PO, 21/12/2026).
 - [ ] En 3:2 : rien d'important dans les 80 px du haut et du bas.
 - [ ] Lisible sur la page de l'événement, en clair et en sombre.
