@@ -1,16 +1,16 @@
 {
   "id": "productionCapacity",
-  "retrievedOn": "2026-12-01",
+  "retrievedOn": "2026-12-21",
   "sources": [
     {
       "producer": "Eurostat",
       "publication": "Labour productivity per person employed and hour worked (EU27_2020=100)",
-      "publishedOn": "2026-11-30"
+      "publishedOn": "2026-12-18"
     },
     {
       "producer": "Eurostat",
       "publication": "Labour productivity and unit labour costs - annual data",
-      "publishedOn": "2026-11-30"
+      "publishedOn": "2026-12-18"
     },
     {
       "producer": "Conseil national de productivité",
@@ -20,12 +20,12 @@
     {
       "producer": "Eurostat",
       "publication": "Gross value added and income by main industry (NACE Rev.2 ) - annual data",
-      "publishedOn": "2026-11-30"
+      "publishedOn": "2026-12-18"
     },
     {
       "producer": "Eurostat",
       "publication": "Employment by main industry (NACE Rev.2) - national accounts - annual data",
-      "publishedOn": "2026-10-21"
+      "publishedOn": "2026-12-18"
     },
     {
       "producer": "Direction générale des Entreprises",
@@ -35,7 +35,7 @@
     {
       "producer": "Eurostat",
       "publication": "GERD by sector of performance",
-      "publishedOn": "2026-11-03"
+      "publishedOn": "2026-12-07"
     },
     {
       "producer": "Office européen des brevets",
@@ -110,7 +110,7 @@
       "sourceId": "tesem160",
       "values": [
         ["ireland", 207.4],
-        ["luxembourg", 171.9],
+        ["luxembourg", 172.0],
         ["denmark", 137.6],
         ["belgium", 130.4],
         ["netherlands", 125.9],
@@ -118,20 +118,20 @@
         ["austria", 117.3],
         ["france", 114.6],
         ["sweden", 108.8],
-        ["finland", 105.5],
+        ["finland", 106.6],
         ["italy", 96.2],
         ["spain", 95.3],
         ["slovenia", 86.1],
-        ["cyprus", 82.8],
+        ["cyprus", 82.9],
         ["slovakia", 82.6],
-        ["malta", 80.1],
+        ["malta", 80.2],
         ["czechia", 79.5],
         ["romania", 76.1],
-        ["estonia", 73.5],
+        ["estonia", 73.6],
         ["hungary", 70.6],
         ["croatia", 70.4],
         ["lithuania", 70.2],
-        ["poland", 68.4],
+        ["poland", 68.2],
         ["portugal", 66.7],
         ["latvia", 61.0],
         ["bulgaria", 59.2],
@@ -179,12 +179,13 @@
     {
       "id": "rdSpending",
       "unit": "percent",
-      "period": "2024",
+      "period": "2025",
+      "status": "provisional",
       "sourceId": "rd_e_gerdtot",
       "values": [
-        ["germany", 3.12],
-        ["europeanUnion", 2.26],
-        ["france", 2.18]
+        ["germany", 3.07],
+        ["europeanUnion", 2.23],
+        ["france", 2.19]
       ]
     },
     {

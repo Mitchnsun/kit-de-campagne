@@ -1,6 +1,6 @@
 {
   "id": "minimumIncomes",
-  "retrievedOn": "2026-12-01",
+  "retrievedOn": "2026-12-21",
   "sources": [
     {
       "producer": "DILA, service-public.gouv.fr",
@@ -25,7 +25,7 @@
     {
       "producer": "DREES",
       "publication": "Minima sociaux, RSA et prime d'activité",
-      "publishedOn": "2025-12-03"
+      "publishedOn": "2026-12-11"
     }
   ],
   "headline": {
@@ -45,13 +45,19 @@
       "id": "allowances",
       "frequency": "annual",
       "unit": "count",
-      "points": [["2024", 4418500]]
+      "points": [
+        ["2024", 4418500],
+        ["2025", 4519200]
+      ]
     },
     {
       "id": "rsaCoveredPeople",
       "frequency": "annual",
       "unit": "count",
-      "points": [["2024", 3658700]]
+      "points": [
+        ["2024", 3658700],
+        ["2025", 3653900]
+      ]
     }
   ],
   "breakdowns": [
@@ -77,23 +83,23 @@
     {
       "id": "recipients",
       "unit": "count",
-      "period": "2024",
+      "period": "2025",
       "values": [
-        ["rsa", 1840200],
-        ["aah", 1397800],
-        ["oldAgeMinimum", 754500],
-        ["ass", 265000]
+        ["rsa", 1856500],
+        ["aah", 1431500],
+        ["oldAgeMinimum", 785200],
+        ["ass", 294000]
       ]
     },
     {
       "id": "spending",
       "unit": "billionEuro",
-      "period": "2024",
+      "period": "2025",
       "values": [
-        ["rsa", 12.358],
-        ["aah", 13.839],
-        ["oldAgeMinimum", 4.586],
-        ["total", 33.291]
+        ["rsa", 12.634],
+        ["aah", 14.556],
+        ["oldAgeMinimum", 4.926],
+        ["total", 34.78]
       ]
     }
   ]

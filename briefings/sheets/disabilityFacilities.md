@@ -5,8 +5,8 @@
 | Champ | Valeur |
 | --- | --- |
 | Indicateur | `disabilityFacilities`, dossier « Santé » (`health`), page de type série, ticket Mitchnsun/moi-president#572 (recherche du 30/11/2026) |
-| Données | `briefings/manual/disabilityFacilities.json`, saisi à la main le 2026-11-30, valeurs relues à la source le 2026-12-01 |
-| Sources | DREES, « Personnes en situation de handicap (indicateurs territoriaux) » (2026-10-06), https://data.drees.solidarites-sante.gouv.fr/explore/dataset/627_personnes-en-situation-de-handicap/, licence `etalab-2.0` ; DREES, « L'enquête auprès des établissements et services pour enfants et adultes handicapés (ES-Handicap) » (2025-11-19), https://data.drees.solidarites-sante.gouv.fr/explore/dataset/434_l-enquete-aupres-des-etablissements-et-services-pour-enfants-et-adultes-hand/, licence `etalab-2.0` |
+| Données | `briefings/manual/disabilityFacilities.json`, saisi à la main le 2026-11-30, valeurs relues à la source le 2026-12-21 |
+| Sources | DREES, « Personnes en situation de handicap (indicateurs territoriaux) » (2026-12-21), https://data.drees.solidarites-sante.gouv.fr/explore/dataset/627_personnes-en-situation-de-handicap/, licence `etalab-2.0` ; DREES, « L'enquête auprès des établissements et services pour enfants et adultes handicapés (ES-Handicap) » (2025-11-19), https://data.drees.solidarites-sante.gouv.fr/explore/dataset/434_l-enquete-aupres-des-etablissements-et-services-pour-enfants-et-adultes-hand/, licence `etalab-2.0` |
 | Série `adultHousing` | perThousand, 13 points, 2013 à 2025 |
 | Série `childInstitutions` | perThousand, 13 points, 2013 à 2025 |
 | Chiffre clé | 4.15, 2025, tendance stable |
@@ -27,5 +27,5 @@ Taux d'équipement lus dans l'API des indicateurs territoriaux de la DREES (jeu 
 
 ## Mises à jour
 
+- **21/12/2026** : jeu 627 de la DREES, modifié le 21/12/2026, relu en entier : `childInstitutions` révisée sur ses 13 années, de +0,02 à +0,09 (2013 : 6,36 → 6,43 ; 2017 : 6,37 → 6,46 ; 2023 : 7,37 → 7,39 ; 2024 : 7,65 → 7,67 ; 2025 : 7,99 → 8,01) ; la DREES n'en donne pas la raison. `adultHousing` : inchangée.
 - **01/12/2026** : valeurs relues à la source, date de récupération au 01/12/2026.
-Aucune.

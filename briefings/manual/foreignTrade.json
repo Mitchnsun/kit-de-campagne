@@ -1,11 +1,11 @@
 {
   "id": "foreignTrade",
-  "retrievedOn": "2026-12-01",
+  "retrievedOn": "2026-12-21",
   "sources": [
     {
       "producer": "Douanes",
-      "publication": "Le chiffre du commerce extérieur – 3e trimestre 2026",
-      "publishedOn": "2026-11-06"
+      "publication": "Le chiffre du commerce extérieur – octobre 2026",
+      "publishedOn": "2026-12-08"
     },
     {
       "producer": "Douanes",
@@ -21,7 +21,7 @@
   "headline": {
     "series": "tradeBalance",
     "period": "2025",
-    "value": -65.273,
+    "value": -65.404,
     "trend": "up"
   },
   "series": [
@@ -82,11 +82,11 @@
         ["2018", -63.122],
         ["2019", -58.128],
         ["2020", -63.559],
-        ["2021", -84.939],
-        ["2022", -160.296],
-        ["2023", -96.858],
-        ["2024", -77.757],
-        ["2025", -65.273]
+        ["2021", -84.94],
+        ["2022", -160.284],
+        ["2023", -96.842],
+        ["2024", -76.859],
+        ["2025", -65.404]
       ]
     },
     {
