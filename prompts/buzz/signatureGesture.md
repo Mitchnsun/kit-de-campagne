@@ -69,7 +69,7 @@ Faite le 20/12/2026, sur l'image envoyée par le PO.
 - [x] Aucun texte lisible : ni sur le fond, ni sur le matériel, ni sur le téléphone.
 - [x] Aucun sosie d'une personne réelle, ni d'un danseur connu.
 - [x] Le candidat du joueur est hors champ : seuls le dos de son moniteur et un casque sont au premier plan.
-- [x] Mains, visages et foules sans défaut visible à 343 px de large ; les index pointés sont nets, aucun bras levé ni main ouverte.
+- [x] Mains, visages et foules sans défaut visible à 343 px de large ; les index pointés vers la caméra, souvent vus en raccourci au point de ressembler à des poings, la main sur la hanche ; aucun bras levé ni main ouverte.
 - [x] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
 - [x] En 3:2 : sans objet, l'image est en 16:9.
 - [x] Lisible sur la page de l'événement, en clair et en sombre.

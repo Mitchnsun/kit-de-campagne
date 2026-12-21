@@ -25,7 +25,7 @@ Inspirée de la photo d'un chef de l'opposition britannique mordant dans un sand
 
 ## Le moment choisi
 
-Un marché de Marseille sous les platanes, façades ocre et volets verts, Notre-Dame-de-la-Garde au loin, vu depuis la place du candidat, hors champ : au premier plan, le papier kraft déplié et le sandwich entamé d'une grosse bouchée, posé sur le comptoir. À droite, le photographe de presse, l'appareil encore à l'œil, regarde le spectateur avec un demi-sourire satisfait ; derrière le stand, la vendeuse rit en essuyant sa planche ; à gauche, deux jeunes rient devant un téléphone et un enfant à la glace fixe le spectateur.
+Un marché de Marseille sous les platanes, façades ocre et volets verts, Notre-Dame-de-la-Garde au loin, vu depuis la place du candidat, hors champ : au premier plan, le papier kraft déplié et le sandwich entamé d'une grosse bouchée, posé sur le comptoir. À droite, le photographe de presse, l'appareil à hauteur du visage, regarde le spectateur avec un demi-sourire satisfait ; derrière le stand, la vendeuse rit en essuyant sa planche ; à gauche, deux jeunes rient devant un téléphone et un enfant à la glace fixe le spectateur.
 
 ## Prompt complet
 
@@ -74,4 +74,4 @@ Faite le 20/12/2026, sur l'image envoyée par le PO.
 - [x] En 3:2 : sans objet, l'image est en 16:9.
 - [x] Lisible sur la page de l'événement, en clair et en sombre.
 
-Ce que la relecture a accepté : le photographe garde l'appareil à l'œil au lieu de le baisser, et la basilique de Notre-Dame-de-la-Garde au loin, un monument que le gabarit permet.
+Ce que la relecture a accepté : le photographe tient l'appareil devant son visage, à peine baissé, au lieu de regarder par-dessus, et la basilique de Notre-Dame-de-la-Garde au loin, un monument que le gabarit permet.

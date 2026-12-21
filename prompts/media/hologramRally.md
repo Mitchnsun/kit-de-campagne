@@ -54,6 +54,8 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 
 **L'image du candidat dans les autres salles est une silhouette de lumière**, sans visage, sans cheveux, sans vêtement ni genre, comme le gabarit l'exige pour toute image de lui ([`aiDouble`](../farFetched/aiDouble.md)).
 
+**Le public regarde l'écran plutôt que le spectateur** : un écart à la règle 4 du gabarit, où la salle d'un meeting regarde le candidat. Le candidat est ici attendu sur l'écran, en hologramme, et le regard de la salle vers lui dit l'attente du lancement.
+
 ## Essais écartés
 
 Aucun.
@@ -74,4 +76,4 @@ Faite le 20/12/2026, sur l'image envoyée par le PO.
 - [x] En 3:2 : sans objet, l'image est en 16:9.
 - [x] Lisible sur la page de l'événement, en clair et en sombre.
 
-Ce que la relecture a accepté : le public regarde l'écran plutôt que le spectateur, ce qui dit l'attente du lancement.
+Ce que la relecture a accepté : le regard du public vers l'écran, noté dans « Décisions ».

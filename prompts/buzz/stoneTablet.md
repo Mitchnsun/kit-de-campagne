@@ -25,7 +25,7 @@ Inspirée de la dalle de six engagements dévoilée par un chef de l'opposition 
 
 ## Le moment choisi
 
-La cour pavée d'un lieu de campagne à Bordeaux, en pierre blonde, un matin froid, vue de la place du candidat, hors champ : au premier plan, son carnet ouvert et un stylo sur une marche. Au centre, la grande dalle au sommet arrondi, ses lignes gravées illisibles, la bâche à moitié retirée ; à son pied, un bouquet de chrysanthèmes blancs que quelqu'un a posé, qui la fait ressembler encore plus à une stèle. À droite, la tailleuse de pierre tient la bâche et regarde le spectateur, un peu gênée ; un ouvrier roux tient la dalle ; à gauche, un journaliste à lunettes filme en souriant, une passante au café sourit au spectateur.
+La cour pavée d'un lieu de campagne à Bordeaux, en pierre blonde, un matin froid, vue de la place du candidat, hors champ : au premier plan, son carnet ouvert et un stylo sur une marche. Au centre, la grande dalle au sommet arrondi, ses lignes gravées illisibles, la bâche à moitié retirée ; à son pied, un bouquet de chrysanthèmes blancs que quelqu'un a posé, qui la fait ressembler encore plus à une stèle. À droite, la tailleuse de pierre tient la bâche et regarde le spectateur, un peu gênée ; un ouvrier roux tient la dalle ; à gauche, un journaliste à lunettes filme en souriant, une journaliste au carnet derrière lui, et une passante au café sourit au spectateur.
 
 ## Prompt complet
 
@@ -74,4 +74,4 @@ Faite le 20/12/2026, sur l'image envoyée par le PO.
 - [x] En 3:2 : sans objet, l'image est en 16:9.
 - [x] Lisible sur la page de l'événement, en clair et en sombre.
 
-Ce que la relecture a accepté : une troisième journaliste, au carnet, que le prompt ne demandait pas, et un grain un peu plus marqué que celui de la référence, qui laisse voir les traits et les lavis.
+Ce que la relecture a accepté : une deuxième journaliste, au carnet, que le prompt ne décrivait pas, et un grain un peu plus marqué que celui de la référence, qui laisse voir les traits et les lavis.

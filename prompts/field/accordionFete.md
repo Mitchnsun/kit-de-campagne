@@ -74,4 +74,4 @@ Faite le 20/12/2026, sur l'image envoyée par le PO.
 - [x] En 3:2 : sans objet, l'image est en 16:9.
 - [x] Lisible sur la page de l'événement, en clair et en sombre.
 
-Ce que la relecture a accepté : le clavier de l'accordéon dessiné comme celui d'un piano, sans être exact, et le rire du maire, bouche ouverte, un peu plus marqué que la consigne.
+Ce que la relecture a accepté : une seule caméra régionale quand la carte en dit deux ; le clavier de l'accordéon dessiné comme celui d'un piano, sans être exact, et le rire du maire, bouche ouverte, un peu plus marqué que la consigne.

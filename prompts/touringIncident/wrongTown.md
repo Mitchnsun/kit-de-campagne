@@ -52,7 +52,7 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 
 ## Décisions prises sur cette image
 
-**Les notes du pupitre gardent des gribouillis manuscrits** (PO, 20/12/2026) : à la relecture, ils ne forment aucun mot lisible, et le PO a gardé l'image telle quelle plutôt que d'envoyer un message de correction.
+**Les notes du pupitre gardent des gribouillis manuscrits** (PO, 20/12/2026) : à la relecture, ce sont des traits qui imitent une écriture cursive, sans mot qu'on puisse déchiffrer avec certitude, et le PO a gardé l'image telle quelle plutôt que d'envoyer un message de correction.
 
 ## Essais écartés
 
@@ -66,7 +66,7 @@ Aucune.
 
 Faite le 20/12/2026, sur l'image envoyée par le PO.
 
-- [x] Aucun texte lisible : les notes portent des gribouillis manuscrits qui ne forment aucun mot (voir « Décisions ») ; aucun nom de lieu nulle part.
+- [x] Aucun texte lisible : les notes portent des traits qui imitent une écriture, sans mot qu'on puisse déchiffrer avec certitude (voir « Décisions ») ; aucun nom de lieu nulle part.
 - [x] Aucun sosie d'une personne réelle.
 - [x] Le candidat du joueur est hors champ : seuls son pupitre, son micro, son verre et ses notes sont au premier plan.
 - [x] Mains, visages et foules sans défaut visible à 343 px de large.

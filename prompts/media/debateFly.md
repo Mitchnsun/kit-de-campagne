@@ -54,7 +54,7 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 ## Décisions prises sur cette image
 
 - **La mouche vole vers le spectateur au lieu de se poser sur une tempe** (PO, 20/12/2026). Une tempe montrée en gros plan aurait donné une couleur de peau au candidat, que le gabarit interdit : la mouche passe donc devant ses yeux, vue de sa place.
-- **La hiérarchie sans flou** (PO, 20/12/2026) : on ne doit voir que la mouche. Le gabarit interdisant le flou, la mouche est la seule partie finie et en couleur, le plateau est esquissé, pâle et presque monochrome. C'est un écart au style des autres cartes, voulu pour celle-ci.
+- **La hiérarchie sans flou** (PO, 20/12/2026) : on ne doit voir que la mouche. Le gabarit interdisant le flou, la mouche est la seule partie finie et en couleur, le plateau est esquissé, pâle et presque monochrome. C'est un écart au style des autres cartes, voulu pour celle-ci : dans le prompt, la phrase fixe du gabarit « everything, the foreground included, is drawn sharp, like a sketch made on the spot » devient « the hierarchy comes from the drawing itself, not from a camera effect », et la ligne « Style » ajoute « the fly finished with care, everything else loose and pale ».
 
 ## Essais écartés
 
