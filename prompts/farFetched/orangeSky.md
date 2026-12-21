@@ -13,13 +13,13 @@
 | Outil | ChatGPT Images, modèle GPT 6.3 Astra, effort Light |
 | Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px depuis l'image partagée dans la conversation avec Claude, WebP de qualité 75, 221 Ko, sans recadrage |
 | Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
-| Première édition | La prochaine Release qui suit le merge de la PR #779 de l'app |
+| Première édition | La prochaine Release qui suit le merge des cartes de Mitchnsun/moi-president#779 |
 
 ## Texte de la carte
 
 > **Le ciel est orange**
 >
-> Un nuage de poussières venu du Sahara teint le ciel en orange sur la moitié du pays. Les voitures sont couvertes de sable, toutes les photos de meeting se ressemblent, et le pays poste son ciel.
+> Un nuage de poussières venu du Sahara teint le ciel en orange sur la moitié du pays, pour trois jours. Les voitures sont couvertes de sable, toutes les photos de meeting se ressemblent, et le pays poste son ciel.
 
 ## Le moment choisi
 

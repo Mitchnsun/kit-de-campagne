@@ -13,7 +13,7 @@
 | Outil | ChatGPT Images, modèle GPT 6.3 Astra, effort Light |
 | Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px depuis l'image partagée dans la conversation avec Claude, WebP de qualité 75, 253 Ko, sans recadrage |
 | Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
-| Première édition | La prochaine Release qui suit le merge de la PR #779 de l'app |
+| Première édition | La prochaine Release qui suit le merge des cartes de Mitchnsun/moi-president#779 |
 
 ## Texte de la carte
 
@@ -67,7 +67,7 @@ Faite par Claude et validée par le PO le 21/12/2026.
 - [x] Aucun texte lisible : les tracts ne portent que des aplats gris, le pupitre de la scène et les stores sont nus.
 - [x] Aucun sosie d'une personne réelle.
 - [x] Le candidat du joueur est hors champ : seuls ses tracts et sa tasse de café, sur la table.
-- [x] Mains et visages sans défaut gênant à 343 px de large : celles des collègues qui trinquent, celles du vieil homme sur son ventre, celle de la patronne sous le plateau, l'autre dans sa poche.
+- [x] Mains et visages sans défaut gênant à 343 px de large, les rires des convives montrant les dents un peu plus que le gabarit ne le veut (voir les décisions) : celles des collègues qui trinquent, celles du vieil homme sur son ventre, celle de la patronne sous le plateau, l'autre dans sa poche.
 - [x] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
 - [x] En 16:9 : pas de recadrage.
 - [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app, une fois la carte publiée.
