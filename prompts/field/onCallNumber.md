@@ -1,17 +1,19 @@
 # `onCallNumber` · Le 116 117 du samedi soir
 
-**À générer** : prompt écrit le 21/12/2026, aucune image encore. À remplir une fois l'image validée par le PO (date, essais, format rendu, relecture).
+**Validée par le PO le 21/12/2026**, au premier essai. Elle sert telle quelle en clair et en sombre.
+
+![Le 116 117 du samedi soir](../../illustrations/field/onCallNumber.webp)
 
 | Champ | Valeur |
 | --- | --- |
 | Carte | `onCallNumber`, catégorie `field` (Rencontre), poids 0,10, toute semaine, sans condition (le 15 saturé, Mitchnsun/moi-president#768, PO, 21/12/2026) |
 | Style | Reportage dessiné |
 | Ton | Chaleureux et observateur, la lampe jaune du cabinet contre la nuit bleue du parking, le regard de la médecin pour note claire |
-| Date | à remplir |
+| Date | 2026-12-21 |
 | Outil | ChatGPT Images, modèle GPT 6.3 Astra, effort Light |
-| Format rendu | à remplir |
-| Fichier d'origine | à remplir |
-| Première édition | à remplir |
+| Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px depuis l'image partagée dans la conversation avec Claude, WebP de qualité 75, 206 Ko, sans recadrage |
+| Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
+| Première édition | La prochaine édition des illustrations, après `kit-france-2612-0009` |
 
 ## Texte de la carte
 
@@ -50,25 +52,29 @@ Draw every outline with continuous pencil lines (no dashed contours on clothes o
 
 ## Décisions prises sur cette image
 
-À remplir.
+- La neige sur le parking, que le prompt ne demandait pas : gardée, c'est un samedi soir d'hiver.
+- Le téléphone du bureau a des touches et un petit écran, sans aucun chiffre ni lettre : gardé.
+- Le prompt ne précisait pas l'origine du père : il est dessiné métis. Gardé, les personnes restent variées.
 
 ## Essais écartés
 
-Aucun pour l'instant.
+Aucun.
 
 ## Retouches
 
-Aucune pour l'instant.
+Aucune.
 
 ## Relecture
 
-- [ ] Aucun texte lisible : écran, bloc, téléphones, affiches et vêtements compris ; ni « 116 117 », ni « 15 », ni « Samu ».
-- [ ] Aucun logo : ni logo d'hôpital ou d'assurance maladie, ni croix rouge, ni marque de vêtements.
-- [ ] Aucun soin en cours, aucune plaie, aucun sang.
-- [ ] Aucun corps coupé dans le vide.
-- [ ] Aucun sosie d'une personne réelle.
-- [ ] Le candidat du joueur est hors champ : seule l'écharpe sur le bureau, sans main.
-- [ ] Mains et visages sans défaut visible à 343 px de large.
-- [ ] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
-- [ ] En 3:2 : les 80 px du haut et du bas sans rien d'important.
+Faite le 21/12/2026, validée par le PO le même jour.
+
+- [x] Aucun texte lisible : écran, bloc, téléphones, affiches et vêtements compris ; ni « 116 117 », ni « 15 », ni « Samu ».
+- [x] Aucun logo : ni logo d'hôpital ou d'assurance maladie, ni croix rouge, ni marque de vêtements.
+- [x] Aucun soin en cours, aucune plaie, aucun sang.
+- [x] Aucun corps coupé dans le vide.
+- [x] Aucun sosie d'une personne réelle.
+- [x] Le candidat du joueur est hors champ : seule l'écharpe sur le bureau, sans main.
+- [x] Mains et visages sans défaut visible à 343 px de large.
+- [x] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
+- [x] En 3:2 : sans objet, l'image est en 16:9.
 - [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app.
