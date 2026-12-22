@@ -1,11 +1,11 @@
 {
   "id": "householdSpending",
-  "retrievedOn": "2026-12-01",
+  "retrievedOn": "2026-12-22",
   "sources": [
     {
       "producer": "Eurostat",
       "publication": "Gross domestic product (GDP) and main components per capita - annual data",
-      "publishedOn": "2026-11-05"
+      "publishedOn": "2026-12-18"
     },
     {
       "producer": "Insee",
