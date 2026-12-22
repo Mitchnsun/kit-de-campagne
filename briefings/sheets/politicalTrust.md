@@ -463,6 +463,7 @@ Lecture pratique (sans valeur de conseil juridique) :
 - **04/11/2026, mentions du sondage** : le fichier saisi reçoit les mentions de la loi de 1977 (commanditaire et partenaires, population en anglais, échantillon d'origine, mode et méthode, marge telle qu'OpinionWay l'écrit, première publication, questions par identifiant et items des séries, rapport des résultats faute de notice), vérifiées le même jour (section « Mentions du sondage »). Libellé du maire corrigé dans la fiche et les « À savoir » : « le ou la maire de votre commune ».
 - **16/11/2026** (Mitchnsun/moi-president#457) : notes « À savoir » relues (revue d'un joueur, réécriture, recherches et contre-vérification par des agents Claude, modèle Sonnet, validées par le PO) ; notes (← ancien numéro) : 1 ← 3, 2 ← 1 réécrite, 3 ← 2, 4 ← 4.
 - **01/12/2026** : valeurs relues à la source, date de récupération au 01/12/2026.
+- **22/12/2026** : série complète relue à la source et comparée par script, années anciennes comprises : identiques. Date de récupération au 21/12/2026.
 
 ## Relecture
 

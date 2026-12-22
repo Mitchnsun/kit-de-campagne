@@ -1,6 +1,6 @@
 {
   "id": "electricityProduction",
-  "retrievedOn": "2026-12-18",
+  "retrievedOn": "2026-12-21",
   "sources": [
     { "producer": "RTE", "publication": "Bilan électrique 2025", "publishedOn": "2026-02-25" },
     {

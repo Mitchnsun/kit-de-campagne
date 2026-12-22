@@ -1,6 +1,6 @@
 {
   "id": "labourCost",
-  "retrievedOn": "2026-12-01",
+  "retrievedOn": "2026-12-21",
   "sources": [
     {
       "producer": "Eurostat",
@@ -20,7 +20,7 @@
     {
       "producer": "Eurostat",
       "publication": "Labour productivity and unit labour costs - annual data",
-      "publishedOn": "2026-11-05"
+      "publishedOn": "2026-12-18"
     },
     {
       "producer": "Conseil national de productivité",
@@ -153,7 +153,7 @@
         ["2022", 118.208],
         ["2023", 126.312],
         ["2024", 131.986],
-        ["2025", 136.368]
+        ["2025", 136.358]
       ]
     }
   ],

@@ -2,7 +2,7 @@
 
 **Vérifiée le 02/11/2026** : tous les chiffres saisis concordent avec au moins une autre source officielle (avis n° 2026-5 du HCFP, dossier de presse « Budget 2027 », rapport économique, social et financier, projets annuels de performances, rapport de la commission des finances, Insee pour 2025) ; aucune erreur de transcription. Notes reprises de la vérification (périmètre des soldes, prévisions incertaines, crédits bruts, santé).
 
-**À dater dans la page** : au 01/12/2026, le projet de loi de finances pour 2027 (n° 3210) a été rejeté par l'Assemblée nationale le 04/11/2026 (première partie rejetée), son texte n° 155 est transmis au Sénat le 19/11/2026 et examiné en séance du 1er au 9 décembre ; ni commission mixte paritaire ni loi. L'article liminaire du n° 155 a les mêmes chiffres que le projet déposé. Ces chiffres sont à remplacer par ceux de la loi votée.
+**À dater dans la page** : les chiffres saisis sont ceux du projet déposé (n° 3210). Au 21/12/2026, la loi de finances pour 2027 est adoptée définitivement (18/12/2026, T.A. n° 413, chiffres différents) et soumise au Conseil constitutionnel ; elle n'est pas promulguée.
 
 | Champ | Valeur |
 | --- | --- |
@@ -289,6 +289,8 @@ Données ouvertes de l'Assemblée : Licence Ouverte (version non précisée sur 
 
 ## Mises à jour
 
+
+- **21/12/2026** : relu le projet déposé n° 3210 dans la copie de l'Assemblée nationale (https://www.assemblee-nationale.fr/dyn/opendata/PRJLANR5L17B3210.pdf ; budget.gouv.fr refuse l'accès) : article liminaire, solde général de l'article 57, état B : aucune valeur changée. **La loi de finances est adoptée définitivement** le 18/12/2026 (T.A. n° 413, https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire), saisine du Conseil constitutionnel le 21/12/2026 (https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027), pas encore promulguée ; le passage au texte voté (source, intitulé et textes de l'app) attend la promulgation, avec `stateBudget` (PO, 21/12/2026). Valeurs du texte voté : déficit 5,4 % en 2026 et 5,0 % en 2027 ; dette 119,5 % et 122,0 % ; solde général −160,0 Md€ ; CP : enseignement scolaire 91,0, défense 72,9, charge de la dette 75,4, solidarité 32,2, recherche 32,3, sécurités 26,6, écologie 20,0, travail 18,7, justice 13,4, immigration 2,0, santé 1,7, total 618,1 (dont remboursements et dégrèvements 147,2). Notes 1 et 4 mises à jour ; note 4 : Ondam 2027 278,7 (projet) → 279,2 Md€ (loi de financement, T.A. n° 412, https://www.assemblee-nationale.fr/dyn/17/textes/l17t0412_texte-adopte-provisoire ; lu dans ce seul document, pas de recoupement dans une seconde publication).
 - **01/12/2026** (lot L8, lecture des PDF de budget.gouv.fr téléchargés le 01/12/2026) : PLF 2027 relu : déficit public de 5,0 % du PIB en 2027, 5,4 % en 2026 et 5,1 % en 2025, dette de 121,7 % du PIB en 2027 (exposé général) ; solde de l'État −156,4 Md€ (p. 14) : conformes, aucune valeur changée.
 - **16/11/2026** (Mitchnsun/moi-president#457) : notes « À savoir » relues (revue d'un joueur, réécriture, recherches et contre-vérification par des agents Claude, modèle Sonnet, validées par le PO) ; notes (← ancien numéro) : 1 ← 2 réécrite, 2 ← 1, 3 ← 3 réécrite, 4 ← 4 réécrite.
 - **03/11/2026, décision du PO** : la page dit « chiffres du projet déposé », avec une note sur l'article liminaire supprimé en séance à l'Assemblée le 14/10/2026. La loi de finances pour 2027, une fois promulguée, sera saisie dans une nouvelle édition ; la navette n'est pas suivie.

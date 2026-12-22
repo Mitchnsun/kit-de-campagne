@@ -1,6 +1,6 @@
 {
   "id": "stateBudget",
-  "retrievedOn": "2026-12-01",
+  "retrievedOn": "2026-12-22",
   "sources": [
     {
       "producer": "Direction du budget",
@@ -29,8 +29,8 @@
     },
     {
       "producer": "Insee",
-      "publication": "Dépenses des administrations publiques ventilées par fonction en 2024",
-      "publishedOn": "2026-03-27"
+      "publication": "Dépenses des administrations publiques ventilées par fonction en 2025",
+      "publishedOn": "2026-12-03"
     },
     {
       "producer": "Cour des comptes",
@@ -185,14 +185,14 @@
     {
       "id": "oldAgeByPayer",
       "unit": "billionEuro",
-      "period": "2024",
+      "period": "2025",
       "status": "provisional",
       "sourceId": "Tableau 3.307",
       "values": [
-        ["socialSecurity", 314.5],
-        ["state", 68.5],
-        ["localGovernment", 8.9],
-        ["allGovernment", 392.0]
+        ["socialSecurity", 326.4],
+        ["state", 70.4],
+        ["localGovernment", 9.1],
+        ["allGovernment", 405.9]
       ]
     }
   ]

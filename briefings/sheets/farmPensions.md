@@ -27,3 +27,4 @@ Montants lus dans le tableau de bord MSA au 31/12/2025 (tableaux 7, 8 et 10) par
 ## Mises à jour
 
 - **01/12/2026** : valeurs, chiffre clé et notes relus dans le tableau de bord NSA (stock au 31/12/2025, MSA, septembre 2026) et dans la fiche thématique du 23/11/2026, aucun écart ; date du tableau de bord : « Date de publication : 07 septembre 2026 » (affichée par la MSA ; dernière mise à jour le 04/09/2026), qui remplace le 2026-09-04 du fichier.
+- **22/12/2026** : toutes les valeurs relues à la source le 21/12/2026 : identiques. Date de récupération au 21/12/2026.

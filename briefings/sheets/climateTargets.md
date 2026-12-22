@@ -40,6 +40,7 @@ Points d'attention :
 - **16/11/2026** (Mitchnsun/moi-president#457) : notes « À savoir » relues (revue d'un joueur, réécriture, recherches et contre-vérification par des agents Claude, modèle Sonnet, validées par le PO) ; ordre inchangé ; note 2 complétée (la comparaison avec le budget carbone en cours).
 - **03/11/2026, relecture du PO** : l'article 2 du décret a été lu sur Légifrance (version initiale) : 342, 262 et 194 MtCO2e par an, conformes. Les deux premiers budgets y sont « révisés », celui de 2034-2038 est « fixé » pour la première fois. Le décret définit les « puits de carbone » : « émissions et absorptions du secteur de l'utilisation des terres, changement d'utilisation des terres et foresterie et absorptions de CO2 par voie technologique ». Note 2 complétée. L'article 3 donne la répartition par secteur (transports : 116, 86 et 54).
 - **01/12/2026** : décret n° 2026-636 relu, article 2 inchangé (342, 262, 194), aucun texte modificatif trouvé ; l'adresse du ministère (SNBC) a changé, elle redirige vers https://www.ecologie.gouv.fr/strategie-nationale-bas-carbone/feuille-route-climatique-francaise (mise à jour le 30/07/2026), remplacée dans la double vérification.
+- **22/12/2026** : article 2 du décret relu sur Légifrance (vérification humaine passée par le PO) : 342, 262 et 194 Mt CO2e par an, hors puits de carbone : identiques. Date de récupération au 22/12/2026.
 
 ## Relecture
 

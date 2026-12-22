@@ -1,6 +1,6 @@
 {
   "id": "presidentialRules",
-  "retrievedOn": "2026-12-01",
+  "retrievedOn": "2026-12-21",
   "sources": [
     {
       "producer": "Légifrance",
@@ -30,7 +30,7 @@
     {
       "producer": "Service-Public.fr",
       "publication": "Les dates de l'élection présidentielle de 2027 sont annoncées",
-      "publishedOn": "2026-07-02"
+      "publishedOn": "2026-12-10"
     }
   ],
   "headline": {

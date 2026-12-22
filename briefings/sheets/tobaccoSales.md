@@ -34,6 +34,7 @@ Faite le 24/11/2026 par deux agents Claude (modèle Sonnet) : `verify-sonnet.md`
 ## Mises à jour
 
 - **01/12/2026** : valeurs relues à la source, date de récupération au 01/12/2026 (2000-2024 dans les deux fichiers de l'OFDT, graphiques lus sur l'image ; 2017-2025, prix de 2025 et cigarettes de 2025 dans la note de bilan 2026).
+- **22/12/2026** : les trois documents de l'OFDT relus (copie de l'Internet Archive, le site ne répondant pas : 13/06, 02/12, 22/10 et 03/03/2026) : ventes et cigarettes depuis 2000, prix du paquet de 2000 à 2025 : identiques. Date de récupération au 22/12/2026.
 
 ## Relecture
 

@@ -66,6 +66,7 @@ Faite le 09/11/2026 par un agent Claude (modèle Sonnet) qui cherche sur le web,
 - **16/11/2026** (Mitchnsun/moi-president#457, revue de la PR) : note 1 corrigée, elle mêlait la plage dégressive d'avant 2026 (1 à 1,6 Smic) et le plafond de 2026 ; source : DILA, Service Public Entreprendre, « Réduction générale des cotisations patronales : quels changements au 1er janvier 2026 ? », mis à jour le 06/01/2026, https://entreprendre.service-public.gouv.fr/actualites/A18448 (« Auparavant, cette réduction ne s'appliquait qu'aux salaires inférieurs à 1,6 fois le Smic brut. Désormais, elle concerne les salaires inférieurs à 3 fois le Smic brut. » ; « une réduction maximale au niveau du Smic ; une réduction décroissante au-delà du Smic jusqu'à son plafond de 3 Smic »), vérifiée par un agent Claude (modèle Sonnet).
 - **01/12/2026** (lot L12) : jaune « Aides publiques aux entreprises » 2027 relu (PDF téléchargé par le navigateur) : 64,7 Md€ d'allègements généraux en 2024 (partie 5, p. 44-45) conforme. Avec les relectures de L8 et du même jour ci-dessous, toutes les valeurs du fichier sont relues à la source le 01/12/2026.
 - **01/12/2026** : annexe 4 du PLFSS 2027 (tableaux 5 et 6), Cour des comptes (2025 et note de septembre 2026), CNEPI, CICE et service-public rouverts : aucun écart ; Jaunes, PAP et voies et moyens non ouverts (403) ; prévisions 2026-2027 de projets de loi encore en discussion.
+- **22/12/2026** : toutes les valeurs relues à la source le 21/12/2026 : identiques. Date de récupération au 21/12/2026.
 
 ## Relecture
 

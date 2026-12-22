@@ -1,11 +1,11 @@
 {
   "id": "temporaryProtection",
-  "retrievedOn": "2026-12-18",
+  "retrievedOn": "2026-12-21",
   "sources": [
     {
       "producer": "Eurostat",
       "publication": "Personnes bénéficiant d'une protection temporaire à la fin du mois par nationalité, âge et sexe - données mensuelles",
-      "publishedOn": "2026-12-16"
+      "publishedOn": "2026-12-21"
     }
   ],
   "headline": { "series": "france", "period": "2026-10", "value": 45485, "trend": "down" },

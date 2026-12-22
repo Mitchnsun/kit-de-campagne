@@ -27,3 +27,4 @@
 ## Mises à jour
 
 - **01/12/2026** : 2022 révisé de 32,4 à 33,7 (Insee, comptes de décembre 2025, `T_10.104.xlsx`, AR17) ; 2023 révisé de −22,7 à −28,8, valeur définitive (Insee DT2026-11, tableau A13, ligne « Définitif », règle du PO du 30/11/2026 : le plus récent d'une source officielle) ; 2024 (−28,2, semi-définitif) et 2025 (32,4, provisoire) confirmés ; note 2 réécrite ; note 3 : le RICA donne un résultat par équivalent temps plein non salarié (lu au navigateur, Primeur 2024-8, tableau 1), non par actif. RICA 2024 d'Agreste non localisé : la note 3 reste sur 2023. Source ajoutée : Insee, « Comptes de l'agriculture en 2025 » (16/12/2025), citée ici hors des sources du fichier.
+- **22/12/2026** : série complète relue à la source et comparée par script, années anciennes comprises : identiques. Date de récupération au 21/12/2026.

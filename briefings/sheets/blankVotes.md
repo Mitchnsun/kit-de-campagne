@@ -49,6 +49,7 @@ Les décisions de 2002 à 2012 et de 2022 lues deux fois le 25/11/2026, par deux
 ## Mises à jour
 
 - **01/12/2026** : valeurs relues à la source, date de récupération au 01/12/2026 (votants, exprimés et blancs des dix proclamations du Conseil constitutionnel, parts recalculées).
+- **22/12/2026** : série complète relue à la source et comparée par script, années anciennes comprises : identiques ; source 1 mise à jour le 07/07/2026 (avant : 05/04/2026), valeurs identiques. Date de récupération au 21/12/2026.
 
 ## Relecture
 

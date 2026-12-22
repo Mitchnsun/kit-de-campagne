@@ -1,22 +1,22 @@
 {
   "id": "gazaCasualties",
-  "retrievedOn": "2026-12-01",
+  "retrievedOn": "2026-12-21",
   "sources": [
     {
       "producer": "OCHA (ONU)",
-      "publication": "Reported Impact Snapshot | Gaza Strip (18 November 2026)",
-      "publishedOn": "2026-11-19"
+      "publication": "Reported Impact Snapshot | Gaza Strip (16 December 2026)",
+      "publishedOn": "2026-12-17"
     },
     {
       "producer": "OCHA (ONU)",
-      "publication": "Humanitarian Situation Report | 26 November 2026",
-      "publishedOn": "2026-11-26"
+      "publication": "Humanitarian Situation Report | 17 December 2026",
+      "publishedOn": "2026-12-17"
     }
   ],
   "headline": {
     "series": "reportedKilled",
-    "period": "2026-11-18",
-    "value": 74710,
+    "period": "2026-12-16",
+    "value": 74906,
     "trend": null
   },
   "series": [
@@ -25,28 +25,28 @@
       "frequency": "daily",
       "unit": "count",
       "sourceId": "MoH Gaza, OCHA",
-      "points": [["2026-11-18", 74710]]
+      "points": [["2026-12-16", 74906]]
     },
     {
       "id": "reportedInjured",
       "frequency": "daily",
       "unit": "count",
       "sourceId": "MoH Gaza, OCHA",
-      "points": [["2026-11-18", 176131]]
+      "points": [["2026-12-16", 176616]]
     },
     {
       "id": "ceasefireKilled",
       "frequency": "daily",
       "unit": "count",
       "sourceId": "MoH Gaza, OCHA",
-      "points": [["2026-11-23", 1679]]
+      "points": [["2026-12-14", 1783]]
     },
     {
       "id": "ceasefireInjured",
       "frequency": "daily",
       "unit": "count",
       "sourceId": "MoH Gaza, OCHA",
-      "points": [["2026-11-23", 6100]]
+      "points": [["2026-12-14", 6432]]
     }
   ],
   "breakdowns": [

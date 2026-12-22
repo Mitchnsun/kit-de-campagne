@@ -36,6 +36,7 @@ Faite le 24/11/2026 par un agent Claude (modèle Sonnet) qui a rouvert chaque so
 ## Mises à jour
 
 - **01/12/2026** : valeurs relues à la source, date de récupération au 01/12/2026 (2000-2023 et vapotage 2014-2023 par l'API d'Odissé ; 18,2 % et 6,5 % de 2024 dans les deux synthèses du Baromètre 2024 de Santé publique France ; ESCAPAD 2000-2022 dans la fiche de l'OFDT).
+- **22/12/2026** : séries d'Odissé comparées par script (2000-2023, vapotage 2014-2023), 2024 relu le 21/12/2026 ; les neuf points à 17 ans relus dans la note ESCAPAD 2022 de l'OFDT (copie de l'Internet Archive, le site ne répondant pas) : identiques. Date de récupération au 22/12/2026.
 
 Prochaine édition du Baromètre de Santé publique France : 2026 (il devient bisannuel).
 

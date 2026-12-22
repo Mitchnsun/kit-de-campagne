@@ -1,26 +1,26 @@
 {
   "id": "youthEurope",
-  "retrievedOn": "2026-12-01",
+  "retrievedOn": "2026-12-21",
   "sources": [
     {
       "producer": "Eurostat",
       "publication": "Unemployment by sex and age - annual data",
-      "publishedOn": "2026-11-06"
+      "publishedOn": "2026-12-10"
     },
     {
       "producer": "Eurostat",
       "publication": "Youth unemployment ratio by NUTS 2 region",
-      "publishedOn": "2026-10-30"
+      "publishedOn": "2026-12-10"
     },
     {
       "producer": "Eurostat",
       "publication": "Young persons neither in employment nor in education and training by labour status (NEET rates)",
-      "publishedOn": "2026-10-30"
+      "publishedOn": "2026-12-10"
     },
     {
       "producer": "Eurostat",
       "publication": "Unemployment by sex and age - monthly data",
-      "publishedOn": "2026-11-05"
+      "publishedOn": "2026-12-18"
     }
   ],
   "headline": {
@@ -99,8 +99,8 @@
         ["slovenia", 12.1],
         ["ireland", 11.8],
         ["austria", 11.5],
+        ["malta", 10.7],
         ["czechia", 10.4],
-        ["malta", 9.6],
         ["netherlands", 8.8],
         ["germany", 7.1]
       ]
@@ -148,8 +148,8 @@
         ["poland", 9.2],
         ["luxembourg", 9.0],
         ["denmark", 8.9],
-        ["malta", 8.5],
         ["ireland", 8.1],
+        ["malta", 8.1],
         ["czechia", 8.0],
         ["portugal", 8.0],
         ["slovenia", 7.6],

@@ -26,6 +26,7 @@ Le relevé du navigateur (rapport `research/briefings-quiz-2026-11/releve-naviga
 ## Mises à jour
 
 - **01/12/2026** : lu au navigateur sur la page de la Dares (22/10/2026, T2 2026 ; 514 854, 514 768, 518 619 en 2023, 2024, 2025 dans les mouvements de main-d'œuvre ; 118 128 en 2026-T2) : valeurs conformes. Note 2 corrigée : la Dares mesure les ruptures « à date d'homologation (contrairement aux mouvements de main-d'œuvre, qui sont enregistrés à la date de rupture de contrat) », non « à la date de la demande ». Note 4 confirmée (durée d'indemnisation réduite au 1er septembre 2026, arrêté du 19/06/2026). Pas de fichier T3 2026 ; pas d'édition « en 2025 » des ruptures conventionnelles.
+- **22/12/2026** : les deux classeurs de la Dares lus dans un navigateur et comparés par script : 21 ruptures homologuées (graphique 1), 18 années et 72 trimestres de déclarations (fichiers « DI2026T2_corrige ») : identiques. Date de récupération au 22/12/2026.
 
 ## Relecture
 

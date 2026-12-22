@@ -29,7 +29,7 @@ Faite le 25/11/2026 par un agent Claude (modèle Sonnet), citations vérifiées 
 ## Mises à jour
 
 - **01/12/2026** : valeurs relues à la source, date de récupération au 01/12/2026.
-Aucune.
+- **22/12/2026** : toutes les valeurs relues à la source le 21/12/2026 : identiques. Date de récupération au 21/12/2026.
 
 ## Relecture
 

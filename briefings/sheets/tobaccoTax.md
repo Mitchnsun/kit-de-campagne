@@ -33,6 +33,7 @@ Faite le 24/11/2026 par un agent Claude (modèle Sonnet) qui a rouvert les 15 ra
 ## Mises à jour
 
 - **01/12/2026** (vérification avant la 0.3.0) : relu avant la 0.3.0 (CCSS d'octobre 2026, tableau 3 : 12 744 ; 12 687 ; 11 490 ; 10 723 M€), aucune valeur changée ; note 3 : 11,4 → 11,5 Md€ pour 2026, comme la courbe (11,49), avec « 11,4 net des frais de recouvrement » entre parenthèses.
+- **22/12/2026** : les 18 valeurs relues dans les rapports de la Commission des comptes de 2012 à 2026, chacun pour son année ; coût social relu dans la note de l'OFDT (copie de l'Internet Archive, le site ne répondant pas) : identiques. Date de récupération au 22/12/2026.
 Aucune. La CCSS de septembre ou d'octobre 2027 donnera l'exécuté 2026.
 
 ## Relecture

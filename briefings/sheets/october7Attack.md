@@ -19,3 +19,4 @@
 ## Mises à jour
 
 - **01/12/2026** : `hostages` passe de 252 (A/HRC/56/26, § 9) à 251 (A/HRC/62/22, § 69), rapport le plus récent de la commission, sur décision du PO ; les autres séries restent sur A/HRC/56/26. Les notes 4 et 5 sont fusionnées en une seule (texte validé par le PO) ; valeurs relues à la source, date de récupération au 01/12/2026.
+- **22/12/2026** : toutes les valeurs relues à la source le 21/12/2026 : identiques. Date de récupération au 21/12/2026.

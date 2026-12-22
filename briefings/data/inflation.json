@@ -1,14 +1,14 @@
 {
   "id": "inflation",
-  "retrievedOn": "2026-12-01",
+  "retrievedOn": "2026-12-21",
   "sources": [
     {
       "producer": "Insee",
       "publication": "Indice des prix à la consommation",
-      "publishedOn": "2026-11-13"
+      "publishedOn": "2026-12-11"
     }
   ],
-  "headline": { "series": "cpi", "period": "2026-10", "value": 3.4, "trend": "up" },
+  "headline": { "series": "cpi", "period": "2026-11", "value": 2.8, "trend": "down" },
   "series": [
     {
       "id": "cpi",
@@ -373,7 +373,8 @@
         ["2026-07", 2.1],
         ["2026-08", 2.4],
         ["2026-09", 3.1],
-        ["2026-10", 3.4]
+        ["2026-10", 3.4],
+        ["2026-11", 2.8]
       ]
     },
     {
@@ -739,7 +740,8 @@
         ["2026-07", 2.4],
         ["2026-08", 2.6],
         ["2026-09", 3.4],
-        ["2026-10", 3.7]
+        ["2026-10", 3.7],
+        ["2026-11", 3.1]
       ]
     },
     {

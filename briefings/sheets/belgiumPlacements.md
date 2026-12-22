@@ -27,3 +27,4 @@ Chiffres relus le 30/11/2026 dans le PDF du rapport de la Cour des comptes (p. d
 ## Mises à jour
 
 - 01/12/2026 : la note sur le moratoire précise sa portée (rapport de la Cour des comptes, p. 47) ; valeurs relues à la source, date de récupération au 01/12/2026.
+- **22/12/2026** : toutes les valeurs relues à la source le 21/12/2026 : identiques. Date de récupération au 21/12/2026.

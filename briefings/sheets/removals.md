@@ -69,6 +69,7 @@ Faite le 09/11/2026 par un agent Claude (modèle Sonnet) qui cherche sur le web,
 - **09/11/2026** : l'affirmation sur le nombre de « clandestins » ajoute, à la demande du PO, que faute de mesure aucun de ces nombres ne peut être tenu pour établi : l'absence de chiffre officiel ne prouve pas l'affirmation.
 - **01/12/2026** : valeurs relues à la source, date de récupération au 01/12/2026.
 - **10/12/2026** : le ministère de l'Intérieur (DICOM) autorise par écrit la reprise de ses chiffres, en le citant comme source (voir « Réutilisation autorisée par le ministère de l'Intérieur »).
+- **22/12/2026** : série complète relue à la source et comparée par script, années anciennes comprises : identiques. Date de récupération au 21/12/2026.
 
 ## Relecture
 

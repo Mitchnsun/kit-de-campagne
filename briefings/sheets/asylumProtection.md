@@ -64,6 +64,7 @@ Faite le 09/11/2026 par un agent Claude (modèle Sonnet) qui cherche sur le web,
 - **16/11/2026** (#448 de l'app, notes « À savoir » à compléter) : les points 1 et 4 fusionnés, le point 4 sur le pacte européen (sources ci-dessus, fin de « À savoir »). Dates confirmées par la double vérification sur le web par un agent Claude (modèle Sonnet), 15/11/2026 (rapport `check-gap-g2.md`, § 3 : règlements 2024/1347, 1348, 1349, 1351, 1356, 1358, 1359 et directive 2024/1346). Le pacte ne s'applique pas en bloc le 12 juin 2026 : la règle de relecture du jeu qui le disait est corrigée par #440.
 - **01/12/2026** : valeurs relues à la source, date de récupération au 01/12/2026.
 - **10/12/2026** : le ministère de l'Intérieur (DICOM) autorise par écrit la reprise de ses chiffres, en le citant comme source (voir « Réutilisation autorisée par le ministère de l'Intérieur »).
+- **22/12/2026** : toutes les valeurs relues à la source le 21/12/2026 : identiques. Date de récupération au 21/12/2026.
 
 ## Relecture
 

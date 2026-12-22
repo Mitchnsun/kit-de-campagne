@@ -51,6 +51,7 @@ Faite le 10/11/2026 par un agent Claude (modèle Sonnet) qui cherche sur le web,
 
 ## Mises à jour
 
+- **21/12/2026** : relus la page du SDES « résultats à fin octobre 2026 » (https://www.statistiques.developpement-durable.gouv.fr/construction-de-logements-resultats-fin-octobre-2026-france-entiere : 373 979 autorisés, −9,7 %), le CSV de DiDo (millésime 2026-11, toujours le dernier : 2 × 24 sommes annuelles et les deux sommes sur douze mois refaites, 373 979 et 319 569) et le dossier de presse (p. 5 et p. 10, https://www.ecologie.gouv.fr/sites/default/files/documents/DP_PJL-Relance-logement.pdf) : aucune valeur changée. Les résultats à fin novembre 2026 ne sont pas encore publiés.
 - **01/12/2026** (vérification avant la 0.3.0) : publication du SDES du 27/11/2026 (résultats à fin octobre 2026, millésime DiDo 2026-11) : les 24 sommes annuelles de 2013 à 2025 révisées (12 années), chiffre clé 268 428 → 268 097, points sur douze mois passés de septembre à octobre 2026 (373 979 autorisés ; 319 569 commencés, calculé), points de septembre révisés (377 834 → 373 194 ; 318 419 → 314 276, non conservés) ; notes 1 et 3 mises à jour.
 - **16/11/2026** (Mitchnsun/moi-president#457) : notes « À savoir » relues (revue d'un joueur, réécriture, recherches et contre-vérification par des agents Claude, modèle Sonnet, validées par le PO) ; notes (← ancien numéro) : 1 ← 1 réécrite, 2 ← 3 réécrite, 3 ← 2, 4 ← 4 réécrite.
 

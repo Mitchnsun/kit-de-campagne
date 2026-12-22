@@ -51,6 +51,7 @@ Faite le 09/11/2026 par un agent Claude (modèle Sonnet) qui cherche sur le web 
 
 **09/11/2026** : le bloc « Ce qu'on entend » ne garde que les fausses vérités que les chiffres de la page démentent (décision du PO) : reformulées : « On entend qu'il y a trop de fonctionnaires, 5,9 millions de fonctionnaires. » devient « On entend qu'il y a 5,9 millions de fonctionnaires. ».
 - **01/12/2026** : relue contre l'Insee Première n° 2094 et les Chiffres clés 2026 de la DGAFP : aucun écart, aucune publication plus récente (millésime 2025 de l'Insee attendu début 2027).
+- **22/12/2026** : toutes les valeurs relues à la source le 21/12/2026 : identiques. Date de récupération au 21/12/2026.
 
 ## Relecture
 

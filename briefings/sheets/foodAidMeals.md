@@ -45,6 +45,7 @@ Faite le 19/11/2026 par l'agent principal (PDF téléchargés et lus avec `pdfto
 ## Mises à jour
 
 - **01/12/2026** : valeurs relues à la source, date de récupération au 01/12/2026 (communiqué du 16/11/2026, communiqué du 12/11/2025 et les rapports annuels, un par campagne).
+- **22/12/2026** : série complète relue à la source et comparée par script, années anciennes comprises : identiques. Date de récupération au 21/12/2026.
 
 ## Relecture
 

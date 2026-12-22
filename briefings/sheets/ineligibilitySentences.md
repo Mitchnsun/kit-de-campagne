@@ -37,7 +37,7 @@ Corrections reprises : la liste du II ne se limite pas à la probité (violences
 ## Mises à jour
 
 - **01/12/2026** : valeurs relues à la source, date de récupération au 01/12/2026.
-Aucune.
+- **22/12/2026** : série complète relue à la source et comparée par script, années anciennes comprises : identiques. Date de récupération au 21/12/2026.
 
 ## Relecture
 

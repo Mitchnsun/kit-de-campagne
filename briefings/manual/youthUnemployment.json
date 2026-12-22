@@ -1,6 +1,6 @@
 {
   "id": "youthUnemployment",
-  "retrievedOn": "2026-12-01",
+  "retrievedOn": "2026-12-21",
   "sources": [
     {
       "producer": "Insee",
@@ -24,8 +24,8 @@
     },
     {
       "producer": "Insee",
-      "publication": "Chômage en phase d'insertion professionnelle, Formations et emploi, édition 2025",
-      "publishedOn": "2025-02-12"
+      "publication": "Chômage en phase d'insertion professionnelle, Bilan Formation-Emploi 2026",
+      "publishedOn": "2026-12-07"
     },
     {
       "producer": "Céreq",
@@ -150,16 +150,16 @@
     {
       "id": "afterStudies",
       "unit": "percent",
-      "period": "2023",
+      "period": "2025",
       "sourceId": "Figure 1",
       "values": [
-        ["noDiploma", 42.4],
-        ["vocational", 17.5],
-        ["baccalaureate", 18.2],
-        ["bac2", 11.0],
-        ["bac34", 10.7],
-        ["bac5Plus", 6.8],
-        ["all", 14.2]
+        ["noDiploma", 49.0],
+        ["vocational", 24.7],
+        ["baccalaureate", 19.6],
+        ["bac2", 12.1],
+        ["bac34", 10.8],
+        ["bac5Plus", 11.0],
+        ["all", 16.6]
       ]
     },
     {
