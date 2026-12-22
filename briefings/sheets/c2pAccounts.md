@@ -38,6 +38,7 @@ Faite le 17/11/2026 par un agent Claude (modèle Opus) par la recherche web.
 ## Mises à jour
 
 - **01/12/2026** : valeurs, chiffre clé et notes relus dans le PDF de l'annexe 1 au PLACSS 2025 (fiche 1.10) ; aucun rapport plus récent ; les étiquettes du graphique 1 n'ont pas été relues ; lien de contrôle de l'Assurance retraite en erreur 503 ce jour.
+- **22/12/2026** : série complète relue à la source et comparée par script, années anciennes comprises : identiques. Date de récupération au 21/12/2026.
 
 ## Relecture
 

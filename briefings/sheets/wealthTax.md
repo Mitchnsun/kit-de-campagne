@@ -59,6 +59,7 @@ Faite le 09/11/2026 par un agent Claude (modèle Sonnet) qui cherche sur le web,
 
 - **16/11/2026** (Mitchnsun/moi-president#457) : notes « À savoir » relues (revue d'un joueur, réécriture, recherches et contre-vérification par des agents Claude, modèle Sonnet, validées par le PO) ; notes (← ancien numéro) : 1 ← 1 réécrite, 2 ← 2, 3 ← 4, 4 ← 3 réécrite ; sigle développé.
 - **01/12/2026** (vérification avant la 0.3.0) : les 31 points de l'Insee, les 19 de l'ISF et les valeurs de l'IFI de 2018 à 2025 relus, aucun écart ; pas de publication plus récente.
+- **22/12/2026** : série complète relue à la source et comparée par script, années anciennes comprises : identiques, sauf `ifiTaxpayers` 2022, gardé à 164 000 : le n° 23 de la DGFiP, le plus récent, arrondit cette année au millier ; son n° 15 (25/04/2023) donnait 163 900. Date de récupération au 21/12/2026.
 
 ## Relecture
 

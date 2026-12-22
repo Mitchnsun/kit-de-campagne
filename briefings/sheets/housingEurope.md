@@ -7,7 +7,7 @@
 | Indicateur | `housingEurope`, dossier « Pouvoir d'achat et logement » (`purchasingPower`), volet « En Europe » de la page composite `housing` (voir `housing.md`), page de type comparaison, recherche du 09/11/2026 |
 | Données | `briefings/manual/housingEurope.json`, saisi à la main le 2026-11-10, valeurs relues à la source le 2026-12-01 depuis l'API d'Eurostat |
 | Sources | 1. Eurostat, « Distribution de la population par statut d'occupation du logement, par type de ménage et par groupe de revenu » (`ilc_lvho02`, tenure=OWN, hhcomp=TOTAL, rskpovth=TOTAL), https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho02/default/table?lang=fr. 2. Eurostat, « Taux de surcharge des coûts du logement par âge, sexe et statut de pauvreté » (`ilc_lvho07a`, age=TOTAL, sex=T), https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho07a/default/table?lang=fr. 3. Eurostat, « Taux de surpeuplement par âge, sexe et statut de pauvreté - population totale » (`ilc_lvho05a`), https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho05a/default/table?lang=fr. 4. Eurostat, « Indice de prix des logements - données annuelles » (`prc_hpi_a`, purchase=TOTAL, unit=RCH_A_AVG), https://ec.europa.eu/eurostat/databrowser/view/prc_hpi_a/default/table?lang=fr. Titres tels que l'API les donne en français ; pages anglaises `?lang=en` ; licence Eurostat (« Source : Eurostat ») |
-| Dates de publication | 2026-10-20 (`ilc_lvho02`, `ilc_lvho05a`) ; 2026-10-29 (`ilc_lvho07a`) ; 2026-10-01 (`prc_hpi_a`) : dates de mise à jour des jeux de données |
+| Dates de publication | 2026-12-16 (`ilc_lvho02`) ; 2026-12-08 (`ilc_lvho07a`, `ilc_lvho05a`) ; 2026-10-01 (`prc_hpi_a`) : dates de mise à jour des jeux de données |
 | Séries | France et UE à 27, 2015 à 2025 : `ownersFrance`/`ownersEu` (61,4 et 68,5 en 2025), `overcostFrance` (sans 2021)/`overcostEu`, `overcrowdingFrance`/`overcrowdingEu` ; 2010 à 2025 : `priceChangeFrance`/`priceChangeEu` (variation annuelle moyenne). Ruptures de la France en 2020 et 2022 (`breaks`) pour les trois indicateurs de l'enquête SRCV ; valeurs de l'UE de 2015 à 2018 estimées (« e »), dit dans une note |
 | Ventilations | `owners`, `overcost`, `overcrowding`, `housePrices` (2025) : France, UE à 27 (hachurée), Allemagne, Espagne, Italie. Propriétaires 61,4 / 68,5 / 47,2 / 73,6 / 77,1 ; surcharge 6,4 / 7,6 / 11,2 / 7,2 / 5,0 ; surpeuplement 10,8 / 16,8 / 11,7 / 9,5 / 24,3 ; prix +0,7 / +5,5 / +3,2 / +12,7 / +4,0 |
 | Chiffre clé | 61,4 % de la population vit en 2025 dans un logement dont son ménage est propriétaire, en France, en hausse (61,2 % en 2024) ; à côté, l'UE à 27 (68,5 %) |
@@ -52,7 +52,7 @@ Faite le 10/11/2026 par un agent Claude (modèle Sonnet) qui cherche sur le web,
 ## Mises à jour
 
 - **01/12/2026** : valeurs relues à la source, date de récupération au 01/12/2026.
-Aucune.
+- **22/12/2026** : série complète relue à la source et comparée par script, années anciennes comprises : identiques ; source 1 mise à jour le 16/12/2026 (avant : 20/10/2026), valeurs identiques ; source 2 mise à jour le 08/12/2026 (avant : 29/10/2026), valeurs identiques ; source 3 mise à jour le 08/12/2026 (avant : 20/10/2026), valeurs identiques. Date de récupération au 21/12/2026.
 
 ## Relecture
 

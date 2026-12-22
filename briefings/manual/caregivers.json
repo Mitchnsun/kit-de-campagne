@@ -1,11 +1,11 @@
 {
   "id": "caregivers",
-  "retrievedOn": "2026-12-01",
+  "retrievedOn": "2026-12-21",
   "sources": [
     {
       "producer": "Cnaf",
       "publication": "Toutes prestations - Répartition des allocataires selon la prestation [National]",
-      "publishedOn": "2026-11-23"
+      "publishedOn": "2026-12-10"
     },
     {
       "producer": "DREES",

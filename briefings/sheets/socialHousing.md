@@ -65,6 +65,7 @@ Faite le 10/11/2026 par un agent Claude (modèle Sonnet) qui cherche sur le web,
 - **01/12/2026** (vérification avant la 0.3.0) : Ancols, tableau de bord des attributions 2025 (02/06/2026) : attributions 2025 = 394 000 (+2,6 %, arrondi au millier) ajoutées à `allocations` ; demandes actives au 31/12/2025 non trouvées à la source nationale, non saisies ; RPLS au 1er janvier 2026 pas encore publié ; autres sources rouvertes, valeurs inchangées.
 - **16/11/2026** (Mitchnsun/moi-president#457) : notes « À savoir » relues (revue d'un joueur, réécriture, recherches et contre-vérification par des agents Claude, modèle Sonnet, validées par le PO) ; notes (← ancien numéro) : 1 ← 2 réécrite, 2 ← 3, 3 ← 4 réécrite, 4 ← 1 ; sigle développé.
 - **10/12/2026** : le ministère de l'Intérieur (DICOM) autorise par écrit la reprise de ses chiffres, en le citant comme source (voir « Réutilisation autorisée par le ministère de l'Intérieur »).
+- **22/12/2026** : série complète relue à la source et comparée par script, années anciennes comprises : identiques. Date de récupération au 21/12/2026.
 
 ## Relecture
 

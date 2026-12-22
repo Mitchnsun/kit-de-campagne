@@ -27,3 +27,4 @@ Série relue dans `AGRI24-F12.xlsx` (Insee, figure 1) le 30/11/2026 ; âge moyen
 ## Mises à jour
 
 - **01/12/2026** (passe de vérification avant la 0.3.0) : fichiers de l'Insee relus (AGRI24-F12 et F16), six valeurs inchangées ; aucune publication plus récente que le recensement de 2020.
+- **22/12/2026** : série complète relue à la source et comparée par script, années anciennes comprises : identiques. Date de récupération au 21/12/2026.

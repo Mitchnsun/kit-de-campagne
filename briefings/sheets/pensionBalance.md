@@ -40,6 +40,7 @@ Faite le 17/11/2026 par un agent Claude (modèle Opus), dans le rapport du COR e
 ## Mises à jour
 
 - **01/12/2026** : les 69 points de la figure 2.14 (convention EPR) et le tableau 2.3 relus dans `Données_RA2026_P2.xlsx`, aucun écart ; aucun rapport du COR plus récent que celui du 11/06/2026 ; point 4 ajouté, état au 01/12/2026 : les projections tiennent compte de la suspension de la réforme de 2023 (loi de financement pour 2026), que le projet de loi de financement pour 2027, en cours d'examen, peut encore modifier (décision du PO).
+- **22/12/2026** : série complète relue à la source et comparée par script, années anciennes comprises : identiques. Date de récupération au 21/12/2026.
 
 ## Relecture
 

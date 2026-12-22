@@ -31,3 +31,4 @@ Effectifs relus le 30/11/2026 dans le PDF du RERS 2026 (fiche 1.07, tableau dét
 
 - **01/12/2026** : passe de vérification ; valeurs du RERS 2026 relues, aucun écart.
 - **09/12/2026** : la DEPP confirme par écrit la libre réutilisation de ses chiffres par le jeu (voir « Réutilisation confirmée par la DEPP »).
+- **22/12/2026** : série complète relue à la source et comparée par script, années anciennes comprises : identiques. Date de récupération au 21/12/2026.

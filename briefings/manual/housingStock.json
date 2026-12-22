@@ -1,6 +1,6 @@
 {
   "id": "housingStock",
-  "retrievedOn": "2026-12-01",
+  "retrievedOn": "2026-12-21",
   "sources": [
     {
       "producer": "Insee",
@@ -15,7 +15,7 @@
     {
       "producer": "Eurostat",
       "publication": "Distribution de la population par statut d'occupation du logement, par type de ménage et par groupe de revenu",
-      "publishedOn": "2026-10-20"
+      "publishedOn": "2026-12-16"
     }
   ],
   "headline": {
