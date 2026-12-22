@@ -130,7 +130,7 @@ curl -sL https://github.com/Mitchnsun/kit-de-campagne/releases/latest/download/m
 Le manifeste lu doit être celui de la nouvelle édition. Dans l'app :
 
 - **un joueur qui a déjà un kit** voit « Nouvelle édition » dans le tiroir et sur sa carte après avoir appuyé sur « Rechercher une mise à jour » dans la page du kit : l'app ne lit jamais le réseau d'elle-même (Mitchnsun/moi-president#517). Sans ce geste, il l'apprend par la version de l'app qui annonce l'édition (étape 8) ;
-- **un nouveau joueur** télécharge directement la nouvelle édition.
+- **un nouveau joueur** télécharge l'édition que sa version de l'app connaît (étape 8) ; « Rechercher une mise à jour » lui propose ensuite la nouvelle.
 
 Ensuite, remplir « Première édition » (par exemple `kit-france-2611-0001`) dans la fiche de chaque image entrée dans cette édition.
 
@@ -138,7 +138,17 @@ Ensuite, remplir « Première édition » (par exemple `kit-france-2611-0001`) d
 
 L'app connaît le tag de la dernière Release du kit : `KIT_KNOWN_RELEASE` dans `utils/kit.ts` du dépôt de l'app. Un joueur dont le kit est plus ancien que ce tag voit « Nouvelle édition » dans le tiroir, et la page du kit lui dit qu'une nouvelle édition est sortie, au-dessus de « Rechercher une mise à jour ». L'app n'interroge pas le réseau pour cela : l'annonce arrive avec la mise à jour de l'app.
 
-Après chaque Release, dans le dépôt de l'app, remplacer la valeur de `KIT_KNOWN_RELEASE` par le nouveau tag (`$EDITION`), celui d'une Release publiée (jamais d'un brouillon : son manifeste ne serait jamais lu, et l'annonce resterait affichée chez tous les joueurs qui ont un kit), dans une pull request vers `master`. L'annonce part avec la prochaine version publiée de l'app. Le tag doit être celui d'une édition que cette version lit : sa version minimale de l'app n'est pas plus récente que celle de la version à publier. Le guide « Publish a Version » de l'app (`docs/GUIDES.md`) le revérifie avant chaque version.
+Après chaque Release, dans le dépôt de l'app, remplacer la valeur de `KIT_KNOWN_RELEASE` par le nouveau tag (`$EDITION`), celui d'une Release publiée (jamais d'un brouillon : son manifeste ne serait jamais lu, et l'annonce resterait affichée chez tous les joueurs qui ont un kit), dans une pull request vers `master`. L'annonce part avec la prochaine version publiée de l'app. Le tag doit être celui d'une édition que cette version lit : sa version minimale de l'app n'est pas plus récente que celle de la version à publier.
+
+Dans la même pull request, remplacer aussi les valeurs de `KIT_KNOWN_ILLUSTRATIONS`, juste en dessous : l'app annonce ainsi la taille des illustrations avant tout téléchargement, et un nouveau joueur télécharge exactement cette édition. Les lire dans le manifeste de la Release :
+
+```bash
+curl -sL https://github.com/Mitchnsun/kit-de-campagne/releases/download/$EDITION/manifest.json | jq '.parts.illustrations[0] | {edition, files: (.files | length), bytes: ([.files[].size] | add)}'
+```
+
+`release` prend le tag (`$EDITION`), et `edition` celle que le manifeste donne : elle peut être plus ancienne si la Release n'a pas changé les illustrations. Un test de l'app échoue si le tag change sans `release`.
+
+Le guide « Publish a Version » de l'app (`docs/GUIDES.md`) le revérifie avant chaque version.
 
 ## Corriger une édition publiée
 
