@@ -13,7 +13,7 @@
 | Outil | ChatGPT Images, modèle GPT 6.3 Astra, effort Light |
 | Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px depuis l'image partagée dans la conversation avec Claude, WebP de qualité 75, 216 Ko, sans recadrage |
 | Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
-| Première édition | à remplir à la publication |
+| Première édition | La prochaine édition des illustrations, après `kit-france-2612-0010` |
 
 ## Texte de la carte
 
@@ -69,6 +69,6 @@ Faite par Claude sur l'image fournie par le PO le 23/12/2026.
 - [x] Le candidat du joueur est hors champ : seuls son carnet et ses lunettes.
 - [x] Mains et visages sans défaut visible à 343 px de large.
 - [x] Aucune couleur ni aucun logo de parti : l'écharpe tricolore signale l'élue. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
-- [x] Personne en costume traditionnel, en wax, en foulard ou en couronne de fleurs.
+- [x] Personne en costume traditionnel, en wax, en foulard ou en couronne de fleurs que le prompt ne demande pas.
 - [x] En 16:9 : pas de recadrage.
 - [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app, une fois la carte publiée.

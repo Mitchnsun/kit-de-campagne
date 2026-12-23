@@ -13,7 +13,7 @@
 | Outil | ChatGPT Images, modèle GPT 6.3 Astra, effort Light |
 | Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px depuis l'image partagée dans la conversation avec Claude, WebP de qualité 75, 253 Ko, sans recadrage |
 | Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
-| Première édition | à remplir à la publication |
+| Première édition | La prochaine édition des illustrations, après `kit-france-2612-0010` |
 
 ## Texte de la carte
 
@@ -23,7 +23,7 @@
 
 ## Le moment choisi
 
-Les halles de Reims, sous leur grande voûte de béton, un matin d'avril 2027, pendant une visite du candidat. Hier encore, une forêt de caméras le suivait ; ce matin, les équipes remballent et partent chez les autres. Le candidat reste hors champ, au comptoir d'un étal : seuls son café et un micro-cravate débranché, posé sur le bois. À gauche, l'ingénieure du son enroule son câble et regarde le spectateur avec un sourire désolé. Un cadreur replie son trépied, un reporter s'éloigne déjà au téléphone, une équipe charge un utilitaire électrique devant la porte ouverte. Le maraîcher, lui, reste, et lève un sourcil vers le spectateur. Le départ des caméras dit la carte sans studio ni graphique, déjà pris par `strictEquality` et `stationWarned`.
+Les halles de Reims, sous leur grande voûte de béton, un matin d'avril 2027, pendant une visite du candidat. Hier encore, une forêt de caméras le suivait ; ce matin, les équipes remballent et partent chez les autres. Le candidat reste hors champ, au comptoir d'un étal : seuls son café et un micro-cravate débranché, posé sur le bois. À gauche, l'ingénieure du son enroule son câble et regarde le spectateur avec un sourire désolé. Un cadreur replie son trépied, un reporter s'éloigne déjà au téléphone, une technicienne charge un utilitaire électrique devant la porte ouverte. Le maraîcher, lui, reste, et lève un sourcil vers le spectateur. Le départ des caméras dit la carte sans studio ni graphique, déjà pris par `strictEquality` et `stationWarned`.
 
 ## Prompt complet
 
@@ -50,7 +50,7 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 
 ## Décisions prises sur cette image
 
-Le PO a régénéré l'image et fourni cette deuxième version, gardée telle quelle : le trait est plus dessiné, et les tours de la cathédrale, derrière la verrière, situent Reims (un monument, que le gabarit permet). L'adhésif laissé au sol est gris foncé.
+Le PO a régénéré l'image et fourni cette deuxième version, gardée telle quelle : le trait est plus dessiné, et les tours de la cathédrale, derrière la verrière, situent Reims (un monument, que le gabarit permet). L'adhésif laissé au sol est gris foncé. Un défaut relevé à la relecture, invisible à 343 px de large : le reporter qui s'éloigne n'a qu'un pied dessiné.
 
 ## Essais écartés
 
@@ -69,6 +69,6 @@ Faite par Claude sur l'image fournie par le PO le 23/12/2026.
 - [x] Le candidat du joueur est hors champ : seuls son café et le micro-cravate débranché.
 - [x] Mains et visages sans défaut visible à 343 px de large.
 - [x] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
-- [x] Personne en costume traditionnel, en wax, en foulard ou en couronne de fleurs.
+- [x] Personne en costume traditionnel, en wax, en foulard ou en couronne de fleurs que le prompt ne demande pas.
 - [x] En 16:9 : pas de recadrage.
 - [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app, une fois la carte publiée.

@@ -13,7 +13,7 @@
 | Outil | ChatGPT Images, modèle GPT 6.3 Astra, effort Light |
 | Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px depuis l'image partagée dans la conversation avec Claude, WebP de qualité 75, 260 Ko, sans recadrage |
 | Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
-| Première édition | à remplir à la publication |
+| Première édition | La prochaine édition des illustrations, après `kit-france-2612-0010` |
 
 ## Texte de la carte
 
@@ -23,7 +23,7 @@
 
 ## Le moment choisi
 
-La répétition du meeting, l'après-midi, dans un ancien hangar du port du Havre : les chaises sont encore vides, les grandes portes ouvertes sur les grues et la mer. L'actrice, en jean et caban, a pris place derrière le micro comme sur un plateau de tournage, une feuille pliée à la main, et regarde le spectateur : elle attend son « moteur ». Le candidat reste hors champ, au premier rang : seuls son discours raturé et sa bouteille d'eau, sur une chaise. Son agent regarde sa montre ; un technicien règle un projecteur sur elle ; deux bénévoles, une pile de chaises dans les bras, se sont arrêtés net. La star du rap de `starEndorsement` recevait en coulisses, le soir : ici, c'est le jour, la scène et une salle vide.
+La répétition du meeting, l'après-midi, dans un ancien hangar du port du Havre : les chaises sont encore vides, les grandes portes ouvertes sur les grues et la mer. L'actrice, en jean et caban, a pris place derrière le micro comme sur un plateau de tournage, une feuille pliée à la main, et regarde le spectateur : elle attend son « moteur ». Le candidat reste hors champ, au premier rang : seuls son discours raturé et sa bouteille d'eau, sur une chaise. Son agent regarde sa montre ; une technicienne règle un projecteur sur elle ; deux bénévoles passent, une pile de chaises dans les bras, les yeux sur elle. La star du rap de `starEndorsement` recevait en coulisses, le soir : ici, c'est le jour, la scène et une salle vide.
 
 ## Prompt complet
 
@@ -50,7 +50,7 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 
 ## Décisions prises sur cette image
 
-Une variante avec un acteur inventé a été envisagée ; le PO garde l'actrice (23/12/2026). Des écarts au prompt, gardés : l'agent a les cheveux blancs un peu longs plutôt qu'en brosse, les bénévoles avancent plutôt qu'ils ne se figent, et le trait est plus contrasté que sur les deux autres cartes de la série.
+Une variante avec un acteur inventé a été envisagée ; le PO garde l'actrice (23/12/2026). Des écarts au prompt, gardés : l'agent a les cheveux blancs un peu longs plutôt qu'en brosse, les bénévoles avancent plutôt qu'ils ne se figent, et le trait est plus contrasté que sur les deux autres cartes de la série. Deux défauts relevés à la relecture, peu visibles sur un téléphone : la chaise du premier rang tourne le dos à la scène, et les jambes de la technicienne passent derrière les barreaux de l'escabeau.
 
 ## Essais écartés
 
@@ -69,6 +69,6 @@ Faite par Claude sur l'image validée par le PO le 23/12/2026.
 - [x] Le candidat du joueur est hors champ : seuls son discours et sa bouteille d'eau, sur une chaise.
 - [x] Mains et visages sans défaut visible à 343 px de large.
 - [x] Aucune couleur ni aucun logo de parti : des drapeaux français et européen roulés. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
-- [x] Personne en costume traditionnel, en wax, en foulard sur la tête ou en couronne de fleurs.
+- [x] Personne en costume traditionnel, en wax, en foulard ou en couronne de fleurs que le prompt ne demande pas : l'agent porte une écharpe autour du cou, rien sur la tête.
 - [x] En 16:9 : pas de recadrage.
 - [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app, une fois la carte publiée.
