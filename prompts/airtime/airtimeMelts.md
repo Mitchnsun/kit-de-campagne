@@ -1,6 +1,6 @@
 # `airtimeMelts` · Votre temps d'antenne fond
 
-**Validée par le PO le 23/12/2026**, au premier essai. Elle sert telle quelle en clair et en sombre.
+**Validée par le PO le 23/12/2026**, à l'essai 2. Elle sert telle quelle en clair et en sombre.
 
 ![Votre temps d'antenne fond](../../illustrations/airtime/airtimeMelts.webp)
 
@@ -11,7 +11,7 @@
 | Ton | Gentiment ironique, matinée claire d'avril |
 | Date | 2026-12-23 |
 | Outil | ChatGPT Images, modèle GPT 6.3 Astra, effort Light |
-| Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px depuis l'image partagée dans la conversation avec Claude, WebP de qualité 75, 233 Ko, sans recadrage |
+| Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px depuis l'image partagée dans la conversation avec Claude, WebP de qualité 75, 253 Ko, sans recadrage |
 | Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
 | Première édition | à remplir à la publication |
 
@@ -50,11 +50,11 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 
 ## Décisions prises sur cette image
 
-Gardée telle quelle. Un écart au prompt : le reporter qui s'éloigne au téléphone se retourne à demi vers le spectateur, ce qui sert la scène.
+Le PO a régénéré l'image et fourni cette deuxième version, gardée telle quelle : le trait est plus dessiné, et les tours de la cathédrale, derrière la verrière, situent Reims (un monument, que le gabarit permet). L'adhésif laissé au sol est gris foncé.
 
 ## Essais écartés
 
-Aucun.
+- **Essai 1** (23/12/2026) : sans défaut relevé à la relecture, d'abord exporté, puis remplacé par l'essai 2 fourni par le PO.
 
 ## Retouches
 
@@ -64,7 +64,7 @@ Aucune.
 
 Faite par Claude sur l'image fournie par le PO le 23/12/2026.
 
-- [x] Aucun texte lisible : les ardoises, les caisses, les malles et l'utilitaire sont vierges.
+- [x] Aucun texte lisible : les caisses et l'utilitaire sont vierges, l'étiquette de la malle est illisible.
 - [x] Aucun sosie d'une personne réelle reconnu.
 - [x] Le candidat du joueur est hors champ : seuls son café et le micro-cravate débranché.
 - [x] Mains et visages sans défaut visible à 343 px de large.
