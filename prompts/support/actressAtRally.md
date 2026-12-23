@@ -50,7 +50,7 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 
 ## Décisions prises sur cette image
 
-Une variante avec un acteur inventé a été envisagée ; le PO garde l'actrice (23/12/2026). Des écarts au prompt, gardés : l'agent a les cheveux blancs un peu longs plutôt qu'en brosse, les bénévoles avancent plutôt qu'ils ne se figent, et le trait est plus contrasté que sur les deux autres cartes de la série. Deux défauts relevés à la relecture, peu visibles sur un téléphone : la chaise du premier rang tourne le dos à la scène, et les jambes de la technicienne passent derrière les barreaux de l'escabeau.
+Une variante avec un acteur inventé a été envisagée ; le PO garde l'actrice (23/12/2026). Des écarts au prompt, gardés : l'agent a les cheveux blancs un peu longs plutôt qu'en brosse, les bénévoles avancent plutôt qu'ils ne se figent, et le trait est plus contrasté que sur les deux autres cartes de la série. Deux défauts relevés à la relecture, peu visibles sur un téléphone : la chaise du premier rang tourne le dos à la scène, et les jambes de la technicienne passent derrière les barreaux de l'escabeau. Le PO garde l'image (23/12/2026).
 
 ## Essais écartés
 

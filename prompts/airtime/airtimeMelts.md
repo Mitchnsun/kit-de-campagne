@@ -50,7 +50,7 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 
 ## Décisions prises sur cette image
 
-Le PO a régénéré l'image et fourni cette deuxième version, gardée telle quelle : le trait est plus dessiné, et les tours de la cathédrale, derrière la verrière, situent Reims (un monument, que le gabarit permet). L'adhésif laissé au sol est gris foncé. Un défaut relevé à la relecture, invisible à 343 px de large : le reporter qui s'éloigne n'a qu'un pied dessiné.
+Le PO a régénéré l'image et fourni cette deuxième version, gardée telle quelle : le trait est plus dessiné, et les tours de la cathédrale, derrière la verrière, situent Reims (un monument, que le gabarit permet). L'adhésif laissé au sol est gris foncé. Un défaut relevé à la relecture, invisible à 343 px de large : le reporter qui s'éloigne n'a qu'un pied dessiné. Le PO garde l'image (23/12/2026).
 
 ## Essais écartés
 
