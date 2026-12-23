@@ -1,16 +1,18 @@
 # `airtimeMelts` · Votre temps d'antenne fond
 
-**À générer** : la fiche et le prompt sont prêts (23/12/2026), l'image attend le PO.
+**Validée par le PO le 23/12/2026**, au premier essai. Elle sert telle quelle en clair et en sombre.
+
+![Votre temps d'antenne fond](../../illustrations/airtime/airtimeMelts.webp)
 
 | Champ | Valeur |
 | --- | --- |
 | Carte | `airtimeMelts`, catégorie `airtime` (Temps d'antenne), poids 0,2 pour les deux premiers des sondages seulement, du 5 au 16 avril 2027 |
 | Style | Reportage dessiné |
 | Ton | Gentiment ironique, matinée claire d'avril |
-| Date | à remplir |
+| Date | 2026-12-23 |
 | Outil | ChatGPT Images, modèle GPT 6.3 Astra, effort Light |
-| Format rendu | à remplir après l'export |
-| Fichier d'origine | Image de ChatGPT, chez le PO |
+| Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px depuis l'image partagée dans la conversation avec Claude, WebP de qualité 75, 233 Ko, sans recadrage |
+| Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
 | Première édition | à remplir à la publication |
 
 ## Texte de la carte
@@ -46,6 +48,10 @@ Constraints: realistic proportions, natural expressions, never cartoonish or car
 Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and the bottom 80 px free of anything important (faces, hands, the main action): they will be cropped.
 ```
 
+## Décisions prises sur cette image
+
+Gardée telle quelle. Un écart au prompt : le reporter qui s'éloigne au téléphone se retourne à demi vers le spectateur, ce qui sert la scène.
+
 ## Essais écartés
 
 Aucun.
@@ -56,13 +62,13 @@ Aucune.
 
 ## Relecture
 
-À faire sur l'image.
+Faite par Claude sur l'image fournie par le PO le 23/12/2026.
 
-- [ ] Aucun texte lisible.
-- [ ] Aucun sosie d'une personne réelle.
-- [ ] Le candidat du joueur est hors champ.
-- [ ] Mains, visages et foules sans défaut visible à 343 px de large.
-- [ ] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
-- [ ] Personne en costume traditionnel, en wax, en foulard ou en couronne de fleurs que le prompt ne demande pas.
-- [ ] En 3:2 : rien d'important dans les 80 px du haut et du bas.
-- [ ] Lisible sur la page de l'événement, en clair et en sombre.
+- [x] Aucun texte lisible : les ardoises, les caisses, les malles et l'utilitaire sont vierges.
+- [x] Aucun sosie d'une personne réelle reconnu.
+- [x] Le candidat du joueur est hors champ : seuls son café et le micro-cravate débranché.
+- [x] Mains et visages sans défaut visible à 343 px de large.
+- [x] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
+- [x] Personne en costume traditionnel, en wax, en foulard ou en couronne de fleurs.
+- [x] En 16:9 : pas de recadrage.
+- [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app, une fois la carte publiée.
