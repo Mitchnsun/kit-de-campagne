@@ -1,16 +1,18 @@
 # `actressAtRally` · Une actrice à votre meeting
 
-**À générer** : la fiche et le prompt sont prêts (23/12/2026), l'image attend le PO.
+**Validée par le PO le 23/12/2026**, au premier essai. Elle sert telle quelle en clair et en sombre.
+
+![Une actrice à votre meeting](../../illustrations/support/actressAtRally.webp)
 
 | Champ | Valeur |
 | --- | --- |
 | Carte | `actressAtRally`, catégorie `support` (Offre de soutien), poids 0,35, pendant la campagne officielle, jamais avec `starEndorsement` |
 | Style | Reportage dessiné |
 | Ton | Chaleureux et gentiment ironique, après-midi d'avril |
-| Date | à remplir |
+| Date | 2026-12-23 |
 | Outil | ChatGPT Images, modèle GPT 6.3 Astra, effort Light |
-| Format rendu | à remplir après l'export |
-| Fichier d'origine | Image de ChatGPT, chez le PO |
+| Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px depuis l'image partagée dans la conversation avec Claude, WebP de qualité 75, 260 Ko, sans recadrage |
+| Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
 | Première édition | à remplir à la publication |
 
 ## Texte de la carte
@@ -46,6 +48,10 @@ Constraints: realistic proportions, natural expressions, never cartoonish or car
 Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and the bottom 80 px free of anything important (faces, hands, the main action): they will be cropped.
 ```
 
+## Décisions prises sur cette image
+
+Une variante avec un acteur inventé a été envisagée ; le PO garde l'actrice (23/12/2026). Des écarts au prompt, gardés : l'agent a les cheveux blancs un peu longs plutôt qu'en brosse, les bénévoles avancent plutôt qu'ils ne se figent, et le trait est plus contrasté que sur les deux autres cartes de la série.
+
 ## Essais écartés
 
 Aucun.
@@ -56,13 +62,13 @@ Aucune.
 
 ## Relecture
 
-À faire sur l'image.
+Faite par Claude sur l'image validée par le PO le 23/12/2026.
 
-- [ ] Aucun texte lisible.
-- [ ] Aucun sosie d'une personne réelle.
-- [ ] Le candidat du joueur est hors champ.
-- [ ] Mains, visages et foules sans défaut visible à 343 px de large.
-- [ ] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
-- [ ] Personne en costume traditionnel, en wax, en foulard ou en couronne de fleurs que le prompt ne demande pas.
-- [ ] En 3:2 : rien d'important dans les 80 px du haut et du bas.
-- [ ] Lisible sur la page de l'événement, en clair et en sombre.
+- [x] Aucun texte lisible : le discours n'est que ratures, la feuille, la bouteille et les conteneurs sont vierges.
+- [x] Aucun sosie d'une personne réelle reconnu.
+- [x] Le candidat du joueur est hors champ : seuls son discours et sa bouteille d'eau, sur une chaise.
+- [x] Mains et visages sans défaut visible à 343 px de large.
+- [x] Aucune couleur ni aucun logo de parti : des drapeaux français et européen roulés. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
+- [x] Personne en costume traditionnel, en wax, en foulard sur la tête ou en couronne de fleurs.
+- [x] En 16:9 : pas de recadrage.
+- [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app, une fois la carte publiée.
