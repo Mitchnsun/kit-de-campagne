@@ -19,7 +19,7 @@
 
 > **L'exil en Belgique**
 >
-> Une famille vous raconte : faute de place en France, son enfant devenu adulte vit dans un établissement en Belgique, à des heures de route. La Cour des comptes comptait en 2022 un peu plus de 7 000 adultes et environ 1 200 enfants dans ce cas.
+> Une famille vous raconte : son enfant handicapé, devenu adulte, n'a pas trouvé de place dans un établissement spécialisé en France. Il vit dans un foyer en Belgique, à des heures de route. En 2022, la Cour des comptes y comptait un peu plus de 7 000 adultes et environ 1 200 enfants handicapés venus de France.
 
 ## Le moment choisi
 
