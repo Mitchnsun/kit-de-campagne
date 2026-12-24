@@ -1,6 +1,6 @@
 # `householdBudget` · Le budget des ménages (page composite)
 
-La page « Le budget des ménages » n'a pas de fichier : ses trois volets ont le leur (`householdSpending`, `consumerPrices` et `preCommittedSpending`, saisis à la main le 2026-11-09, voir `householdSpending.md`, `consumerPrices.md` et `preCommittedSpending.md`). Elle répond à la question « le panier moyen, son évolution et sa composition ». Cette fiche porte ce qui leur est commun.
+La page « Le budget des ménages » n'a pas de fichier : ses cinq volets ont le leur (`householdSpending`, `consumerPrices` et `preCommittedSpending`, saisis à la main le 2026-11-09, puis `householdPurchasingPower` et `distanceSelling`, saisis à la main le 2026-12-24 ; voir la fiche de chacun). Elle répond à la question « le panier moyen, son évolution et sa composition ». Cette fiche porte ce qui leur est commun.
 
 **Vérifiée le 09/11/2026** : aucun chiffre faux dans les fichiers (voir les fiches des volets). La licence des sources n'a pas été vérifiée.
 
@@ -33,6 +33,7 @@ Faite le 09/11/2026 par un agent Claude (modèle Sonnet) qui cherche sur le web,
 
 ## Mises à jour
 
+- 24/12/2026 (PO) : deux volets de plus, « Pouvoir d'achat » (`householdPurchasingPower`) et « Vente à distance » (`distanceSelling`, Mitchnsun/moi-president#390), vérifiés dans leurs fiches ; ce qui est dit plus haut des « trois volets » vaut pour les trois premiers. Les cartes `winterSales` et `blackFriday` montrent la vente à distance.
 - 10/11/2026 : le logement sans les loyers imputés, 15,6 % de la dépense effectivement payée et non 13,3 % (voir la fiche `householdSpending`).
 
 ## Relecture
