@@ -1,0 +1,81 @@
+{
+  "id": "distanceSelling",
+  "retrievedOn": "2026-12-24",
+  "sources": [
+    {
+      "producer": "Insee",
+      "publication": "La situation du commerce en 2025 (éd. juin)",
+      "publishedOn": "2026-06-18"
+    },
+    {
+      "producer": "Insee",
+      "publication": "Le compte du commerce en 2025",
+      "publishedOn": "2026-06-18"
+    }
+  ],
+  "headline": {
+    "series": "allRetail",
+    "period": "2025",
+    "value": 8.3,
+    "trend": "stable"
+  },
+  "series": [
+    {
+      "id": "allRetail",
+      "frequency": "annual",
+      "unit": "percent",
+      "sourceId": "Tableau 3.2",
+      "status": {
+        "2024": "semiDefinitive",
+        "2025": "provisional"
+      },
+      "points": [
+        ["2019", 7.0],
+        ["2020", 8.8],
+        ["2021", 9.1],
+        ["2022", 8.4],
+        ["2023", 8.2],
+        ["2024", 8.3],
+        ["2025", 8.3]
+      ]
+    },
+    {
+      "id": "nonFood",
+      "frequency": "annual",
+      "unit": "percent",
+      "sourceId": "Tableau 6",
+      "status": {
+        "2024": "semiDefinitive",
+        "2025": "provisional"
+      },
+      "points": [
+        ["2019", 7.6],
+        ["2020", 9.9],
+        ["2021", 10.4],
+        ["2022", 9.4],
+        ["2023", 9.2],
+        ["2024", 9.3],
+        ["2025", 9.3]
+      ]
+    },
+    {
+      "id": "food",
+      "frequency": "annual",
+      "unit": "percent",
+      "sourceId": "Tableau 5",
+      "status": {
+        "2024": "semiDefinitive",
+        "2025": "provisional"
+      },
+      "points": [
+        ["2019", 3.3],
+        ["2020", 4.5],
+        ["2021", 4.5],
+        ["2022", 4.3],
+        ["2023", 4.6],
+        ["2024", 4.6],
+        ["2025", 4.6]
+      ]
+    }
+  ]
+}
