@@ -1,0 +1,36 @@
+{
+  "fr": [
+    "Le taux de marge est la part de la valeur ajoutée qui reste aux sociétés après les salaires, cotisations comprises, et les impôts sur la production, subventions ajoutées. Il sert aussi à payer les intérêts, l'impôt sur les bénéfices et l'usure des équipements.",
+    "Il est de 32,4 % en 2025, contre 30,9 % en 2017 et 33,3 % en 2021, son plus haut depuis 1980. Son plus bas est de 24,6 %, en 1982 (calculé d'après l'Insee, 2025 provisoire).",
+    "En 2019, le CICE, un crédit d'impôt, est devenu une baisse de cotisations : la part des rémunérations d'avant et celle d'après ne se comparent pas directement.",
+    "Ces chiffres laissent de côté les banques, les assurances, les entreprises individuelles et l'État. Calculés sur les comptes trimestriels, ils peuvent différer de quelques dixièmes de ceux des comptes annuels."
+  ],
+  "en": [
+    "The margin rate is the share of value added left to corporations after pay, contributions included, and taxes on production, net of subsidies. It also has to cover interest, corporate tax and the wear of equipment.",
+    "It is 32.4% in 2025, against 30.9% in 2017 and 33.3% in 2021, its highest since 1980. Its lowest is 24.6%, in 1982 (calculated from the Insee, 2025 provisional).",
+    "In 2019, the CICE, a tax credit, became a cut in contributions: the share of pay before and after does not compare directly.",
+    "These figures leave out banks, insurers, sole proprietors and the State. Calculated from the quarterly accounts, they may differ by a few tenths from those of the annual accounts."
+  ],
+  "claims": {
+    "fr": [
+      {
+        "heard": "Presque toute la richesse créée par les entreprises depuis 2017 est allée au capital.",
+        "answer": "De 2017 à 2025, la valeur ajoutée des sociétés non financières augmente de 390 Md€ en euros courants : 58 % de la hausse vont aux rémunérations, 37 % à l'excédent brut d'exploitation (calculé d'après l'Insee). La part de cet excédent monte toutefois, de 30,9 % à 32,4 %."
+      },
+      {
+        "heard": "Les marges des entreprises se sont effondrées.",
+        "answer": "Le taux de marge des sociétés non financières est de 32,4 % en 2025, contre 30,9 % en 2017 et 30,7 % en 2009. Il a baissé d'un point depuis son sommet de 2021 (33,3 %) (calculé d'après l'Insee)."
+      }
+    ],
+    "en": [
+      {
+        "heard": "Almost all the wealth created by businesses since 2017 went to capital.",
+        "answer": "From 2017 to 2025, the value added of non-financial corporations rises by €390 billion in current euros: 58% of the rise goes to pay, 37% to the gross operating surplus (calculated from the Insee). The share of that surplus does rise, though, from 30.9% to 32.4%."
+      },
+      {
+        "heard": "Company margins have collapsed.",
+        "answer": "The margin rate of non-financial corporations is 32.4% in 2025, against 30.9% in 2017 and 30.7% in 2009. It is down one point from its peak of 2021 (33.3%) (calculated from the Insee)."
+      }
+    ]
+  }
+}

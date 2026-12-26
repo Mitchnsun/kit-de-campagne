@@ -1,0 +1,36 @@
+{
+  "fr": [
+    "Du niveau moyen de 2017 au 3e trimestre 2026, le PIB en volume augmente de 9,6 % en France, de 12,1 % dans la zone euro, de 4,3 % en Allemagne, de 10,0 % en Italie et de 18,3 % en Espagne (calculé d'après Eurostat).",
+    "Chaque période contient ses crises : 2009 dans la décennie 2007-2017 (+8,2 % en France, +6,9 % dans la zone euro), 2020 depuis 2017. De 1997 à 2007, la hausse était de 27,9 % en France et de 26,7 % dans la zone euro (moyennes annuelles, calculé).",
+    "C'est le PIB total, pas le PIB par habitant : la population n'évolue pas au même rythme dans chaque pays. L'onglet « Par habitant » donne l'autre mesure.",
+    "Les derniers trimestres sont révisés à chaque publication, et un écart de quelques dixièmes de point peut s'inverser : celui de la France avec l'Italie est de 0,3 point."
+  ],
+  "en": [
+    "From the mean level of 2017 to the third quarter of 2026, volume GDP rises by 9.6% in France, 12.1% in the euro area, 4.3% in Germany, 10.0% in Italy and 18.3% in Spain (calculated from Eurostat).",
+    "Each period has its crises: 2009 in the decade 2007-2017 (+8.2% in France, +6.9% in the euro area), 2020 since 2017. From 1997 to 2007, the rise was 27.9% in France and 26.7% in the euro area (yearly means, calculated).",
+    "This is total GDP, not GDP per head: the population does not change at the same pace in each country. The “Per head” tab gives the other measure.",
+    "The latest quarters are revised with each publication, and a gap of a few tenths of a point can turn around: the one between France and Italy is 0.3 point."
+  ],
+  "claims": {
+    "fr": [
+      {
+        "heard": "Depuis 2017, la France a fait moins bien que tous ses grands voisins.",
+        "answer": "Sur une base de 100 en 2017, le PIB en volume est au 3e trimestre 2026 à 109,6 en France et à 104,3 en Allemagne (Eurostat). La France reste en revanche sous la zone euro (112,1), l'Italie (110,0) et l'Espagne (118,3)."
+      },
+      {
+        "heard": "Depuis deux ans, toute la zone euro est à l'arrêt, comme la France.",
+        "answer": "Du 4e trimestre 2024 au 3e trimestre 2026, le PIB en volume augmente de 2,1 % dans la zone euro et de 0,6 % en France (calculé d'après Eurostat)."
+      }
+    ],
+    "en": [
+      {
+        "heard": "Since 2017, France has done worse than all its large neighbours.",
+        "answer": "On a base of 100 in 2017, volume GDP stands in the third quarter of 2026 at 109.6 in France and 104.3 in Germany (Eurostat). France is however below the euro area (112.1), Italy (110.0) and Spain (118.3)."
+      },
+      {
+        "heard": "For two years, the whole euro area has been at a standstill, like France.",
+        "answer": "From the fourth quarter of 2024 to the third quarter of 2026, volume GDP rises by 2.1% in the euro area and by 0.6% in France (calculated from Eurostat)."
+      }
+    ]
+  }
+}
