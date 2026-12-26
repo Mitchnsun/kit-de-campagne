@@ -1,27 +1,27 @@
 {
   "fr": [
     "En 2025, le salaire net moyen du privé, en équivalent temps plein, augmente de 1,5 % une fois retirée la hausse des prix, après +0,8 % en 2024, -1,0 % en 2023 et -1,3 % en 2022. De 2017 à 2025, il gagne 2,5 % (calculé d'après l'Insee).",
-    "La mesure compte : de 2017 à 2025, le salaire réel moyen recule de 0,8 % selon l'OCDE, qui compte toute l'économie, avant cotisations salariales, et retient une autre mesure des prix.",
+    "La mesure compte : de 2017 à 2025, le salaire moyen réel recule de 0,8 % selon l'OCDE, qui compte toute l'économie, public compris, et progresse de 2,5 % selon l'Insee, qui suit le salaire net du privé.",
     "Le salaire moyen bouge aussi avec les emplois : quand des postes moins payés disparaissent, il monte sans que personne soit augmenté. L'indice du salaire de base suit, lui, une structure d'emplois fixe, sans les primes.",
-    "Au 3e trimestre 2026, le salaire de base réel est 1,4 % sous son niveau du 2e trimestre 2021, avant la poussée des prix, et 0,7 % au-dessus de celui du 2e trimestre 2022 (calculé d'après la Dares et l'Insee) : le point de départ change le signe."
+    "Au 3e trimestre 2026, le salaire de base réel recule de 1,1 % sur un an, selon la Dares. Il est 1,1 % sous son niveau du 2e trimestre 2021, avant la poussée des prix, et 1,7 % au-dessus de celui du 2e trimestre 2022 (calculé) : le point de départ change le signe."
   ],
   "en": [
     "In 2025, the mean net private-sector wage, in full-time equivalent, rises by 1.5% once the rise in prices is taken out, after +0.8% in 2024, -1.0% in 2023 and -1.3% in 2022. From 2017 to 2025, it gains 2.5% (calculated from the Insee).",
-    "The measure matters: from 2017 to 2025, the mean real wage falls by 0.8% according to the OECD, which counts the whole economy, before employee contributions, and uses another measure of prices.",
+    "The measure matters: from 2017 to 2025, the real average wage falls by 0.8% according to the OECD, which counts the whole economy, public sector included, and rises by 2.5% according to the Insee, which follows net pay in the private sector.",
     "The mean wage also moves with the jobs: when lower-paid jobs disappear, it rises without anyone getting a rise. The base wage index follows a fixed structure of jobs, without bonuses.",
-    "In the third quarter of 2026, the real base wage is 1.4% below its level of the second quarter of 2021, before the surge in prices, and 0.7% above that of the second quarter of 2022 (calculated from the Dares and the Insee): the starting point changes the sign."
+    "In the third quarter of 2026, the real base wage falls by 1.1% over a year, according to the Dares. It is 1.1% below its level of the second quarter of 2021, before the surge in prices, and 1.7% above that of the second quarter of 2022 (calculated): the starting point changes the sign."
   ],
   "claims": {
     "fr": [
       {
         "heard": "Le salaire de base a rattrapé la hausse des prix.",
-        "answer": "Il l'avait presque fait : sur une base de 100 en 2021, il était remonté à 100,4 au 1er trimestre 2026. La hausse des prix de 2026 l'a ramené à 98,7 au 3e trimestre (calculé d'après la Dares et l'Insee)."
+        "answer": "Il l'avait fait à la fin de 2025 : sur une base de 100 en 2021, il était remonté à 100,4 au 4e trimestre. La hausse des prix de 2026 l'a ramené à 99,0 au 3e trimestre (calculé d'après la Dares et l'Insee)."
       }
     ],
     "en": [
       {
         "heard": "The base wage has caught up with the rise in prices.",
-        "answer": "It nearly had: on a base of 100 in 2021, it was back to 100.4 in the first quarter of 2026. The rise in prices of 2026 brought it down to 98.7 in the third quarter (calculated from the Dares and the Insee)."
+        "answer": "It had at the end of 2025: on a base of 100 in 2021, it was back to 100.4 in the fourth quarter. The rise in prices of 2026 brought it down to 99.0 in the third quarter (calculated from the Dares and the Insee)."
       }
     ]
   }
