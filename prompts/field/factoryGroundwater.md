@@ -1,14 +1,16 @@
 # `factoryGroundwater` · L'usine et le captage
 
-**Image à faire** : le prompt est prêt, aucun essai n'a été lancé. Une carte sans image s'affiche sans illustration.
+![L'usine et le captage](../../illustrations/field/factoryGroundwater.webp)
 
 | Champ | Valeur |
 | --- | --- |
 | Carte | `factoryGroundwater`, catégorie `field` (Rencontre) |
 | Style | Reportage dessiné |
 | Ton | Tendu, observateur |
-| Date | à venir |
+| Date | 2026-12-27 |
 | Outil | ChatGPT Images, modèle GPT 6.3 Astra, effort Light (le modèle en usage, donné par le [gabarit](../gabarit.md)) |
+| Format rendu | 1672 × 941 (16:9), sans recadrage, export en 1290 × 726 px, WebP de qualité 75, 221 Ko, fait depuis la copie partagée dans la conversation avec Claude |
+| Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
 | Première édition | à venir |
 
 ## Texte de la carte
@@ -43,3 +45,28 @@ Constraints: realistic proportions, natural expressions, never cartoonish or car
 
 Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and the bottom 80 px free of anything important (faces, hands, the main action): they will be cropped.
 ```
+
+## Décisions prises sur cette image
+
+Le premier prompt décrivait le captage comme un cabanon ouvert sur un tuyau et un robinet : le PO l'a trouvé peu crédible, et la scène a été réécrite autour d'un enclos sécurisé (27/12/2026). Le bassin de l'usine, au loin, ressemble à un étang calme plutôt qu'à un bassin d'eaux usées qui déborde.
+
+## Essais écartés
+
+Aucune image d'un essai précédent n'a été gardée ni transmise.
+
+## Retouches
+
+Aucune.
+
+## Relecture
+
+Faite le 27/12/2026 par Claude, en zoomant. La validation du PO reste à noter.
+
+- [x] Aucun texte lisible : le local, le coffret électrique, la trappe, le cadenas, les flacons, la glacière, l'usine et les vêtements.
+- [x] Les personnages coupés seulement par le bord de l'image.
+- [x] Aucun sosie d'une personne réelle repéré.
+- [x] Le candidat du joueur est hors champ : seule la glacière ouverte, au premier plan.
+- [x] Mains et visages sans défaut visible : la main qui tient le flacon a cinq doigts, les autres sont dans les poches.
+- [x] Aucune couleur ni aucun logo de parti.
+- [x] En 3:2 : sans objet, l'image est en 16:9.
+- [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app.
