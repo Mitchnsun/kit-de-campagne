@@ -15,5 +15,6 @@
 
 ## Mises à jour
 
+- **28/12/2026** : relus le snapshot du 16 décembre (PDF) et le rapport du 17 décembre : identiques. Aucune édition plus récente sur ochaopt.org (accueil et liste des rapports ; les adresses d'un snapshot du 23/12 et d'un rapport du 24/12 répondent 404).
 - **21/12/2026** : lus le snapshot du 16 décembre (https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_16_December_2026.pdf) et le rapport du 17 décembre (https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026) : morts signalés 74 710 → 74 906, blessés 176 131 → 176 616 (au 16/12) ; depuis le cessez-le-feu 1 679 → 1 783 morts et 6 100 → 6 432 blessés (au 14/12) ; morts identifiés au 07/10/2026 inchangés. Recoupement : le rapport du 17/12 donne 74 903 morts et 176 577 blessés au 14/12, cohérent avec le snapshot du 16/12 ; les chiffres depuis le cessez-le-feu ne figurent pas dans le snapshot et ne sont recoupés par aucune seconde publication. Tous ces chiffres sont ceux du ministère de la Santé de Gaza, relayés par l'OCHA sans vérification.
 - **01/12/2026** : valeurs relues à la source, date de récupération au 01/12/2026.

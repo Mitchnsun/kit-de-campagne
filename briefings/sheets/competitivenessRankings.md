@@ -89,7 +89,7 @@ Verdicts : un « Écart » non expliqué bloque l'entrée de l'indicateur dans u
 
 ## Mises à jour
 
-Aucune.
+- **28/12/2026** : IMD relu dans le livret 2026 et, pour 2016-2021, dans les copies hébergées hors d'imd.org citées plus haut (extrait du Yearbook 2020, classement 2021 chez CEDA) ; GII relu dans les fiches France de l'OMPI 2018-2026 et le résumé 2026 : identiques ; aucune édition plus récente. Date de récupération au 28/12/2026.
 
 ## Relecture
 

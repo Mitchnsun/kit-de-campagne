@@ -43,6 +43,7 @@ Faite le 25/11/2026 par un agent Claude (modèle Sonnet) qui a ouvert chaque tex
 
 ## Mises à jour
 
+- **28/12/2026** : les 15 citations relues mot pour mot (textes consolidés de l'Unédic, Code du travail numérique), le décret n° 2023-33 sur Légifrance dans un navigateur, les 548 jours sur la fiche Unédic (mise à jour du 05/10/2026), le taux de 8,2 % sur la page de l'Insee : identiques. Date de récupération au 28/12/2026.
 - **25/11/2026** : la quatrième source, la fiche « Durée d'indemnisation » de l'Unédic, est remplacée par le décret n° 2023-33, qui fixe la date du calendrier ; les textes lus sur Légifrance dans un navigateur le 25/11/2026 (`research/briefings-quiz-2026-11/releve-navigateur-legifrance.md` de l'app).
 - **01/12/2026** : texte consolidé du règlement général (version du 01/09/2026, avenants n° 1 et 2) rouvert : les 11 citations sont conformes mot pour mot ; une règle de plus, `floorFirstEntrants` : « Toutefois, en application du §1er bis de l'article 3, la durée minimale d'indemnisation ne peut être inférieure à 152 jours calendaires. » (art. 9, § 4, 1°, al. 1 ; primo-entrants, 5 mois de travail au lieu de 6 depuis le 01/04/2026, décret n° 2026-214 du 28/03/2026, arrêté du 28/03/2026, loi n° 2025-989 du 24/10/2025, non lus sur Légifrance) ; fiche Unédic « Durée d'indemnisation » (05/10/2026), circulaire n° 2026-06 et IR n° 270 (8,2 % au 3e trimestre 2026) relus.
 

@@ -1,6 +1,6 @@
 {
   "id": "fuelPrice",
-  "retrievedOn": "2026-12-21",
+  "retrievedOn": "2026-12-28",
   "sources": [
     {
       "producer": "DGEC",
@@ -10,7 +10,7 @@
     {
       "producer": "DGEC",
       "publication": "Prix des produits pétroliers",
-      "publishedOn": "2026-12-21"
+      "publishedOn": "2026-12-28"
     },
     {
       "producer": "Douanes",
@@ -30,7 +30,7 @@
     {
       "producer": "Commission européenne",
       "publication": "Weekly Oil Bulletin",
-      "publishedOn": "2026-12-17"
+      "publishedOn": "2026-12-24"
     },
     {
       "producer": "Ministère de la Transition écologique",
@@ -208,9 +208,9 @@
       "unit": "euro",
       "period": "2026-12",
       "values": [
-        ["france", 1.96228],
-        ["europeanUnion", 1.90131],
-        ["euroArea", 1.95755]
+        ["france", 1.89189],
+        ["europeanUnion", 1.87629],
+        ["euroArea", 1.92529]
       ]
     },
     {
@@ -218,8 +218,8 @@
       "unit": "euro",
       "period": "2026-12",
       "values": [
-        ["france", 1.02773],
-        ["europeanUnion", 1.13006]
+        ["france", 0.96908],
+        ["europeanUnion", 1.10628]
       ]
     },
     {
@@ -227,9 +227,9 @@
       "unit": "euro",
       "period": "2026-12",
       "values": [
-        ["france", 1.95435],
-        ["europeanUnion", 1.73745],
-        ["euroArea", 1.80505]
+        ["france", 1.93426],
+        ["europeanUnion", 1.73212],
+        ["euroArea", 1.79662]
       ]
     },
     {
@@ -237,8 +237,8 @@
       "unit": "euro",
       "period": "2026-12",
       "values": [
-        ["france", 0.93843],
-        ["europeanUnion", 0.88051]
+        ["france", 0.92168],
+        ["europeanUnion", 0.87493]
       ]
     },
     {

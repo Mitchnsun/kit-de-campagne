@@ -54,7 +54,7 @@ Les points en anglais disent la même chose que le français.
 
 ## Mises à jour
 
-Aucune.
+- **28/12/2026** : valeurs relues dans le PDF de la vague 17 (p. 3, 40 et graphique p. 42, lu en image) et, pour 2022 sans étiquette sur ce graphique, dans le PDF de la vague 13 : identiques. Aucune vague plus récente sur la page des résultats du CEVIPOF. Date de récupération au 28/12/2026.
 
 ## Relecture
 

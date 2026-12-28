@@ -35,7 +35,7 @@ Faite le 05/12/2026 par un agent Claude (Opus) dans le PDF de l'ANSSI lui-même,
 
 ## Mises à jour
 
-Aucune.
+- **28/12/2026** : PDF de l’ANSSI relu (p. 7, 9, 10 et 11) : 141 et 128 compromissions, parts 2024 et 2025 des deux anneaux : identiques.
 
 ## Relecture
 

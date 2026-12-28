@@ -37,7 +37,7 @@ Faite le 07/12/2026 par un agent Claude, sans repasser par le fichier de l'Ofpra
 
 ## Mises à jour
 
-Aucune.
+- **28/12/2026** : fichier de l’Ofpra retéléchargé sur data.gouv.fr (même SHA-1, jeu modifié le 12/08/2026) et API Melodi de l’Insee réinterrogée (modifiée le 05/08/2026) : 111 343, 33 713 et les taux des 99 départements recalculés : identiques. Eurostat : 116 475 primo-demandeurs en 2025, inchangé.
 
 ## Relecture
 

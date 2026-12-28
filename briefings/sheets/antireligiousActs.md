@@ -30,6 +30,7 @@ Non faite. Le relevé de l'agent navigateur (`releve-navigateur-2026-12-05.md`, 
 
 ## Mises à jour
 
+- **28/12/2026** : communiqué du 12/02/2026 relu au navigateur (la page répond encore 403 à curl) : 1 320, 326 et 843 actes, -16 %, +88 % et +9 % : identiques. Publication plus récente du ministère, « Bilan des actes antireligieux 2025 » (PDF, mai 2026), https://www.interieur.gouv.fr/sites/minint/files/medias/documents/2026-05/Bilan%20actes%20anti%20religieux_2025.pdf : mêmes chiffres pour 2025 (p. 12, 18 et 23), avec des graphiques depuis 2010 ; la source du fichier reste le communiqué.
 - **10/12/2026** : le ministère de l'Intérieur (DICOM) autorise par écrit la reprise de ses chiffres, en le citant comme source (voir « Réutilisation autorisée par le ministère de l'Intérieur »).
 
 ## Relecture

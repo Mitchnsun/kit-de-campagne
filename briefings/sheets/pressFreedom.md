@@ -56,7 +56,7 @@ Le rang de la France parmi les 27 de l'UE en 2026 a été recalculé sur https:/
 
 ## Mises à jour
 
-Aucune.
+- **28/12/2026** : rangs 2002-2026, scores et indicateur économique 2022-2026, rangs économiques et rang dans l'UE27 relus dans les CSV de RSF : identiques ; aucune édition plus récente. Date de récupération au 28/12/2026.
 
 ## Relecture
 
