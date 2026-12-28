@@ -76,4 +76,4 @@ Faite le 28/12/2026 par Claude, en zoomant. La validation du PO reste à noter.
 - [x] Mains et visages sans défaut visible : la main qui tient le flacon a cinq doigts, les autres sont dans les poches.
 - [x] Aucune couleur ni aucun logo de parti.
 - [x] En 3:2 : sans objet, l'image est en 16:9.
-- [ ] Lisible sur la page de l'événement, en clair et en sombre : à vérifier dans l'app.
+- [x] Lisible sur la page de l'événement, en clair et en sombre (l'app dans un navigateur, 390 px de large).
