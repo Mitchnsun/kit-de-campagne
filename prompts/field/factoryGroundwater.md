@@ -1,5 +1,7 @@
 # `factoryGroundwater` · L'usine et le captage
 
+**Validée par le PO le 28/12/2026**, au troisième essai. Elle sert telle quelle en clair et en sombre.
+
 ![L'usine et le captage](../../illustrations/field/factoryGroundwater.webp)
 
 | Champ | Valeur |
@@ -67,7 +69,7 @@ Aucune.
 
 ## Relecture
 
-Faite le 28/12/2026 par Claude, en zoomant. La validation du PO reste à noter.
+Faite le 28/12/2026 par Claude, en zoomant. Validée par le PO le même jour.
 
 - [x] Aucun texte lisible : le local, la trappe, le cadenas, les flacons, la glacière, l'usine et les vêtements.
 - [x] Les personnages coupés seulement par le bord de l'image.
