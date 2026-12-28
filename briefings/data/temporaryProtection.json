@@ -1,14 +1,14 @@
 {
   "id": "temporaryProtection",
-  "retrievedOn": "2026-12-21",
+  "retrievedOn": "2026-12-28",
   "sources": [
     {
       "producer": "Eurostat",
       "publication": "Personnes bénéficiant d'une protection temporaire à la fin du mois par nationalité, âge et sexe - données mensuelles",
-      "publishedOn": "2026-12-21"
+      "publishedOn": "2026-12-23"
     }
   ],
-  "headline": { "series": "france", "period": "2026-10", "value": 45485, "trend": "down" },
+  "headline": { "series": "france", "period": "2026-11", "value": 45215, "trend": "down" },
   "series": [
     {
       "id": "france",
@@ -71,7 +71,8 @@
         ["2026-07", 47215],
         ["2026-08", 45185],
         ["2026-09", 45525],
-        ["2026-10", 45485]
+        ["2026-10", 45485],
+        ["2026-11", 45215]
       ]
     },
     {
@@ -129,7 +130,8 @@
         ["2026-06", 4340445],
         ["2026-07", 4363130],
         ["2026-08", 4363955],
-        ["2026-09", 4302850]
+        ["2026-09", 4302850],
+        ["2026-10", 4316125]
       ],
       "breaks": ["2024-02", "2024-07", "2024-10", "2025-06", "2025-09"]
     }
