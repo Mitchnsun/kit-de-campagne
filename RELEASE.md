@@ -22,7 +22,7 @@ Les Releases sont **immuables** : une fois publiée, une Release ne change plus,
   - ses crédits ;
   - la taille et l'empreinte SHA-256 de chaque fichier.
 
-  Le manifeste ne garde que les deux dernières éditions de chaque partie (`KEPT_EDITIONS` dans `scripts/kitBuild.ts` du dépôt de l'app, Mitchnsun/moi-president#586 ; décision du 22 décembre 2026 : `kit-france-2612-0010` demande l'app 1.0.0, et l'app 0.4.0 télécharge toujours `kit-france-2612-0009`). Il liste chaque fichier des éditions qu'il garde : sans cette règle, il grossirait à chaque Release, jusqu'à la limite de lecture de l'app. Les éditions plus anciennes restent en ligne, avec leurs fichiers, dans leur propre Release, et le kit déjà installé sur un téléphone continue de servir. Une app trop ancienne pour toutes les éditions gardées d'une partie ne propose plus de la télécharger, jusqu'à sa mise à jour.
+  Le manifeste ne garde que les deux dernières éditions de chaque partie (`KEPT_EDITIONS` dans `scripts/kitBuild.ts` du dépôt de l'app, Mitchnsun/moi-president#586 ; décision du 22 décembre 2026 ; par exemple, `kit-france-2612-0011` demande l'app 1.1.0, et l'app 1.0.0 télécharge toujours `kit-france-2612-0010`). Il liste chaque fichier des éditions qu'il garde : sans cette règle, il grossirait à chaque Release, jusqu'à la limite de lecture de l'app. Les éditions plus anciennes restent en ligne, avec leurs fichiers, dans leur propre Release, et le kit déjà installé sur un téléphone continue de servir. Une app trop ancienne pour toutes les éditions gardées d'une partie ne propose plus de la télécharger, jusqu'à sa mise à jour.
 
 Ne jamais supprimer une Release publiée : des joueurs peuvent encore en dépendre.
 
