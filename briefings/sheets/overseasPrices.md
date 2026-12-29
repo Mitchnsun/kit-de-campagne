@@ -37,4 +37,4 @@ Valeurs lues le 04/12/2026 par un agent dans un navigateur sur la version HTML d
 
 ## Mises à jour
 
-Aucune.
+- **28/12/2026** : Insee Première n° 1958 relue en ligne (version HTML, https://www.insee.fr/fr/statistiques/7648939) : les cinq départements, tous produits et alimentation, paniers métropolitain et local, identiques. Aucune enquête plus récente trouvée.

@@ -34,7 +34,7 @@ Faite le 05/12/2026 par un agent Claude (Opus), qui a rouvert les deux communiqu
 
 ## Mises à jour
 
-Aucune.
+- **28/12/2026** : les deux communiqués de France Télévisions relus (francetvpro.fr, contenus 32846055 et 10428) : totaux, chaînes, parts d’audience et dates identiques.
 
 ## Relecture
 

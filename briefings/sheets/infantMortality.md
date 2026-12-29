@@ -55,7 +55,7 @@ Eurostat : réutilisation permise, commerciale comprise, avec la mention « Sour
 
 ## Mises à jour
 
-Aucune.
+- **28/12/2026** : API d’Eurostat `demo_minfind` relue (mise à jour du 26/11/2026) : 25 points de la France et de l’UE, 27 pays de 2024 et rangs identiques, aucun drapeau ; 2024 reste la dernière année.
 
 ## Relecture
 

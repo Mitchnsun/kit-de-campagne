@@ -1,6 +1,6 @@
 {
   "id": "vineUprooting",
-  "retrievedOn": "2026-12-05",
+  "retrievedOn": "2026-12-28",
   "sources": [
     {
       "producer": "Ministère de l'Agriculture",
@@ -11,6 +11,11 @@
       "producer": "FranceAgriMer",
       "publication": "Aide nationale à l’arrachage définitif de vignes 2026 : ouverture d’un appel à manifestation d’intérêt",
       "publishedOn": "2026-02-06"
+    },
+    {
+      "producer": "FranceAgriMer",
+      "publication": "Aide nationale à l’arrachage définitif de vignes 2026",
+      "publishedOn": "2026-12-09"
     }
   ],
   "headline": {

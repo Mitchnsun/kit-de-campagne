@@ -29,7 +29,7 @@ Non faite. Le relevé de l'agent navigateur (`releve-navigateur-2026-12-05-passa
 
 ## Mises à jour
 
-Aucune.
+- **28/12/2026** : page du SSMSI et PDF de l’Info rapide n° 65 (p. 1 et 2) lus au navigateur (la page répond encore 403 à curl) : 4 900 infractions (+2 %), 3 200 crimes ou délits (+4 %), 1 800 contraventions, publication du 13/05/2026 : identiques ; aucune édition plus récente trouvée. La page signale qu’en octobre 2026 le SSMSI a révisé sa méthode de calcul des taux de plainte (enquête VRS), que le fichier ne cite pas.
 
 ## Relecture
 

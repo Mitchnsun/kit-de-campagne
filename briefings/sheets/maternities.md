@@ -21,8 +21,12 @@
 
 ## À vérifier
 
-- Le champ du chiffre de 1975 : le texte ne le précise pas ; le tableau, lui, porte sur la France métropolitaine.
+- Le champ du chiffre de 1975 : le texte ne le précise pas ; le tableau, lui, porte sur la France métropolitaine. Levé le 28/12/2026 : le graphique 1 montre 1975 en France métropolitaine hors SSA.
 
 ## Double vérification
 
 Aucune autre publication n'a été lue : le texte et le tableau de la même fiche concordent pour 2014 et 2024.
+
+## Mises à jour
+
+- **28/12/2026** : fiche 19 relue dans un navigateur sur le PDF de la DREES (texte p. 143-144, graphique 1, tableau 1) : 1 369, 511, 428 et les quatre types identiques. Le graphique 1 place 1975 dans le champ « France métropolitaine hors SSA ». La DREES a publié le 28/10/2026 (Études et Résultats n° 1394) 445 maternités fin 2025, champ France entière, SSA compris : autre champ, non repris. La liste des maternités à fin 2025, annoncée pour décembre 2026, n’a pas été trouvée.

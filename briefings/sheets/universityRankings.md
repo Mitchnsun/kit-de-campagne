@@ -80,7 +80,7 @@ Recompté dans https://www.shanghairanking.com/api/pub/v1/arwu/rank?version=2020
 
 ## Mises à jour
 
-Aucune.
+- **28/12/2026** : les 24 éditions relues par l'API de ShanghaiRanking et recomptées : identiques ; aucune édition plus récente. Date de récupération au 28/12/2026.
 
 ## Relecture
 

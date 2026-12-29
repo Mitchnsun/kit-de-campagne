@@ -71,7 +71,7 @@ Verdicts : un « Écart » non expliqué bloque l'entrée de l'indicateur dans u
 
 ## Mises à jour
 
-Aucune.
+- **28/12/2026** : les six rapports pays de Cadmus (2021 à 2026 ; versions françaises pour 2023 à 2026) et la page France 2026 du CMPF relus : identiques. Le 46 % de 2025 et le rang 11 sur 27 de 2026, sans seconde lecture le 20/12, sont lus dans les jauges des rapports 2025 et 2026. Aucune édition plus récente. Date de récupération au 28/12/2026.
 
 ## Relecture
 

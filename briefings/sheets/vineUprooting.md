@@ -7,6 +7,7 @@
 | Indicateur | `vineUprooting`, dossier « Économie et fiscalité » (`economy`), page de type comparaison ; chiffres des cartes du PO des 04 et 05/12/2026 (`research/chiffres-cartes-2026-12/` dans le dépôt de l'app), carte `vineUprooting` |
 | Données | `briefings/manual/vineUprooting.json`, saisi à la main le 2026-12-05 |
 | Sources | 1. Ministère de l'Agriculture, « Filière viticole : L'État annonce un plan national de sortie de crise et demande la mobilisation de la réserve de crise européenne » (le titre du communiqué continue par « en faveur des viticulteurs français en complément de la solidarité nationale », coupé : le format du kit limite un titre à 200 caractères), communiqué du 24/11/2025, https://agriculture.gouv.fr/telecharger/152110, licence `citation-only` ; 2. FranceAgriMer, « Aide nationale à l'arrachage définitif de vignes 2026 : ouverture d'un appel à manifestation d'intérêt », communiqué du 06/02/2026, https://www.franceagrimer.fr/sites/default/files/2026-02/CP%20FranceAgriMer%20-%20Ouverture%20AMI%20arrachage%20de%20vignes%202026.pdf, licence `citation-only` |
+| Source ajoutée le 28/12/2026 | 3. FranceAgriMer, « Aide nationale à l’arrachage définitif de vignes 2026 », page de l'aide, 09/12/2026, `citation-only` |
 | Série `uprooting` | euro, un point : 2026, 130 000 000 |
 | Ventilation `plan` | euro, 2026 : arrachage définitif 130 000 000 ; allègement des charges sociales MSA 10 000 000 |
 | Chiffre clé | 130 000 000 €, 2026, sans tendance (un seul point) |
@@ -27,7 +28,7 @@ Les pages agricoles du kit (`farmIncome` : variation du revenu en %, `farms` : n
 1. Conditions de l'aide (source 2).
 2. Les 5 M€ de novembre 2025 et les prêts structurels garantis à 70 % rouverts en 2026 (source 1).
 3. Les causes citées par le ministère (source 1).
-4. Pas de surfaces : aucun document public lu ne les donne.
+4. Surfaces demandées (27 926 ha, dont 10 342 ha en arrêt total) : page de l'aide de FranceAgriMer, 09/12/2026 (source 3).
 
 ## Double vérification
 
@@ -46,7 +47,7 @@ Que l'aide ait été effectivement versée, et pour quel montant, n'a pas été 
 
 ## Mises à jour
 
-Aucune.
+- **28/12/2026** : enveloppe (130 M€) et allégement MSA (10 M€) relus dans les deux communiqués : identiques. Nouveau : la page de l'aide de FranceAgriMer (09/12/2026, https://www.franceagrimer.fr/aides/aide-nationale-larrachage-definitif-de-vignes-2026, citation seulement) donne 5 923 demandes pour 27 926 hectares, dont 10 342 pour un arrêt total ; la note 4, « les documents publics lus n'en donnent pas », est réécrite et la page ajoutée aux sources. À trancher par le PO : la décision INTV-GPASV-2026-47 (11/06/2026, https://www.franceagrimer.fr/sites/default/files/2026-06/INTV-GPASV-2026-47%20Arra%20Publi.pdf) fixe une « enveloppe budgétaire maximale de 112,5 millions d’euros » ; le chiffre clé reste l'enveloppe annoncée (130 M€). Date de récupération au 28/12/2026.
 
 ## Relecture
 

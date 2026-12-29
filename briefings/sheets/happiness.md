@@ -61,7 +61,7 @@ Verdicts : un « Écart » non expliqué bloque l'entrée de l'indicateur dans u
 
 ## Mises à jour
 
-Aucune.
+- **28/12/2026** : les 14 rangs et scores relus dans WHR26_Data_Figure_2.1.xlsx, avec les rangs 2026 des quatre voisins : identiques ; aucune édition plus récente. Date de récupération au 28/12/2026.
 
 ## Relecture
 

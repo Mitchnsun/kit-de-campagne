@@ -62,6 +62,7 @@ Le classeur de l'édition 2014 de Transparency International (https://images.tra
 
 ## Mises à jour
 
+- **28/12/2026** : valeurs relues dans le classeur CPI2025_Results.xlsx de Transparency International (note, rang 2012-2025, moyenne « WE/EU » 2016-2025, baisse significative depuis 2022, nombre de pays classés) : identiques ; aucune édition plus récente. Date de récupération au 28/12/2026.
 - **01/12/2026** : valeurs relues à la source, date de récupération au 01/12/2026.
 - **20/12/2026** : ajout de la série `rank` (rang publié, 2012-2025), lue dans le classeur CPI2025_Results.xlsx ; note sur le nombre de pays classés ; date de récupération au 20/12/2026.
 

@@ -39,7 +39,7 @@ Les valeurs de 2020 à 2023 sont lues sur les étiquettes du graphique empilé (
 
 ## Mises à jour
 
-Aucune.
+- **28/12/2026** : valeurs relues dans le rapport d'activité 2025 de la CNCCFP (vie-publique.fr), graphique p. 58 vérifié en image, tableau et texte p. 59-60 : identiques. Aucune édition plus récente trouvée (publication des comptes de l'exercice 2025 non trouvée par recherche web). Date de récupération au 28/12/2026.
 
 ## Relecture
 

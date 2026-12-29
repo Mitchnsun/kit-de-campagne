@@ -52,7 +52,7 @@ Aucune publication d'un autre producteur (DREES, Insee) n'a été lue : la doubl
 
 ## Mises à jour
 
-Aucune.
+- **28/12/2026** : Atlas 2026, tome 1, relu (PDF de l’Ordre, figure 20 rendue en image) : séries, ventilation, effectifs et pays identiques. Aucune édition plus récente sur la page de démographie médicale.
 
 ## Relecture
 

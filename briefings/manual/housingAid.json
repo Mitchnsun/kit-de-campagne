@@ -1,6 +1,6 @@
 {
   "id": "housingAid",
-  "retrievedOn": "2026-12-18",
+  "retrievedOn": "2026-12-28",
   "sources": [
     {
       "producer": "SDES",
@@ -24,8 +24,8 @@
     },
     {
       "producer": "Insee",
-      "publication": "L’hébergement des sans-domicile en 2012, Insee Première n° 1455",
-      "publishedOn": "2013-07-02"
+      "publication": "En centre d’hébergement, à l’hôtel ou sans abri : 343 000 personnes sans domicile au printemps 2025, Insee Première n° 2141",
+      "publishedOn": "2026-12-10"
     },
     {
       "producer": "Assemblée nationale",
@@ -156,7 +156,7 @@
       "id": "homeless",
       "frequency": "annual",
       "unit": "count",
-      "points": [["2012", 141500]]
+      "points": [["2025", 343000]]
     },
     {
       "id": "shelterPlaces",

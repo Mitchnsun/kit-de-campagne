@@ -51,6 +51,7 @@ Aucune publication d'un autre producteur n'a été lue : la DREES est la seule s
 
 ## Mises à jour
 
+- **28/12/2026** : les deux classeurs de la DREES relus dans un navigateur, depuis son site (fiche 21, feuille « Graphique 2 » ; ER 1325, feuilles « Graphique 1 », « Graphique 4 » et « Carte 1 », les 101 départements) : identiques. Aucune publication plus récente sur le Samu trouvée.
 - 20/12/2026 : relecture dans un navigateur (Chrome), les classeurs lus cellule par cellule et les PDF dans la visionneuse. Relus : la feuille « Graphique 2 » de la fiche 21 (22 055 646 et 13 992 697 dossiers, 17 260 554 dossiers de régulation médicale) ; sa phrase « En 2024, les Samu/SAS ont traité 22,1 millions de dossiers de régulation, dont 17,3 millions de dossiers de régulation médicale » (p. 154) ; les 88 % et 80 % de l'ER 1325 ; la part des médecins de ville, de 33 % en 2018 à 40 % en 2022 (résumé du PDF ; la page web dit « autour de 33 % » de 2014 à 2019, puis 40 % en 2022) ; les 22 sites pilotes du SAS (encadré 1) ; la feuille « Carte 1 » (Lozère 0,7789, Seine-et-Marne 0,1923). Aucun écart.
 
 ## Relecture

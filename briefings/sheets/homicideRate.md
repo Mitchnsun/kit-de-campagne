@@ -56,7 +56,7 @@ L'ONUDC publie sa propre série d'homicides volontaires pour la France (dataUNOD
 
 ## Mises à jour
 
-Aucune.
+- **28/12/2026** : série française 2008-2024 et les 27 États en 2024 relus par l'API Eurostat `crim_off_cat` (jeu mis à jour le 25/11/2026), métadonnées `crim_sims` relues : identiques ; 2024 reste la dernière année. Date de récupération au 28/12/2026.
 
 ## Relecture
 

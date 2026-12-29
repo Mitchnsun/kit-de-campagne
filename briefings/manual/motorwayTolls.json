@@ -1,6 +1,6 @@
 {
   "id": "motorwayTolls",
-  "retrievedOn": "2026-12-20",
+  "retrievedOn": "2026-12-28",
   "sources": [
     {
       "producer": "Ministère de la Transition écologique",
@@ -40,7 +40,7 @@
     {
       "producer": "Ministère de la Transition écologique",
       "publication": "Les péages et autoroutes en France",
-      "publishedOn": "2026-12-20"
+      "publishedOn": "2026-06-26"
     }
   ],
   "headline": {
@@ -69,7 +69,7 @@
         ["2023", 4.75],
         ["2025", 0.9],
         ["2026", 0.86],
-        ["2027", 2.52]
+        ["2027", 2.5]
       ]
     },
     {
