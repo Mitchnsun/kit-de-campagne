@@ -42,7 +42,8 @@ Faite le 31/12/2026 par un agent Claude : PDF téléchargés et lus avec `pdftot
 
 - Au périmètre constant, 2005 à 2017 ne repose que sur la note de la Cour.
 - Avec toute la TVA, les taux réduits de la restauration et des travaux dans les logements entreraient sans doute parmi les cinq premières niches : l'annexe pour 2027 ne compte que la part de l'État (2,3 Md€ chacun). La page le dit.
-- La page de la Direction du budget refuse les scripts : son PDF a été ouvert, sa date (05/10/2026) vient du moteur de recherche et reste à voir dans un navigateur. Le PDF a été créé le 03/10/2026.
+- La page de la Direction du budget refuse les scripts : sa date (05/10/2026) a été relevée dans un navigateur le 31/12/2026.
+- La loi n° 2026-1330 du 30 décembre 2026 de finances pour 2027 plafonne l'abattement des pensions à 1 000 € (article 7) : la prévision de 2027 (`government`) est celle du projet de loi, déposé avant.
 - La Cour compte 474 dispositifs en 2025, l'annexe pour 2027 en compte 459 : aucun des deux nombres n'est sur la page.
 
 ## Mises à jour
