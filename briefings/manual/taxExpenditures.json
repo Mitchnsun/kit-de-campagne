@@ -1,0 +1,114 @@
+{
+  "id": "taxExpenditures",
+  "retrievedOn": "2026-12-31",
+  "sources": [
+    {
+      "producer": "Cour des comptes",
+      "publication": "Les dépenses fiscales : maîtriser leur nombre et leur coût",
+      "publishedOn": "2026-11-09"
+    },
+    {
+      "producer": "Direction du budget",
+      "publication": "Évaluation des voies et moyens, tome II, Dépenses fiscales, annexe au projet de loi de finances pour 2027",
+      "publishedOn": "2026-10-05"
+    },
+    {
+      "producer": "Cour des comptes",
+      "publication": "Le budget de l'État en 2025 – Résultats et gestion – Dépenses fiscales",
+      "publishedOn": "2026-04-22"
+    }
+  ],
+  "headline": {
+    "series": "total",
+    "period": "2025",
+    "value": 105.6,
+    "trend": "up"
+  },
+  "series": [
+    {
+      "id": "total",
+      "frequency": "annual",
+      "unit": "billionEuro",
+      "sourceId": "Graphique n° 3, périmètre initial",
+      "status": {
+        "2025": "provisional"
+      },
+      "points": [
+        ["2005", 54.6],
+        ["2006", 57.8],
+        ["2007", 60.7],
+        ["2008", 65.9],
+        ["2009", 72.9],
+        ["2010", 72.7],
+        ["2011", 72.0],
+        ["2012", 72.2],
+        ["2013", 72.1],
+        ["2014", 78.3],
+        ["2015", 85.1],
+        ["2016", 87.6],
+        ["2017", 93.4],
+        ["2018", 99.0],
+        ["2019", 99.9],
+        ["2020", 92.7],
+        ["2021", 89.6],
+        ["2022", 95.3],
+        ["2023", 95.2],
+        ["2024", 103.1],
+        ["2025", 105.6]
+      ]
+    },
+    {
+      "id": "government",
+      "frequency": "annual",
+      "unit": "billionEuro",
+      "sourceId": "Périmètre restreint à la TVA de l'État",
+      "status": {
+        "2026": "projection",
+        "2027": "projection"
+      },
+      "points": [
+        ["2022", 85.61],
+        ["2023", 82.92],
+        ["2024", 89.4],
+        ["2025", 91.664],
+        ["2026", 92.454],
+        ["2027", 91.871]
+      ]
+    },
+    {
+      "id": "researchCredit",
+      "frequency": "annual",
+      "unit": "billionEuro",
+      "sourceId": "Dépense fiscale 200302",
+      "points": [["2025", 7.273]]
+    },
+    {
+      "id": "homeEmployment",
+      "frequency": "annual",
+      "unit": "billionEuro",
+      "sourceId": "Dépense fiscale 110246",
+      "points": [["2025", 6.879]]
+    },
+    {
+      "id": "pensionAllowance",
+      "frequency": "annual",
+      "unit": "billionEuro",
+      "sourceId": "Dépense fiscale 120401",
+      "points": [["2025", 5.347]]
+    },
+    {
+      "id": "dutreil",
+      "frequency": "annual",
+      "unit": "billionEuro",
+      "sourceId": "Dépense fiscale 520110",
+      "points": [["2025", 3.8]]
+    },
+    {
+      "id": "profitSharing",
+      "frequency": "annual",
+      "unit": "billionEuro",
+      "sourceId": "Dépense fiscale 120108",
+      "points": [["2025", 3.077]]
+    }
+  ]
+}
