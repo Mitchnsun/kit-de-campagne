@@ -1,6 +1,6 @@
 # `loopholeKeepers` · Les gardiens de la niche
 
-**Image envoyée par le PO le 01/01/2027**, au deuxième essai, avec le prompt revu.
+**Validée par le PO le 01/01/2027**, au deuxième essai, avec le prompt revu. Elle sert telle quelle en clair et en sombre.
 
 ![Les gardiens de la niche](../../illustrations/field/loopholeKeepers.webp)
 
@@ -69,7 +69,7 @@ Aucune.
 
 ## Relecture
 
-Faite le 01/01/2027 par Claude, en zoomant.
+Faite le 01/01/2027 par Claude, en zoomant. Validée par le PO le même jour.
 
 - [x] Aucun texte lisible : les notes sont des traits, ni affiche ni écran aux murs.
 - [x] Aucun sosie d'une personne réelle repéré.
