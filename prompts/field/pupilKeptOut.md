@@ -1,6 +1,6 @@
 # `pupilKeptOut` · L'école fermée à un enfant
 
-**Validée par le PO le 01/01/2027**. Elle sert telle quelle en clair et en sombre.
+**Validée par le PO le 01/01/2027**, à la deuxième image. Elle sert telle quelle en clair et en sombre.
 
 ![L'école fermée à un enfant](../../illustrations/field/pupilKeptOut.webp)
 
@@ -11,7 +11,7 @@
 | Ton | Sobre et tendre, lumière pâle d'un matin d'hiver |
 | Date | 2027-01-01 |
 | Outil | ChatGPT Images, modèle GPT 6.3 Astra, effort Light (le modèle en usage, donné par le [gabarit](../gabarit.md)) |
-| Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px depuis l'image partagée dans la conversation avec Claude, WebP de qualité 75, 194 Ko, sans recadrage |
+| Format rendu | 1672 × 941 (16:9) : export en 1290 × 726 px depuis l'image partagée dans la conversation avec Claude, WebP de qualité 75, 206 Ko, sans recadrage |
 | Fichier d'origine | Image de ChatGPT, chez le PO. L'export du dépôt a été fait depuis la copie partagée dans la conversation avec Claude |
 | Première édition | à venir |
 
@@ -57,10 +57,11 @@ Format: if 16:9 is not available, make 1536 × 1024 and keep the top 80 px and t
 
 - L'enfant est montrée avec dignité, sans appareil ni signe visible de handicap, sans détresse.
 - La lettre est tendue côté blanc : elle occupe le premier plan sans rien qui se lise.
+- Le clocher de brique au loin situe Toulouse ; les monuments sont permis (gabarit).
 
 ## Essais écartés
 
-Aucun signalé par le PO.
+- 01/01/2027 : une première image, même scène et mêmes personnages, l'école vue de plus loin et la lettre tendue à plat sur la table, entrée dans le dépôt puis remplacée par le PO le même jour.
 
 ## Retouches
 
@@ -73,7 +74,7 @@ Faite le 01/01/2027 par Claude, en zoomant, sur l'image envoyée par le PO.
 - [x] Aucun texte lisible : la lettre, l'enveloppe, la tasse, les cubes, le cartable et l'école.
 - [x] Aucun sosie d'une personne réelle repéré.
 - [x] Le candidat du joueur est hors champ : seuls le bord de la table, la tasse et l'enveloppe, au premier plan.
-- [x] Mains, visages et foules sans défaut visible à 343 px de large.
+- [x] Mains, visages et foules sans défaut visible à 343 px de large. En zoomant, la main qui tient la lettre est un peu étrange : deux doigts devant la feuille, les deux autres s'arrêtent à son bord.
 - [x] Aucune couleur ni aucun logo de parti. Des personnes variées par l'âge, le corps, l'origine et la coiffure.
 - [x] Personne en costume traditionnel, en wax, en foulard ou en couronne de fleurs.
 - [x] En 3:2 : sans objet, l'image est en 16:9.
